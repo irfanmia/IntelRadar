@@ -1,26 +1,33 @@
 {
-  "lastUpdated": "2026-12-08T04:33:14.097Z",
+  "lastUpdated": "2026-12-08T04:55:21.762Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 549,
+      "score": 548,
       "count": 354,
-      "breaking": 88,
-      "latest": "2026-12-08T04:30:09.000Z"
+      "breaking": 87,
+      "latest": "2026-12-08T04:44:52.000Z"
     },
     {
       "id": "middle-east",
-      "score": 322,
-      "count": 152,
-      "breaking": 81,
+      "score": 350,
+      "count": 171,
+      "breaking": 85,
       "latest": "2026-12-08T03:05:55.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 134,
+      "score": 136,
       "count": 63,
-      "breaking": 35,
+      "breaking": 36,
       "latest": "2026-12-08T04:23:41.000Z"
+    },
+    {
+      "id": "korea",
+      "score": 59,
+      "count": 23,
+      "breaking": 18,
+      "latest": "2026-12-08T04:19:33.000Z"
     },
     {
       "id": "taliban-pakistan",
@@ -30,25 +37,11 @@
       "latest": "2026-12-07T20:21:10.000Z"
     },
     {
-      "id": "korea",
-      "score": 57,
-      "count": 23,
-      "breaking": 17,
-      "latest": "2026-12-08T04:19:33.000Z"
-    },
-    {
       "id": "sudan",
-      "score": 51,
-      "count": 26,
-      "breaking": 12,
+      "score": 54,
+      "count": 27,
+      "breaking": 13,
       "latest": "2026-12-08T01:48:27.000Z"
-    },
-    {
-      "id": "venezuela",
-      "score": 30,
-      "count": 21,
-      "breaking": 3,
-      "latest": "2026-12-08T00:52:05.000Z"
     },
     {
       "id": "china-taiwan",
@@ -56,6 +49,13 @@
       "count": 20,
       "breaking": 4,
       "latest": "2026-12-07T16:02:00.000Z"
+    },
+    {
+      "id": "venezuela",
+      "score": 7,
+      "count": 3,
+      "breaking": 1,
+      "latest": "2026-12-08T00:52:05.000Z"
     },
     {
       "id": "sahel",
@@ -168,8 +168,8 @@
       "middle-east",
       "ukraine-russia",
       "korea",
-      "venezuela",
       "china-taiwan",
+      "venezuela",
       "general"
     ],
     "united-kingdom": [
