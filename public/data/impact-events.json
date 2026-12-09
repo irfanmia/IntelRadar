@@ -1,47 +1,40 @@
 {
-  "lastUpdated": "2026-12-09T02:06:19.344Z",
+  "lastUpdated": "2026-12-09T02:36:42.425Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 585,
-      "count": 353,
-      "breaking": 100,
-      "latest": "2026-12-09T01:31:00.000Z"
+      "score": 599,
+      "count": 358,
+      "breaking": 105,
+      "latest": "2026-12-09T02:30:07.000Z"
     },
     {
       "id": "middle-east",
-      "score": 354,
-      "count": 170,
-      "breaking": 88,
-      "latest": "2026-12-09T01:37:00.000Z"
+      "score": 357,
+      "count": 171,
+      "breaking": 87,
+      "latest": "2026-12-09T02:32:45.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 145,
-      "count": 62,
-      "breaking": 41,
+      "score": 142,
+      "count": 63,
+      "breaking": 39,
       "latest": "2026-12-08T22:07:56.000Z"
     },
     {
-      "id": "taliban-pakistan",
-      "score": 61,
-      "count": 23,
-      "breaking": 19,
-      "latest": "2026-12-08T22:53:51.000Z"
-    },
-    {
       "id": "korea",
-      "score": 53,
-      "count": 21,
-      "breaking": 16,
-      "latest": "2026-12-07T05:58:28.000Z"
+      "score": 50,
+      "count": 20,
+      "breaking": 15,
+      "latest": "2026-11-02T19:19:21.000Z"
     },
     {
       "id": "sudan",
-      "score": 46,
+      "score": 48,
       "count": 25,
-      "breaking": 10,
-      "latest": "2026-12-08T16:24:26.000Z"
+      "breaking": 11,
+      "latest": "2026-12-08T14:24:13.000Z"
     },
     {
       "id": "sahel",
@@ -63,6 +56,13 @@
       "count": 20,
       "breaking": 2,
       "latest": "2026-12-07T03:48:49.000Z"
+    },
+    {
+      "id": "taliban-pakistan",
+      "score": 5,
+      "count": 3,
+      "breaking": 1,
+      "latest": "2026-12-08T22:53:51.000Z"
     }
   ],
   "countryEvents": {
@@ -152,15 +152,15 @@
     ],
     "pakistan": [
       "middle-east",
-      "taliban-pakistan",
       "china-taiwan",
+      "taliban-pakistan",
       "general",
       "ukraine-russia"
     ],
     "india": [
       "middle-east",
-      "taliban-pakistan",
       "china-taiwan",
+      "taliban-pakistan",
       "general",
       "ukraine-russia"
     ],
