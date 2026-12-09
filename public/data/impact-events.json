@@ -1,33 +1,26 @@
 {
-  "lastUpdated": "2026-12-09T11:39:04.387Z",
+  "lastUpdated": "2026-12-09T11:52:37.992Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 601,
-      "count": 357,
-      "breaking": 108,
-      "latest": "2026-12-09T11:30:05.000Z"
+      "score": 591,
+      "count": 356,
+      "breaking": 104,
+      "latest": "2026-12-09T11:49:37.000Z"
     },
     {
       "id": "middle-east",
-      "score": 343,
-      "count": 167,
-      "breaking": 80,
-      "latest": "2026-12-09T11:22:54.000Z"
+      "score": 350,
+      "count": 169,
+      "breaking": 82,
+      "latest": "2026-12-09T11:47:25.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 142,
-      "count": 63,
-      "breaking": 39,
-      "latest": "2026-12-09T09:57:49.000Z"
-    },
-    {
-      "id": "korea",
-      "score": 63,
-      "count": 25,
-      "breaking": 19,
-      "latest": "2026-12-09T10:39:37.000Z"
+      "score": 139,
+      "count": 64,
+      "breaking": 37,
+      "latest": "2026-12-09T11:33:10.000Z"
     },
     {
       "id": "sudan",
@@ -35,6 +28,13 @@
       "count": 30,
       "breaking": 15,
       "latest": "2026-12-09T11:00:37.000Z"
+    },
+    {
+      "id": "korea",
+      "score": 60,
+      "count": 24,
+      "breaking": 18,
+      "latest": "2026-12-09T10:39:37.000Z"
     },
     {
       "id": "taliban-pakistan",
@@ -51,18 +51,18 @@
       "latest": "2026-12-09T09:00:09.000Z"
     },
     {
-      "id": "venezuela",
-      "score": 26,
+      "id": "sahel",
+      "score": 29,
       "count": 20,
-      "breaking": 2,
-      "latest": "2026-12-07T03:48:49.000Z"
+      "breaking": 3,
+      "latest": "2026-12-01T15:17:25.000Z"
     },
     {
-      "id": "sahel",
-      "score": 3,
+      "id": "venezuela",
+      "score": 2,
       "count": 1,
-      "breaking": 1,
-      "latest": "2026-12-01T15:17:25.000Z"
+      "breaking": 0,
+      "latest": "2026-12-04T04:22:31.000Z"
     }
   ],
   "countryEvents": {
@@ -165,11 +165,11 @@
       "ukraine-russia"
     ],
     "united-states": [
+      "venezuela",
       "middle-east",
       "ukraine-russia",
       "korea",
       "china-taiwan",
-      "venezuela",
       "general"
     ],
     "united-kingdom": [
@@ -227,8 +227,8 @@
       "ukraine-russia"
     ],
     "venezuela": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
@@ -260,8 +260,8 @@
       "ukraine-russia"
     ],
     "brazil": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
@@ -394,8 +394,8 @@
       "ukraine-russia"
     ],
     "mexico": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
