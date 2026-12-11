@@ -1,10 +1,766 @@
 {
-  "lastUpdated": "2026-12-11T02:33:28.152Z",
+  "lastUpdated": "2026-12-11T04:47:42.885Z",
   "news": [
     {
       "id": "news-0",
+      "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "BBC World",
+          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
+          "url": "https://bbc.com/news",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:22:31.000Z",
+      "widgetType": "news",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+      "id": "news-1",
+      "headline": "US House blocks $1.15 trillion defence bill amid dispute over Trump&apos;s Iran war",
+      "summary": "US House blocks $1.15 trillion defence bill amid dispute over Trump&apos;s Iran war",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:20:52.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
+    },
+    {
+      "id": "news-2",
+      "headline": "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAbo",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:18:45.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAboBQVVfeXFMTUdqSWZWenh0WnAtVktwa3I0RWhWLVJOd3VuOHJpUXlIZDVXdWl1ZThIaVJucE0zdWZwbnZfQUl2OVZhNUNmb1ptUjhEZEdWdDBxa3M5YjFnemp0UEQ4Ni1KN2Q1amRnRXNjaTUybV92Y2VJTHU0cFBmVE9WRDV0SWpUZlZFdEdVQzMtc0U0dzctOGViQjdXSmdMLVVKRlBwQkUzbUZoSXdYUlRlUEZtdXJJUTFOX3l0clhR?oc=5"
+    },
+    {
+      "id": "news-3",
+      "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "BBC Asia",
+          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
+          "url": "https://bbc.com/news",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:17:38.000Z",
+      "widgetType": "news",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+      "id": "news-4",
+      "headline": "Tiny blood spot snared Abby Choi killers, Comac wins large orders: SCMP’s 7 highlights",
+      "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing.\n1. China’s Comac wins orders for 210 ",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:15:06.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/world/article/3377673/tiny-blood-spot-snared-abby-choi-killers-comac-wins-large-orders-scmps-7-highlights"
+    },
+    {
+      "id": "news-5",
+      "headline": "First cyclone in nearly 150 years hits Maldives, national state of disaster declared",
+      "summary": "Maldives hit by cyclone for first time in 150 years",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:14:27.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/world/asia/first-cyclone-in-nearly-150-years-hits-maldives-national-state-of-disaster-declared-1.500779576"
+    },
+    {
+      "id": "news-6",
+      "headline": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "summary": "&lt;p&gt;Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reporte",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
+          "url": "https://theguardian.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:13:42.000Z",
+      "widgetType": "news",
+      "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+    },
+    {
+      "id": "news-7",
+      "headline": "Hong Kong urged to speed up quantum-safe encryption after string of cyberattacks",
+      "summary": "Hong Kong businesses and organisations should speed up the upgrade of their data encryption and transfer systems to post-quantum cryptography (PQC), a scholar has said, after a string of major cyberattacks across the city.\nHui Kai-lung, associate provost and Elman Family Professor of Business at the",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:10:39.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3377679/hong-kong-urged-speed-quantum-safe-encryption-after-string-cyberattacks"
+    },
+    {
+      "id": "news-8",
+      "headline": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
+      "summary": "Thai ⁠Prime Minister Anutin Charnvirakul won a no-confidence vote in parliament on Friday, securing 346 votes ‌in the 499-member lower house in a show of his ruling coalition’s strong majority, brushing off a range of charges levelled ⁠by the opposition.\nNo-confidence votes for 17 ‌other ministers i",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:09:27.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption"
+    },
+    {
+      "id": "news-9",
+      "headline": "Rani Mukerji moves Bombay High Court to protect personality rights, seeks removal of objectionable content",
+      "summary": "Rani Mukerji moves Bombay High Court to protect personality rights, seeks removal of objectionable content",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:09:03.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/entertainment/rani-mukerji-moves-bombay-high-court-to-protect-personality-rights-seeks-removal-of-objectionable-content-1.500779593"
+    },
+    {
+      "id": "news-10",
+      "headline": "Southeast Asia wants nuclear power for AI data centres – but who will run the reactors?",
+      "summary": "When fisherman Zanizam Ismail read that Malaysia’s Selangor state was considering building a coastal nuclear power plant, surprise quickly gave way to concern.\nZanizam, who chairs the Kuala Langat fishermen’s association and sits on the board of the state fishermen’s umbrella body, said he knew noth",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:00:13.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/week-asia/explained/article/3377670/southeast-asia-wants-nuclear-power-ai-data-centres-who-will-run-reactors"
+    },
+    {
+      "id": "news-11",
+      "headline": "Over 100,000 in northern China left in the cold by hasty energy switch",
+      "summary": "As a cold snap swept across much of northern China from early December, more than 100,000 residents in Shandong province were left without heating because of a breakdown in planning during an energy infrastructure transition.\nOn Tuesday, state broadcaster CCTV said central heating in Shandong’s Yang",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:00:10.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/china/politics/article/3377628/over-100000-northern-china-left-cold-hasty-energy-switch"
+    },
+    {
+      "id": "news-12",
+      "headline": "Live: French FM calls on China to help avoid Ukraine war escalation",
+      "summary": "French Foreign Minister Jean-Noël Barrot called on China on Friday in Beijing to help avoid an \"escalation\" in the war in Ukraine. Ukrainian President Volodymyr Zelensky said on Thursday evening that Russia had hit Kiev and Dnipro with 16 ballistic missiles and hit other Ukrainian cities a few hours",
+      "urgency": "breaking",
+      "topic": "ukraine-russia",
+      "sources": [
+        {
+          "name": "France 24",
+          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
+          "url": "https://france24.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:57:03.000Z",
+      "widgetType": "news",
+      "link": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
+    },
+    {
+      "id": "news-13",
+      "headline": "Tamil Nadu CM Vijay attends Nobel Peace Prize 2026 ceremony in Oslo to support Navi Pillay",
+      "summary": "Tamil Nadu CM Vijay attends Nobel Peace Prize 2026 ceremony in Oslo to support Navi Pillay",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:54:11.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/entertainment/tamil-nadu-cm-vijay-attends-nobel-peace-prize-2026-ceremony-in-oslo-to-support-navi-pillay-1.500779582"
+    },
+    {
+      "id": "news-14",
+      "headline": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
+      "summary": "&lt;p&gt;Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;daily political email&lt;/a&gt;, &lt;a href=\"h",
+      "urgency": "important",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
+          "url": "https://theguardian.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:52:14.000Z",
+      "widgetType": "news",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia"
+    },
+    {
+      "id": "news-15",
+      "headline": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
+      "summary": "&lt;p&gt;Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-l",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
+          "url": "https://theguardian.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:40:49.000Z",
+      "widgetType": "news",
+      "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+    },
+    {
+      "id": "news-16",
+      "headline": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1sSTBmUi1VNm9Td2FvMnpPSVhNWE5kR18ybDg2ZDZxMDUyeVM3eG1xYWJucHRsbFNETkN6eGRlUVRDY2FWR3VUWnc2VTh3dExKSmxsN0xrSmJnazhkZUJaTnhlN1FjOEZYMWx5V3M0Zm1nalp0NUhma9IBfkFVX3lxTFBNcG5zcUFFWVRVUTJrdnJQR0FQOE5rVWE4cllaRUs2TzJSOEwydFczTk9ORHlVWnFDNDhoNFZ",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:40:00.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sSTBmUi1VNm9Td2FvMnpPSVhNWE5kR18ybDg2ZDZxMDUyeVM3eG1xYWJucHRsbFNETkN6eGRlUVRDY2FWR3VUWnc2VTh3dExKSmxsN0xrSmJnazhkZUJaTnhlN1FjOEZYMWx5V3M0Zm1nalp0NUhma9IBfkFVX3lxTFBNcG5zcUFFWVRVUTJrdnJQR0FQOE5rVWE4cllaRUs2TzJSOEwydFczTk9ORHlVWnFDNDhoNFZJdWRSNTJxdzk2ZnE4YnJ3ejZRWEFoYzcxTWs4QmpTQ0hmTnNxdXpRYWFLeVVxYXhBc3l4RG83MklndzBEMTJ1QQ?oc=5"
+    },
+    {
+      "id": "news-17",
+      "headline": "Middle East conflict: Saudi air defences down Houthi drones targeting Riyadh, Rubio pledges &apos;unwavering&apos; US support as Eisenkot&apos;s new Israeli government takes shape",
+      "summary": "Middle East conflict: Saudi air defences down Houthi drones targeting Riyadh, Rubio pledges &apos;unwavering&apos; US support as Eisenkot&apos;s new Israeli government takes shape",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:39:08.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
+    },
+    {
+      "id": "news-18",
+      "headline": "Co Down builder Séamus Mooney, 75, started a hilltop bungalow before getting full planning permission and was served a notice seeking its demolition; he faced a fine of up to £100,000 but was fined £500",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136617962.cms\" /&gt;<![CDATA[Building a dream home can take years of planning, patience and paperwork. But for one 75-year-old builder from County Down, Northern Irelan",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:31:00.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/real-estate/news/co-down-builder-samus-mooney-75-started-a-hilltop-bungalow-before-getting-full-planning-permission-and-was-served-a-notice-seeking-its-demolition-he-faced-a-fine-of-up-to-100000-but-was-fined-500/articleshow/136617962.cms"
+    },
+    {
+      "id": "news-19",
+      "headline": "Judge Restores Earlier Will: Judge disqualifies two siblings; appeal could affect estate distribution",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136610813.cms\" /&gt;<![CDATA[In a significant legal decision, a court has ruled against Lanzce and Stacey Douglass for exploiting their late father, Harlan Douglass. Th",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:31:00.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/us/in-2019-an-82-year-old-spokane-real-estate-tycoon-with-dementia-rewrote-his-will-to-leave-his-eldest-son-just-1000-now-a-judge-has-thrown-it-out-and-that-son-could-inherit-most-of-a-600-million-estate/articleshow/136610813.cms"
+    },
+    {
+      "id": "news-20",
+      "headline": "Tinkering at edges of Hong Kong’s budget is not good enough",
+      "summary": "Feel strongly about these letters, or any other aspects of the news? Share your views by emailing us your Letter to the Editor at letters@scmp.com or filling in this Google form. Submissions should not exceed 400 words.\nHong Kong’s 2026-27 budget is projected to record a consolidated surplus of HK$2",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:30:09.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377528/tinkering-edges-hong-kongs-budget-not-good-enough"
+    },
+    {
+      "id": "news-21",
+      "headline": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+      "summary": "Prime minister survives parliamentary no-confidence vote with the backing of 346 lawmakers.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
+          "url": "https://aljazeera.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:25:55.000Z",
+      "widgetType": "news",
+      "link": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss"
+    },
+    {
+      "id": "news-22",
+      "headline": "Benjamin Netanyahu: Israel&apos;s longest-serving prime minister loses power after decades of political survival",
+      "summary": "Netanyahu, Israel&apos;s polarising political survivor, checkmated by newcomer",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:18:53.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/world/mena/benjamin-netanyahu-israels-longest-serving-prime-minister-loses-power-after-decades-of-political-survival-1.500778801"
+    },
+    {
+      "id": "news-23",
+      "headline": "Tung Chee-hwa elected Hong Kong’s first chief executive in 1996 – SCMP archive",
+      "summary": "This article was first published on December 12, 1996.\nTung leads the way\nBy Chris Yeung and Linda Choy\nTung Chee-hwa marked his historic selection as chief executive by calling on Hong Kong people to unite and work for a better tomorrow.\nShortly after crushing his rivals in yesterday’s momentous Se",
+      "urgency": "important",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:15:06.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/hong-kong/politics/article/3377531/tung-chee-hwa-elected-hong-kongs-first-chief-executive-1996-scmp-archive"
+    },
+    {
+      "id": "news-24",
+      "headline": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+      "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "NY Times",
+          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
+          "url": "https://nytimes.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:09:44.000Z",
+      "widgetType": "news",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+    },
+    {
+      "id": "news-25",
+      "headline": "Friday sermon, December 11, 2026: Why habitual complaining robs us of happiness",
+      "summary": "Friday sermon, December 11, 2026: Why habitual complaining robs us of happiness",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:09:39.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/uae/friday-sermon-december-11-2026-why-habitual-complaining-robs-us-of-happiness-1.500779555"
+    },
+    {
+      "id": "news-26",
+      "headline": "Vinesh Phogat suspended for six months as Brij Bhushan&apos;s daughter becomes WFI vice president",
+      "summary": "Vinesh Phogat suspended for six months as Brij Bhushan&apos;s daughter becomes WFI vice president",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:08:00.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/sport/vinesh-phogat-suspended-for-six-months-as-brij-bhushans-daughter-becomes-wfi-vice-president-1.500779496"
+    },
+    {
+      "id": "news-27",
+      "headline": "Avengers Doomsday: Unfinished scripts, cast drama, reshoots – inside Marvel&apos;s troubled build-up",
+      "summary": "Avengers Doomsday: Unfinished scripts, cast drama, reshoots – inside Marvel&apos;s troubled build-up",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T03:00:00.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/entertainment/avengers-doomsday-unfinished-scripts-cast-drama-reshoots-inside-marvels-troubled-build-up-1.500779432"
+    },
+    {
+      "id": "news-28",
+      "headline": "UAE weather: Temperatures to drop to 8°C, strong winds to sweep coastal areas",
+      "summary": "UAE weather: Temperatures to drop to 8°C, strong winds to sweep coastal areas",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:57:03.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-8c-strong-winds-to-sweep-coastal-areas-1.500779527"
+    },
+    {
+      "id": "news-29",
+      "headline": "US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami",
+      "summary": "The US and China need greater stability on the eve of next week’s meeting between President Donald Trump and his Chinese counterpart Xi Jinping, but shifting political dynamics in both countries threaten to undermine more than a year of relative calm, a long-time American diplomat said.\nThe two gian",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:56:00.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami"
+    },
+    {
+      "id": "news-30",
+      "headline": "Don McLean, singer-songwriter behind iconic hit &apos;American Pie&apos;, dies aged 81",
+      "summary": "Bye bye, American Pie: singer Don McLean has died",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:53:22.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/entertainment/music/don-mclean-singer-songwriter-behind-iconic-hit-american-pie-dies-aged-81-1.500779462"
+    },
+    {
+      "id": "news-31",
+      "headline": "Netanyahu is out. So what’s next for Palestinians?",
+      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
+          "url": "https://aljazeera.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:45:56.000Z",
+      "widgetType": "news",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss"
+    },
+    {
+      "id": "news-32",
+      "headline": "Chinese man offers US$1,500 reward after losing pricey ring, later doubts finder’s motives",
+      "summary": "A recent dispute over an 8,000-yuan (US$1,200) reward for returning a lost item in Shanghai has sparked heated online debate about integrity.\nA man surnamed Li posted that he had lost a Bulgari ring worth 140,000 yuan (US$21,000) at Shanghai Disneyland on November 2. He offered 10,000 yuan to anyone",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:45:37.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3377668/chinese-man-offers-us1500-reward-after-losing-pricey-ring-later-doubts-finders-motives"
+    },
+    {
+      "id": "news-33",
+      "headline": "‘My heart belongs to the UAE’: Greek expat reflects on stage 3 cancer battle and the courage she found",
+      "summary": "‘My heart belongs to the UAE’: Greek expat reflects on stage 3 cancer battle and the courage she found",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:45:00.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/uae/people/my-heart-belongs-to-the-uae-greek-expat-reflects-on-stage-3-cancer-battle-and-the-courage-she-found-1.500778235"
+    },
+    {
+      "id": "news-34",
+      "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "BBC Asia",
+          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
+          "url": "https://bbc.com/news",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:42:20.000Z",
+      "widgetType": "news",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+      "id": "news-35",
+      "headline": "Eisenkot promises new chapter for Israel after ousting Netanyahu as PM - Khaleej Times",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJtSS11QWYzaENkVndkazVsZ29zWnN6NkMycWZua1pVVmQ2V1ZGSVRhM1FvQmFqcTlKT2F1amJWaXdfZ2xtb0lNRmhJQ2o4eVZ1Tmt4V1duaTBiRkxGc3JFM2QtWWZVUG1WVE9jb2NLQnJlWFlxdDBDVU1yb0JIcEtyQXJtRmJVTl9wMmZ30gGWAUFVX3lxTE1SVk1kZm5vcDJqSEluMVp3TTNfY21ReGYydmF1OTY",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Khaleej Times",
+          "logo": "https://www.google.com/s2/favicons?domain=khaleejtimes.com&sz=32",
+          "url": "https://khaleejtimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:40:03.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJtSS11QWYzaENkVndkazVsZ29zWnN6NkMycWZua1pVVmQ2V1ZGSVRhM1FvQmFqcTlKT2F1amJWaXdfZ2xtb0lNRmhJQ2o4eVZ1Tmt4V1duaTBiRkxGc3JFM2QtWWZVUG1WVE9jb2NLQnJlWFlxdDBDVU1yb0JIcEtyQXJtRmJVTl9wMmZ30gGWAUFVX3lxTE1SVk1kZm5vcDJqSEluMVp3TTNfY21ReGYydmF1OTY1Zm84LWZ5UkFqSkY4U0txTmpzZEFoTVliSVV4T0QzWVpfVHYyMUVKTmxjQ2h4aE5tQ0EzNnVSWl9TZER5cDEzWDAzRjJ3S1BYaXVodWUwWHlQX0g5amF6emVrTUJ0UnFBVnhrR1lwSllobnN3X1p1dw?oc=5"
+    },
+    {
+      "id": "news-36",
+      "headline": "Gadi Eisenkot sworn in as Israel&apos;s new prime minister, ending Netanyahu&apos;s tenure",
+      "summary": "&lt;p&gt;Gadi Eisenkot took office as Israel&amp;rsquo;s 15th Prime Minister after the Knesset approved his coalition government with 58 votes in favour and 50 against, ending Benjamin Netanyahu&amp;rsquo;s tenure. Eisenkot pledged to strengthen Israel&amp;rsquo;s security, dismantle Hamas&amp;rsquo",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:35:45.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/world/mena/gadi-eisenkot-sworn-in-as-israels-new-prime-minister-ending-netanyahus-tenure-1.500779427"
+    },
+    {
+      "id": "news-37",
+      "headline": "An 11-year-old California girl was walking to school thinking about Pokémon cards",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136586323.cms\" /&gt;<![CDATA[Eden, a vibrant 11-year-old from California, found herself enthralled by a Pokémon card on her way to school, unaware of the lurking mounta",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:31:00.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/us/an-11-year-old-california-girl-was-walking-to-school-thinking-about-pokmon-cards-when-a-mountain-lion-passed-just-feet-away-she-never-noticed-the-animal-but-a-camera-captured-the-encounter-and-the-footage-went-viral/articleshow/136586323.cms"
+    },
+    {
+      "id": "news-38",
+      "headline": "California woman wins right to use new road route after floods destroy original access",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136618325.cms\" /&gt;<![CDATA[A California appeals court upheld a woman's right to shift a private access road across her neighbours' property after repeated flooding da",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:31:00.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-california-landowner-sought-to-remove-a-private-road-that-it-said-had-shifted-onto-its-property-because-of-a-landslide-federal-appeals-judges-have-ruled-that-the-neighbours-access-rights-moved-with-the-road/articleshow/136618325.cms"
+    },
+    {
+      "id": "news-39",
+      "headline": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister - The Guardian",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0ZIRG5jVFhqUjlaSWF0YmhZMWFyTWxybDRBVGZuMUJRY1d1YjlhRnQwZXhuNGRucGlFVG5ucVRrd2lKQkk5ODd1Vk5xTVVvdktNNHgxSVZBeS0tSlk1aHduRkRyc014a2VGNXZOT3NtWGwtTHhKS3NSN1UweWVmbDhmcXlNX3JSWWpNQ2R2Z25wd2lMWHdvNWRrdTctSkVxcW10SG5R?oc=5\" target=\"_blank\"&",
+      "urgency": "breaking",
+      "topic": "sudan",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:30:00.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0ZIRG5jVFhqUjlaSWF0YmhZMWFyTWxybDRBVGZuMUJRY1d1YjlhRnQwZXhuNGRucGlFVG5ucVRrd2lKQkk5ODd1Vk5xTVVvdktNNHgxSVZBeS0tSlk1aHduRkRyc014a2VGNXZOT3NtWGwtTHhKS3NSN1UweWVmbDhmcXlNX3JSWWpNQ2R2Z25wd2lMWHdvNWRrdTctSkVxcW10SG5R?oc=5"
+    },
+    {
+      "id": "news-40",
+      "headline": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+      "summary": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
+          "url": "https://aljazeera.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:23:25.000Z",
+      "widgetType": "news",
+      "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
+    },
+    {
+      "id": "news-41",
+      "headline": "CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry",
+      "summary": "&lt;p&gt;Former Victorian union official Joe Myles tells royal commission of ‘good working relationship’ with underworld figure&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;breaking news email&lt;/a&gt;, &lt;a href=\"https://",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
+          "url": "https://theguardian.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T02:17:42.000Z",
+      "widgetType": "news",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb"
+    },
+    {
+      "id": "news-42",
       "headline": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
-      "summary": "Hong Kong stocks fell on Friday, taking cues from a sell-off in the US market, as doubts over the sustainability of AI infrastructure buildouts intensified and expectations grew that the US Federal Reserve would continue raising interest rates to curb inflation.\nThe Hang Seng Index dropped 1.6 per c",
+      "summary": "Hong Kong stocks fell to a two-week low on Friday, taking cues from a sell-off in the US market, as doubts over the sustainability of AI infrastructure buildouts intensified and expectations grew that the US Federal Reserve would continue raising interest rates to curb inflation.\nThe Hang Seng Index",
       "urgency": "important",
       "topic": "general",
       "sources": [
@@ -20,7 +776,7 @@
       "link": "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters"
     },
     {
-      "id": "news-1",
+      "id": "news-43",
       "headline": "Trump calls Xi, fast-tracks visas for family of slain Chinese chef Jacky Liang",
       "summary": "US President Donald Trump said on Thursday that he had spoken by phone with his Chinese counterpart Xi Jinping about the death of chef Jacky Liang Jiecai in New York.\nThe White House leader also said that he had helped more than a dozen of Liang’s relatives obtain “fast approval” to travel to the Un",
       "urgency": "breaking",
@@ -38,25 +794,25 @@
       "link": "https://www.scmp.com/news/china/diplomacy/article/3377665/trump-calls-xi-fast-tracks-visas-family-slain-chinese-chef-jacky-liang"
     },
     {
-      "id": "news-2",
-      "headline": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-      "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "id": "news-44",
+      "headline": "US, South Korea agree to resume nuclear submarine and fuel talks",
+      "summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
       "urgency": "info",
-      "topic": "middle-east",
+      "topic": "general",
       "sources": [
         {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
+          "name": "Al Jazeera",
+          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
+          "url": "https://aljazeera.com",
           "category": "global_media"
         }
       ],
-      "timestamp": "2026-12-11T02:04:11.000Z",
+      "timestamp": "2026-12-11T02:04:58.000Z",
       "widgetType": "news",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+      "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss"
     },
     {
-      "id": "news-3",
+      "id": "news-45",
       "headline": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
       "summary": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
       "urgency": "info",
@@ -74,7 +830,7 @@
       "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence"
     },
     {
-      "id": "news-4",
+      "id": "news-46",
       "headline": "Why India has to look beyond trade deals to boost its competitiveness",
       "summary": "India’s push for greater market access in advanced economies should be backed by efforts to boost its manufacturing capabilities and investment in technology as competition with Southeast Asian and other regional countries intensifies, according to analysts.\nAt the same time, New Delhi has to ensure",
       "urgency": "info",
@@ -92,7 +848,7 @@
       "link": "https://www.scmp.com/week-asia/economics/article/3377659/why-india-has-look-beyond-trade-deals-boost-its-competitiveness"
     },
     {
-      "id": "news-5",
+      "id": "news-47",
       "headline": "Hong Kong could pause fish-pond filling for tech hub if bird numbers fall sharply",
       "summary": "Hong Kong authorities could review the schedule for filling in fish ponds or suspend work on an innovation hub project if the number of target birds in the area falls significantly, with environmental observers calling for phased construction and detailed wetland planning to mitigate the ecological ",
       "urgency": "info",
@@ -110,7 +866,7 @@
       "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3377644/hong-kong-could-pause-fish-pond-filling-tech-hub-if-bird-numbers-fall-sharply"
     },
     {
-      "id": "news-6",
+      "id": "news-48",
       "headline": "Beyond the classroom: How music and arts can shape a child’s growth this winter",
       "summary": "Beyond the classroom: How music and arts can shape a child’s growth this winter",
       "urgency": "info",
@@ -128,7 +884,7 @@
       "link": "https://gulfnews.com/business/corporate-news/beyond-the-classroom-how-music-and-arts-can-shape-a-childs-growth-this-winter-1.500776961"
     },
     {
-      "id": "news-7",
+      "id": "news-49",
       "headline": "Hong Kong braces for heavy rain and thunderstorms as monsoon brings chill",
       "summary": "Hong Kong’s weather forecaster has warned of heavy rain as a northeast monsoon and upper-air disturbance bring cool, showery conditions.\n“Occasional showers are expected over Hong Kong [on Friday]. Showers will be heavy at times at first with isolated thunderstorms,” the Hong Kong Observatory said.\n",
       "urgency": "breaking",
@@ -146,7 +902,7 @@
       "link": "https://www.scmp.com/news/hong-kong/article/3377664/hong-kong-braces-heavy-rain-and-thunderstorms-monsoon-brings-chill"
     },
     {
-      "id": "news-8",
+      "id": "news-50",
       "headline": "Left out of India squad, Sanju Samson becomes partner in Rs 2.32 billion watch business",
       "summary": "Left out of India squad, Sanju Samson becomes partner in Rs 2.32 billion watch business",
       "urgency": "info",
@@ -164,27 +920,9 @@
       "link": "https://gulfnews.com/sport/cricket/left-out-of-india-squad-sanju-samson-becomes-partner-in-rs-232-billion-watch-business-1.500779480"
     },
     {
-      "id": "news-9",
-      "headline": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
-      "summary": "&lt;p&gt;Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-dep",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
-          "url": "https://theguardian.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T01:56:49.000Z",
-      "widgetType": "news",
-      "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
-    },
-    {
-      "id": "news-10",
-      "headline": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and hot chicken checks hit",
-      "summary": "&lt;p&gt;&lt;strong&gt;Exclusive&lt;/strong&gt;: Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services&lt;/p&gt;&lt;p&gt;The cyber-attack that shut down Woolworths’ online shopping was far more extensive than previously reported, ",
+      "id": "news-51",
+      "headline": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit",
+      "summary": "&lt;p&gt;&lt;strong&gt;Exclusive&lt;/strong&gt;: Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attac",
       "urgency": "breaking",
       "topic": "general",
       "sources": [
@@ -200,7 +938,7 @@
       "link": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff"
     },
     {
-      "id": "news-11",
+      "id": "news-52",
       "headline": "Gold could see 10-20% rebound in 2027 if the economy weakens: WGC",
       "summary": "Gold could see 10-20% rebound in 2027 if the economy weakens: WGC",
       "urgency": "important",
@@ -218,7 +956,7 @@
       "link": "https://gulfnews.com/business/gold-could-see-10-20-rebound-in-2027-if-the-economy-weakens-wgc-1.500778713"
     },
     {
-      "id": "news-12",
+      "id": "news-53",
       "headline": "US lawmakers blast Nvidia CEO after classified hearing",
       "summary": "US lawmakers react after grilling Nvidia CEO Jensen Huang in a nearly three-hour, closed-door hearing.",
       "urgency": "info",
@@ -236,7 +974,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss"
     },
     {
-      "id": "news-13",
+      "id": "news-54",
       "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=",
       "urgency": "info",
@@ -254,7 +992,7 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5"
     },
     {
-      "id": "news-14",
+      "id": "news-55",
       "headline": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
       "summary": "Sindarov secured the title with a game to spare in the 14-game match against Gukesh Dommaraju of India.",
       "urgency": "info",
@@ -272,7 +1010,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss"
     },
     {
-      "id": "news-15",
+      "id": "news-56",
       "headline": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
       "summary": "Jensen Huang&#039;s third appearance before US Congress receives cool reaction from lawmakers.",
       "urgency": "info",
@@ -290,7 +1028,7 @@
       "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss"
     },
     {
-      "id": "news-16",
+      "id": "news-57",
       "headline": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
       "summary": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
       "urgency": "info",
@@ -308,7 +1046,7 @@
       "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division"
     },
     {
-      "id": "news-17",
+      "id": "news-58",
       "headline": "Hong Kong firms fear quantum hacking most, but lag global peers on defences: report",
       "summary": "Hong Kong companies are more alarmed about the threat of quantum hacking than peers anywhere else in the world, yet local adoption of quantum-safe encryption lags behind global averages, according to a new industry survey.\nSome 91 per cent of local respondents believed “Q-Day” – the point when quant",
       "urgency": "info",
@@ -326,7 +1064,7 @@
       "link": "https://www.scmp.com/tech/big-tech/article/3377618/hong-kong-firms-fear-quantum-hacking-most-lag-global-peers-defences-report"
     },
     {
-      "id": "news-18",
+      "id": "news-59",
       "headline": "From Nvidia to Jacky Liang, bias needn’t cloud truthful reporting",
       "summary": "Clarissa Ward, CNN’s chief international correspondent in London, recently appeared on the UnHerd podcast and described objectivity as a myth. She argued that journalists, like everyone else, brought biases to their work. These biases are shaped by upbringing, education, religion, ethnicity, gender,",
       "urgency": "breaking",
@@ -344,7 +1082,7 @@
       "link": "https://www.scmp.com/opinion/world-opinion/article/3377454/nvidia-jacky-liang-bias-neednt-cloud-truthful-reporting"
     },
     {
-      "id": "news-19",
+      "id": "news-60",
       "headline": "Sharjah saves nearly Dh358 million through digital transformation, eyes automatic government services",
       "summary": "Sharjah saves nearly Dh358 million through digital transformation, eyes automatic government services",
       "urgency": "info",
@@ -362,7 +1100,43 @@
       "link": "https://gulfnews.com/uae/sharjah-saves-nearly-dh358-million-through-digital-transformation-eyes-automatic-government-services-1.500779346"
     },
     {
-      "id": "news-20",
+      "id": "news-61",
+      "headline": "19-year-old American teenager dies of drug overdose after allegedly following ChatGPT's advice on mixing medicines and alcohol; parents sue OpenAI over AI's role in son's death",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136616945.cms\" /&gt;<![CDATA[In a disturbing turn of events, OpenAI is confronted with a wrongful-death lawsuit filed by the family of a teenager who supposedly acted o",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T01:29:32.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/us/19-year-old-american-teenager-dies-of-drug-overdose-after-allegedly-following-chatgpts-advice-on-mixing-medicines-and-alcohol-parents-sue-openai-over-ais-role-in-sons-death/articleshow/136616945.cms"
+    },
+    {
+      "id": "news-62",
+      "headline": "Army Reserve colonel loses teacher pension appeal after domestic active duty",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136594099.cms\" /&gt;<![CDATA[A New Jersey woman served 38 years in the US Army Reserve and achieved the rank of colonel. Her request for enhanced pension benefits was d",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T01:28:52.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-woman-served-in-the-us-army-reserve-for-38-years-and-rose-to-colonel-but-judges-have-upheld-a-denial-of-enhanced-teachers-pension-benefits-because-her-relevant-active-duty-service-was-entirely-domestic/articleshow/136594099.cms"
+    },
+    {
+      "id": "news-63",
       "headline": "Israel’s new PM Eisenkot holds first cabinet meeting",
       "summary": "Prime Minister Gadi Eisenkot opened Israel’s 38th government’s first cabinet meeting, pledging service to all Israelis.",
       "urgency": "info",
@@ -380,25 +1154,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
     },
     {
-      "id": "news-21",
-      "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "BBC Asia",
-          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
-          "url": "https://bbc.com/news",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T01:17:07.000Z",
-      "widgetType": "news",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-      "id": "news-22",
+      "id": "news-64",
       "headline": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
       "summary": "Nvidia chief Jensen Huang pledged Thursday to overhaul the company's supply chain to prevent advanced AI chips from reaching China illegally, as lawmakers scrutinised his relationship with a woman suspected of links to Chinese intelligence and questioned his handling of national security risks.",
       "urgency": "info",
@@ -416,7 +1172,7 @@
       "link": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
     },
     {
-      "id": "news-23",
+      "id": "news-65",
       "headline": "Takeaways from AP’s rare trip to Sudan’s Darfur region and an interview with the paramilitary chief - Dallas News",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPY1VNMVlXdjhTb3BQWHZnbFVsRnVLZ3dvNlIwaUtzcEo3b0lwSTJEZldpd3AxX05Ncm02RVBNUUp1NnJxa0d2bXQxOHZmN0NIMkZaN19fanpER3BpVzZzbmlaNWpnSGtwNW5iM0tFck1FQ0xYdnhzN1JlVENYS3NHcDFEc1FhVVB6UkFNMVNvaXN2Um5DaFJmWUZ5UXhya3h4?oc=5\" target=\"_blank\"&gt;Takea",
       "urgency": "info",
@@ -434,8 +1190,8 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY1VNMVlXdjhTb3BQWHZnbFVsRnVLZ3dvNlIwaUtzcEo3b0lwSTJEZldpd3AxX05Ncm02RVBNUUp1NnJxa0d2bXQxOHZmN0NIMkZaN19fanpER3BpVzZzbmlaNWpnSGtwNW5iM0tFck1FQ0xYdnhzN1JlVENYS3NHcDFEc1FhVVB6UkFNMVNvaXN2Um5DaFJmWUZ5UXhya3h4?oc=5"
     },
     {
-      "id": "news-24",
-      "headline": "Has China found the first rock-hard proof that liquid water was once on the moon?",
+      "id": "news-66",
+      "headline": "How China’s far-side moon dust shows lunar water may ‘not just be ice’",
       "summary": "Chinese researchers said they found the first mineral evidence that liquid water once existed on the moon, inside a speck of lunar soil no wider than a human hair that the Chang’e-6 mission brought back from the far side.\nUnder an electron microscope, tiny veins of magnetite – a common iron compound",
       "urgency": "info",
       "topic": "general",
@@ -452,7 +1208,7 @@
       "link": "https://www.scmp.com/news/china/science/article/3377547/has-china-found-first-rock-hard-proof-liquid-water-was-once-moon"
     },
     {
-      "id": "news-25",
+      "id": "news-67",
       "headline": "Cancer-stricken man thanks Singapore judge for leniency over VietJet flight theft",
       "summary": "A man who stole another passenger’s credit card on a VietJet flight was sentenced to a reduced jail term of two months on Thursday, after the prosecution urged a Singapore court to exercise judicial mercy in light of his terminal illness.\nDong Bangjun, 59, suffers from end-stage cancer affecting the",
       "urgency": "info",
@@ -470,8 +1226,8 @@
       "link": "https://www.scmp.com/news/asia/southeast-asia/article/3377662/cancer-stricken-man-thanks-singapore-judge-leniency-over-vietjet-flight-theft"
     },
     {
-      "id": "news-26",
-      "headline": "World reacts as Gadi Eisenkot prepares to lead Israel",
+      "id": "news-68",
+      "headline": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
       "summary": "Global leaders welcome new prime minister following Israel&#039;s international isolation under Netanyahu.",
       "urgency": "info",
       "topic": "middle-east",
@@ -488,7 +1244,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
     },
     {
-      "id": "news-27",
+      "id": "news-69",
       "headline": "Jacky Liang’s murder case has global resonance as Asian-Americans’ grief and anger grow",
       "summary": "Yang Ziyan, a 29-year-old dental hygiene student from Sichuan, adds a bouquet of white chrysanthemums to a pile of roses, ribbons and notes tied to a subway pillar a few feet from where chef Jacky Liang Jiecai was murdered earlier this month.\nThe crime has garnered widespread attention in part becau",
       "urgency": "info",
@@ -506,7 +1262,7 @@
       "link": "https://www.scmp.com/news/china/diplomacy/article/3377660/jacky-liangs-murder-case-has-global-resonance-asian-americans-grief-and-anger-grow"
     },
     {
-      "id": "news-28",
+      "id": "news-70",
       "headline": "Face value: how are mainland Chinese clients helping remake Hong Kong’s beauty scene?",
       "summary": "In the second of a two-part series on Hong Kong’s beauty industry, Elizabeth Cheung, Fiona Chow and Lo Hoi-ying look at how an influx of non-local customers is reshaping the sector. Read part one here.\nMainland Chinese resident Shizuka recently crossed the border to get medical beauty treatments in ",
       "urgency": "info",
@@ -524,61 +1280,7 @@
       "link": "https://www.scmp.com/news/hong-kong/society/article/3377641/face-value-how-are-mainland-chinese-clients-helping-remake-hong-kongs-beauty-scene"
     },
     {
-      "id": "news-29",
-      "headline": "No burial or cremation: Washington woman chooses to become compost after death",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136616418.cms\" /&gt;<![CDATA[A 79-year-old Washington woman who survived childhood leukaemia plans to have her body converted into compost after death and spread across",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T00:30:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-washington-woman-who-survived-childhood-leukemia-and-spent-years-supporting-a-land-trust-has-chosen-to-have-her-composted-remains-nourish-a-local-forest-where-each-persons-remains-can-support-about-20-trees/articleshow/136616418.cms"
-    },
-    {
-      "id": "news-30",
-      "headline": "In 1943, an American mother wrote a letter to her son serving in the US Marine Corps during World War II; more than 80 years later, the letter and his Purple Heart medal were discovered at a Michigan Goodwill store and returned to his family",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136617316.cms\" /&gt;<![CDATA[A letter and Purple Heart belonging to Private First Class Eugene Roy Gooderham were found in Michigan. His family received these items aft",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T00:30:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/in-1943-an-american-mother-wrote-a-letter-to-her-son-serving-in-the-us-marine-corps-during-world-war-ii-more-than-80-years-later-the-letter-and-his-purple-heart-medal-were-discovered-at-a-michigan-goodwill-store-and-returned-to-his-family/articleshow/136617316.cms"
-    },
-    {
-      "id": "news-31",
-      "headline": "An Iraq blast nearly killed him in 2006; now his foundation has helped 20M veterans",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136615590.cms\" /&gt;<![CDATA[When Lee Woodruff discovered that her husband Bob had sustained grave injuries in a bombing in Iraq, their lives changed forever. As Bob fo",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T00:30:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/in-2006-he-survived-an-iraqi-blast-while-reporting-news-in-2026-he-is-running-an-organisation-that-has-helped-20-million-wounded-us-veterans-rebuild-their-lives-with-mental-and-financial-assistance/articleshow/136615590.cms"
-    },
-    {
-      "id": "news-32",
+      "id": "news-71",
       "headline": "IShowSpeed Targets Olympic 100m: Loss to Noah Lyles spurred serious training; still needs to qualify",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136639413.cms\" /&gt;<![CDATA[IShowSpeed is training with the aim of competing in the 100m at the 2028 Olympics and winning gold. He says he works out for two to three h",
       "urgency": "info",
@@ -596,7 +1298,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us-streamers/i-never-lost-a-race-ishowspeed-recalls-noah-lyles-defeat-that-changed-his-sprinting-ambitions/articleshow/136639413.cms"
     },
     {
-      "id": "news-33",
+      "id": "news-72",
       "headline": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania - PBS",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQendxRTBodE5RamxCTkF0QmZDVXdCTWxPM0ZFWDlndHNpaXZUY3k2b003VEVzRkR0SF9XQ1dxWGg3SWlkMjJQd3FQUWFpbURxR1J4LWprRGttby1xOXkwc1BOcExlekZUalg3LU45dDdSRlNMX1VOSlVMQWgzTjAtSUpNN1hTaW1jbGo0ckNacW05QjJ6RXVKdXZ1NUFqa3ZITEdDUG5ZTFU?oc=5\" target=\"_blan",
       "urgency": "info",
@@ -614,7 +1316,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQendxRTBodE5RamxCTkF0QmZDVXdCTWxPM0ZFWDlndHNpaXZUY3k2b003VEVzRkR0SF9XQ1dxWGg3SWlkMjJQd3FQUWFpbURxR1J4LWprRGttby1xOXkwc1BOcExlekZUalg3LU45dDdSRlNMX1VOSlVMQWgzTjAtSUpNN1hTaW1jbGo0ckNacW05QjJ6RXVKdXZ1NUFqa3ZITEdDUG5ZTFU?oc=5"
     },
     {
-      "id": "news-34",
+      "id": "news-73",
       "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
       "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
       "urgency": "info",
@@ -632,7 +1334,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-35",
+      "id": "news-74",
       "headline": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
       "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
       "urgency": "info",
@@ -650,25 +1352,7 @@
       "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html"
     },
     {
-      "id": "news-36",
-      "headline": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote - BBC",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5\" target=\"_blank\"&gt;Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote&lt;/a&gt;&amp;nbsp;&amp;n",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T00:11:25.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5"
-    },
-    {
-      "id": "news-37",
+      "id": "news-75",
       "headline": "Kenya’s femicide crisis: When home is no longer safe",
       "summary": "Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.",
       "urgency": "important",
@@ -686,7 +1370,25 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss"
     },
     {
-      "id": "news-38",
+      "id": "news-76",
+      "headline": "Zaporizhzhia Nuclear Power Plant loses external power again, four days after repairs completed - The Kyiv Independent",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ2NCM2pJdG5xcmktV3J3VTNRUVRDWDJVRnVQNXMyQjB5ZlFLSjc0MGJ4VWUxVmliLUdyMFZFaHhxbDBRcmJzTjVhdWdxOHVHSjR0MU9IRmtfWTRsenZ5ck9HRG5obVdBYjRFVHl6bG1weWp4NXBCOGZCSTFxZVhOaHdvbDFXa3I1NG94T1lpWXA1dDd0Y3o3MWwxRk1GYWFMNlppbWFObHFpdGRObHRuVC1qX3JxbEV",
+      "urgency": "info",
+      "topic": "ukraine-russia",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "logo": "https://www.google.com/s2/favicons?domain=kyivindependent.com&sz=32",
+          "url": "https://kyivindependent.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T00:04:48.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ2NCM2pJdG5xcmktV3J3VTNRUVRDWDJVRnVQNXMyQjB5ZlFLSjc0MGJ4VWUxVmliLUdyMFZFaHhxbDBRcmJzTjVhdWdxOHVHSjR0MU9IRmtfWTRsenZ5ck9HRG5obVdBYjRFVHl6bG1weWp4NXBCOGZCSTFxZVhOaHdvbDFXa3I1NG94T1lpWXA1dDd0Y3o3MWwxRk1GYWFMNlppbWFObHFpdGRObHRuVC1qX3JxbEViQjlIVDRKUQ?oc=5"
+    },
+    {
+      "id": "news-77",
       "headline": "Satoshi Nakamoto Identity Reveal: Clavicular promises reveal within two weeks; no evidence offered",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136638908.cms\" /&gt;<![CDATA[Internet personality Clavicular claims he knows the identity of Bitcoin creator Satoshi Nakamoto and promises to reveal it within two weeks",
       "urgency": "info",
@@ -704,7 +1406,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us-streamers/clavicular-enters-bitcoins-biggest-mystery-with-shocking-promise-to-unmask-satoshi-nakamoto-within-14-days/articleshow/136638908.cms"
     },
     {
-      "id": "news-39",
+      "id": "news-78",
       "headline": "Netanyahu ousted as Israeli prime minister as lawmakers back Gadi Eisenkot",
       "summary": "The coalition led by Eisenkot, a battle-tested former military chief, received support from Arab parties condemned by Benjamin Netanyahu.",
       "urgency": "info",
@@ -722,25 +1424,7 @@
       "link": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
     },
     {
-      "id": "news-40",
-      "headline": "‘Our own journey’: Jacky Liang’s death stirs grief, anger among shared Asian identities",
-      "summary": "The killing of Jacky Liang Jiecai in New York has stung Asian communities in the US whose own migrant journeys mirrored that of the chef before the 42-year-old Chinese national was brutally attacked in a subway station.\nLiang, who hailed from the southern Chinese province of Guangdong and later foun",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T00:00:11.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/week-asia/people/article/3377640/our-own-journey-jacky-liangs-death-stirs-grief-anger-among-shared-asian-identities"
-    },
-    {
-      "id": "news-41",
+      "id": "news-79",
       "headline": "Iran war live: Tehran closes some schools to save energy as shortages hit",
       "summary": "Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.",
       "urgency": "breaking",
@@ -758,25 +1442,25 @@
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss"
     },
     {
-      "id": "news-42",
-      "headline": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
-      "summary": "&lt;p&gt;Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breache",
-      "urgency": "breaking",
-      "topic": "general",
+      "id": "news-80",
+      "headline": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister - PBS",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPWHB6VnNCVmE2UGxpRHloWGhkVHFhYTJONzFsTFhDSE5HSXI2c1AxT1UtUUdLQUdER3dXNFEzV1p2ZmhlcXV5ZEk3VlNRNU1SQUNDaXhZdW0zRWRPVVluVU8ta01VSGxzOHNoQ2czdGJVdXdEUWlaYUdacnhiS3VoakxkOFY4Q29YQURRLTFLRUJubVFkekhCcThpbFBpRURfOXpTV09Sd2lqUkhTRkRj?oc=5\" targ",
+      "urgency": "info",
+      "topic": "middle-east",
       "sources": [
         {
-          "name": "The Guardian",
-          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
-          "url": "https://theguardian.com",
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
           "category": "global_media"
         }
       ],
-      "timestamp": "2026-12-10T23:56:09.000Z",
+      "timestamp": "2026-12-10T23:55:59.000Z",
       "widgetType": "news",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWHB6VnNCVmE2UGxpRHloWGhkVHFhYTJONzFsTFhDSE5HSXI2c1AxT1UtUUdLQUdER3dXNFEzV1p2ZmhlcXV5ZEk3VlNRNU1SQUNDaXhZdW0zRWRPVVluVU8ta01VSGxzOHNoQ2czdGJVdXdEUWlaYUdacnhiS3VoakxkOFY4Q29YQURRLTFLRUJubVFkekhCcThpbFBpRURfOXpTV09Sd2lqUkhTRkRj?oc=5"
     },
     {
-      "id": "news-43",
+      "id": "news-81",
       "headline": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
       "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
       "urgency": "info",
@@ -794,7 +1478,7 @@
       "link": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
     },
     {
-      "id": "news-44",
+      "id": "news-82",
       "headline": "Raging floods deluge parts of northeast Afghanistan",
       "summary": "Afghanistan news outlets have published videos showing devastating floods in the northeastern province of Badakhshan.",
       "urgency": "info",
@@ -812,7 +1496,43 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss"
     },
     {
-      "id": "news-45",
+      "id": "news-83",
+      "headline": "Gadi Eisenkot ousts Netanyahu and forms new Israeli government - CNN",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPQndaQ1pQS01hNnl0UjBYaFNfWEpfdFo3TlloVzE4LVpFOHlKX3BsUWxGMFQ0b2dDcGlBOFdNdjJuUDFpUDQ2NTRHa2lGektibnNaTW45bGxtMlN1V2sxUWdHak0tZC05Z2dULURuNC1HbzZrMTJIOXRxMkVJaDNlZTc3enpSNlhfTWI4NnNxZkFzckdfQ2ZKS0hYcWRHRk9TQjZn?oc=5\" target=\"_blank\"&gt;G",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-10T23:44:00.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQndaQ1pQS01hNnl0UjBYaFNfWEpfdFo3TlloVzE4LVpFOHlKX3BsUWxGMFQ0b2dDcGlBOFdNdjJuUDFpUDQ2NTRHa2lGektibnNaTW45bGxtMlN1V2sxUWdHak0tZC05Z2dULURuNC1HbzZrMTJIOXRxMkVJaDNlZTc3enpSNlhfTWI4NnNxZkFzckdfQ2ZKS0hYcWRHRk9TQjZn?oc=5"
+    },
+    {
+      "id": "news-84",
+      "headline": "US House passes fourth war powers resolution in effort to end Iran war - The Guardian",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?oc=5\" target=\"_blank\"&gt;US House passes f",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-10T23:44:00.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?oc=5"
+    },
+    {
+      "id": "news-85",
       "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
       "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
       "urgency": "breaking",
@@ -830,7 +1550,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-46",
+      "id": "news-86",
       "headline": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
       "summary": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
       "urgency": "info",
@@ -848,7 +1568,7 @@
       "link": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html"
     },
     {
-      "id": "news-47",
+      "id": "news-87",
       "headline": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
       "summary": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
       "urgency": "breaking",
@@ -866,7 +1586,7 @@
       "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html"
     },
     {
-      "id": "news-48",
+      "id": "news-88",
       "headline": "Trump awarded honorary FBI agent title despite felony convictions",
       "summary": "US President Donald Trump was named an honorary FBI special agent during a FBI graduation ceremony.",
       "urgency": "breaking",
@@ -884,7 +1604,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss"
     },
     {
-      "id": "news-49",
+      "id": "news-89",
       "headline": "Clavicular Criticises Stereotype Jokes: Streamer calls jokes tasteless; urges new humour",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136639116.cms\" /&gt;<![CDATA[Clavicular criticised viewers who repeatedly make jokes about Indians and Indian street food during his December 7 Kick livestream. After w",
       "urgency": "info",
@@ -902,79 +1622,43 @@
       "link": "https://timesofindia.indiatimes.com/world/us-streamers/find-a-new-joke-clavicular-calls-out-people-mocking-indians-and-repeatedly-targeting-indian-street-food/articleshow/136639116.cms"
     },
     {
-      "id": "news-50",
-      "headline": "Illinois appeals court cuts motorcyclist's $27.5m award by $10m, with new damages trial may follow",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136616650.cms\" /&gt;<![CDATA[In a notable ruling, Illinois resident Grayson Klucker was initially awarded almost $27.5 million for his severe motorcycle accident. Howev",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T23:30:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-illinois-motorcyclist-injured-in-a-2023-crash-was-awarded-nearly-27-5-million-by-a-jury-appeals-judges-have-now-ordered-a-10-million-reduction-with-a-new-damages-trial-possible-if-he-refuses-it/articleshow/136616650.cms"
-    },
-    {
-      "id": "news-51",
-      "headline": "Alabama woman in mermaid tail explores 990-foot sunken ocean liner",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136614656.cms\" /&gt;<![CDATA[An Alabama freediver and mermaid instructor, LaJoy, became the first reported mermaid-costumed visitor to the sunken SS United States after",
+      "id": "news-90",
+      "headline": "Sudan accuses UAE of recruiting mercenaries for RSF via camps in Ethiopia - Sudan Tribune",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DRUlXekdrTWV6UVR1Wjk3T01qQnhmc09kbEdlN3FkdDJZNUJBM3U5ZWl3M2F3WTNCT1JIT1ZFQmU2RWpsVDBPYjR1OTh0Mkxs?oc=5\" target=\"_blank\"&gt;Sudan accuses UAE of recruiting mercenaries for RSF via camps in Ethiopia&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font c",
       "urgency": "info",
-      "topic": "general",
+      "topic": "sudan",
       "sources": [
         {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T23:30:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/once-the-worlds-fastest-ocean-liner-the-990-foot-ss-united-states-was-deliberately-sunk-off-florida-in-november-2026-weeks-later-an-alabama-freediver-wearing-a-mermaid-tail-became-its-first-reported-mermaid-costumed-visitor/articleshow/136614656.cms"
-    },
-    {
-      "id": "news-52",
-      "headline": "How a mathematician solved telephone network overloads from a maternity ward",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136623636.cms\" /&gt;<![CDATA[",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T23:30:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-mathematician-sketched-a-telephone-switching-system-from-a-hospital-maternity-ward-after-giving-birth-her-invention-helped-prevent-network-overloads-and-earned-her-one-of-the-earliest-software-patents/articleshow/136623636.cms"
-    },
-    {
-      "id": "news-53",
-      "headline": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
-      "summary": "&lt;p&gt;Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/business/live/2026/dec/11/myefo-live-australian-federal-bud",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
-          "url": "https://theguardian.com",
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
           "category": "global_media"
         }
       ],
-      "timestamp": "2026-12-10T23:25:37.000Z",
+      "timestamp": "2026-12-10T23:28:57.000Z",
       "widgetType": "news",
-      "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings"
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DRUlXekdrTWV6UVR1Wjk3T01qQnhmc09kbEdlN3FkdDJZNUJBM3U5ZWl3M2F3WTNCT1JIT1ZFQmU2RWpsVDBPYjR1OTh0Mkxs?oc=5"
     },
     {
-      "id": "news-54",
+      "id": "news-91",
+      "headline": "Israel is not going to stop pursuing regime change in Iran - Atlantic Council",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEtDR2VzSGdvZUdjY2V1eXRVRDNSdzBCOTNvdGJocExUMFg5cV96ZnN5TnpTeV8yeWhjdlZWVTJEZ25McEkyNE9acVUwTVJZTVVZNmcxTVQ0Tmk5a0pnOUZoZnNuZS1ObXlKRVVwLV9INng5TXdBczFQZC01OVo4b2JHNFZSZHkwRGJkRW5TQWRKMkc3VmlSSjNiYWl0TXJocW0tR2drbVFYR1F0?oc=5\" target=\"",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-10T23:17:00.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEtDR2VzSGdvZUdjY2V1eXRVRDNSdzBCOTNvdGJocExUMFg5cV96ZnN5TnpTeV8yeWhjdlZWVTJEZ25McEkyNE9acVUwTVJZTVVZNmcxTVQ0Tmk5a0pnOUZoZnNuZS1ObXlKRVVwLV9INng5TXdBczFQZC01OVo4b2JHNFZSZHkwRGJkRW5TQWRKMkc3VmlSSjNiYWl0TXJocW0tR2drbVFYR1F0?oc=5"
+    },
+    {
+      "id": "news-92",
       "headline": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
       "summary": "Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.",
       "urgency": "info",
@@ -992,7 +1676,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss"
     },
     {
-      "id": "news-55",
+      "id": "news-93",
       "headline": "Lisnard casts himself as ‘antidote to extremes’ in French presidential race",
       "summary": "French presidential hopeful David Lisnard outlined his economic and immigration policies on Thursday, pledging to strip recently naturalised dual nationals of their citizenship for repeated offences while distancing himself from far-right rival Marine Le Pen. Two new polls put him close to hard-left",
       "urgency": "info",
@@ -1010,43 +1694,7 @@
       "link": "https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race"
     },
     {
-      "id": "news-56",
-      "headline": "AI accelerates encryption deadlines as US lawmakers warn of Chinese cyber threats",
-      "summary": "Artificial intelligence is rapidly eroding the security timelines surrounding modern encryption while supercharging Chinese cyber espionage, US lawmakers and industry experts warned on Thursday during a House Homeland Security subcommittee hearing.\nConvened by the Subcommittee on Cybersecurity and I",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T23:02:00.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/us/article/3377658/ai-accelerates-encryption-deadlines-us-lawmakers-warn-chinese-cyber-threats"
-    },
-    {
-      "id": "news-57",
-      "headline": "Thomas Markle pleads not guilty in Los Angeles to child sexual abuse material charges",
-      "summary": "Thomas Wayne Markle, the estranged father of Meghan, the Duchess of Sussex, pleaded not guilty on Thursday to charges that he kept child sexual abuse material, including photos where officials say Markle himself was pictured with prepubescent children.\nMarkle appeared at the arraignment in federal c",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T23:01:58.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377657/thomas-markle-pleads-not-guilty-los-angeles-child-sexual-abuse-material-charges"
-    },
-    {
-      "id": "news-58",
+      "id": "news-94",
       "headline": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
       "summary": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
       "urgency": "important",
@@ -1064,7 +1712,25 @@
       "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers"
     },
     {
-      "id": "news-59",
+      "id": "news-95",
+      "headline": "US House demands end to Iran war in fresh rebuke to Trump - France 24",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOUS1uVmx6Vnp6VFVQb1BiSG95XzctSTFfNW8zME4yY0Z4WlBBQ1o5R3cyRGxOZG14N19Va3NZTGkzaHlhUUlHbkQwcDMwYnNINmVyVlhYVkVFWVZJOUVyZGVRY0l1ckY2OXV6UVlWcWZHdnVuQmRkNC1VNXVEUVZBR0xxZnAxT1c4a08yOTJQZXJKMXV0Ymc3MkRkN0M0SGRxU3VBUHpvOA?oc=5\" target=\"_blank",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-10T22:57:32.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUS1uVmx6Vnp6VFVQb1BiSG95XzctSTFfNW8zME4yY0Z4WlBBQ1o5R3cyRGxOZG14N19Va3NZTGkzaHlhUUlHbkQwcDMwYnNINmVyVlhYVkVFWVZJOUVyZGVRY0l1ckY2OXV6UVlWcWZHdnVuQmRkNC1VNXVEUVZBR0xxZnAxT1c4a08yOTJQZXJKMXV0Ymc3MkRkN0M0SGRxU3VBUHpvOA?oc=5"
+    },
+    {
+      "id": "news-96",
       "headline": "Civil Engineer Squadron Builds Drone Replicas for EOD Training",
       "summary": "Airmen at Little Rock Air Force Base, Ark., saved an estimated $60,000 a year by building replica training drones that give service members hands-on practice responding to a growing battlefield threat.",
       "urgency": "info",
@@ -1082,7 +1748,25 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4673455/civil-engineer-squadron-builds-drone-replicas-for-eod-training/"
     },
     {
-      "id": "news-60",
+      "id": "news-97",
+      "headline": "Israel’s 2026 Election: What to Know About Gadi Eisenkot’s New Government - American Jewish Committee",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE1nWU5HOVo3NW52dF9tZVdOY2xDREM4bGNBZEw1ZmFjSUh6SEZzSFRWS1lQT19rWl92Ump6NEN5MUJSb1ZhVm1HdDN4STBxMUxWTlotdXo1b24yOUw1clVMNDRYTGlUYVNiOVVTcWM3T3dTakpGNEVNM1VKZy1ZRFlseTJKblVIQjRZN2RpRk5mMV85TmZGbDFsUQ?oc=5\" target=\"_blank\"&gt;Israel’s 20",
+      "urgency": "important",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-10T22:42:59.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE1nWU5HOVo3NW52dF9tZVdOY2xDREM4bGNBZEw1ZmFjSUh6SEZzSFRWS1lQT19rWl92Ump6NEN5MUJSb1ZhVm1HdDN4STBxMUxWTlotdXo1b24yOUw1clVMNDRYTGlUYVNiOVVTcWM3T3dTakpGNEVNM1VKZy1ZRFlseTJKblVIQjRZN2RpRk5mMV85TmZGbDFsUQ?oc=5"
+    },
+    {
+      "id": "news-98",
       "headline": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
       "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
       "urgency": "info",
@@ -1095,30 +1779,12 @@
           "category": "global_media"
         }
       ],
-      "timestamp": "2026-12-10T22:41:59.000Z",
+      "timestamp": "2026-12-10T22:42:00.000Z",
       "widgetType": "news",
       "link": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html"
     },
     {
-      "id": "news-61",
-      "headline": "Don McLean, who wrote the masterpiece eulogy American Pie, dies at 81",
-      "summary": "Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations, died on Thursday. He was 81.\nMcLean died at a hospital in Palm Springs, California, of cardiac arrest brought on by complication",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:38:43.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377656/don-mclean-who-wrote-masterpiece-eulogy-american-pie-dies-81"
-    },
-    {
-      "id": "news-62",
+      "id": "news-99",
       "headline": "'A sense of pride in Blackness and a sense of common purpose among Black people on the rise'",
       "summary": "François Picard is pleased to welcome Howard French, Professor, Graduate School of Journalism, Columbia University, Author of \"The Second Emancipation: Nkrumah, Pan-Africanism and Global Blackness at High Tide\". When Ghana gained independence from Britain in 1957, the event was closely followed by t",
       "urgency": "breaking",
@@ -1134,672 +1800,6 @@
       "timestamp": "2026-12-10T22:35:10.000Z",
       "widgetType": "news",
       "link": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise"
-    },
-    {
-      "id": "news-63",
-      "headline": "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
-      "summary": "Jim Himes, the top Democrat on the US House Intelligence Committee, said Thursday that the affair between Nvidia chief Jensen Huang and a woman suspected of links to Chinese intelligence was \"a counterintelligence catastrophe.\" Speaking after Huang appeared before the panel behind closed doors, Hime",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:34:44.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker"
-    },
-    {
-      "id": "news-64",
-      "headline": "After 8-year journey, a pair of probes can start unlocking Mercury’s mysteries",
-      "summary": "Having achieved one of the most technically complex planetary voyages ever flown, scientists hope to answer questions about the evolution of our solar system.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Washington Post",
-          "logo": "https://www.google.com/s2/favicons?domain=washingtonpost.com&sz=32",
-          "url": "https://washingtonpost.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:30:02.000Z",
-      "widgetType": "news",
-      "link": "https://www.washingtonpost.com/world/2026/12/10/bepicolombo-mission-puts-probes-mercurys-orbit-after-8-year-journey/"
-    },
-    {
-      "id": "news-65",
-      "headline": "Why is the UK blocking visitor visas for Eritreans?",
-      "summary": "The most recent crackdown on immigration from the British government.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:19:37.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
-    },
-    {
-      "id": "news-66",
-      "headline": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-      "summary": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. \"Compliance alone is not enough,\" Huang said in a statement prepare",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:15:25.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion"
-    },
-    {
-      "id": "news-67",
-      "headline": "Iranian attack that killed U.S. soldiers wounded more than previously known",
-      "summary": "Under the Trump administration, the Defense Department's accounting of wartime casualties has faced scrutiny on Capitol Hill.",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Washington Post",
-          "logo": "https://www.google.com/s2/favicons?domain=washingtonpost.com&sz=32",
-          "url": "https://washingtonpost.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:10:08.000Z",
-      "widgetType": "news",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/10/iranian-attack-that-killed-us-troops-left-more-wounded-than-previously-known/"
-    },
-    {
-      "id": "news-68",
-      "headline": "Gaza Remains in Limbo as Eisenkot Takes Over - Foreign Policy",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPelp5TWlzT2ZXZDRLU1BKV2tnTDdYUmxnZGZ2T05Eajl2TmN2a3pCWk9Zd19CYzRrSFcxSVFPODB6Ymhadm9PRUd0T3YyVDdVN1ByZE5FVlNxY1g0aUNrS2U1WFBpTTFzUEV1dTh5NDFXd25XSGJ4WEV2RzJOS0MxOWFzTWpTYzZJa2s1NG5kOXgtRVhEUlRaaVFUWS1ET1VJalhjT2NqUQ?oc=5\" target=\"_blank",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:09:46.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPelp5TWlzT2ZXZDRLU1BKV2tnTDdYUmxnZGZ2T05Eajl2TmN2a3pCWk9Zd19CYzRrSFcxSVFPODB6Ymhadm9PRUd0T3YyVDdVN1ByZE5FVlNxY1g0aUNrS2U1WFBpTTFzUEV1dTh5NDFXd25XSGJ4WEV2RzJOS0MxOWFzTWpTYzZJa2s1NG5kOXgtRVhEUlRaaVFUWS1ET1VJalhjT2NqUQ?oc=5"
-    },
-    {
-      "id": "news-69",
-      "headline": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-      "summary": "Pillay extolled UN genocide report criticised by US, Israel during Nobel Peace Prize ceremony in Oslo.",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:04:32.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
-    },
-    {
-      "id": "news-70",
-      "headline": "China, US unlikely to reach Miami consensus on military crisis communication, sources say",
-      "summary": "Washington and Beijing are in discussions to finalise a draft agreement on military crisis communication and prevention but it is unlikely their leaders will reach a consensus during talks in Miami next week, according to sources.\nOne person with direct knowledge of the discussions said the defence-",
-      "urgency": "important",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T22:00:13.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/china/military/article/3377543/china-us-unlikely-reach-miami-consensus-military-crisis-communication-sources-say"
-    },
-    {
-      "id": "news-71",
-      "headline": "Sudan RSF chief says three and a half year war isn't his fault",
-      "summary": "In tonight's programme, the Nobel Peace Prize winner South-Africa's Navi Pillay slammed both the United States and Russia for their \"disgraceful\" attacks on the International Criminal Court as she accepted her award in Oslo. Also, in a rare interview with AP journalist Sam Mednick, RSF chief Mohamme",
-      "urgency": "breaking",
-      "topic": "sudan",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:46:58.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault"
-    },
-    {
-      "id": "news-72",
-      "headline": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-      "summary": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:44:43.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss"
-    },
-    {
-      "id": "news-73",
-      "headline": "Israel's economy poised for post-Netanyahu era",
-      "summary": "Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen H",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:43:57.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
-    },
-    {
-      "id": "news-74",
-      "headline": "Netanyahu leaves an Israel more powerful, more isolated and more divided",
-      "summary": "Even in a nation where turmoil is the norm, the past 48 months of Benjamin Netanyahu’s governance will be remembered for shocking upheaval at home and abroad.",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Washington Post",
-          "logo": "https://www.google.com/s2/favicons?domain=washingtonpost.com&sz=32",
-          "url": "https://washingtonpost.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:41:33.000Z",
-      "widgetType": "news",
-      "link": "https://www.washingtonpost.com/world/2026/12/10/netanyahu-leaves-an-israel-more-powerful-more-isolated-more-divided/"
-    },
-    {
-      "id": "news-75",
-      "headline": "In a first, Canada has secretly launched its own overseas spy service, Carney says",
-      "summary": "For the past 18 months, Canadian intelligence officials have been secretly recruiting agents and deploying them to countries around the world, where they are now operating.\nThe secret operation, code-named Arcturus after a red giant star in the northern constellation Bootes, was known to only a sele",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:37:27.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney"
-    },
-    {
-      "id": "news-76",
-      "headline": "US Muslim group demands federal probe after emailed threats sent to mosques",
-      "summary": "More than a dozen Islamic centres are on high alert after synchronised threats were logged across multiple states.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:36:58.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss"
-    },
-    {
-      "id": "news-77",
-      "headline": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
-      "summary": "François Picard is pleased to welcome Fabrice Pothier, CEO at the Rasmussen Global think tank, former NATO director of policy planning. “There is some discontent simmering at the surface.” Pothier points to the contrast between the Russian president's account of the war and the situation inside Russ",
-      "urgency": "breaking",
-      "topic": "ukraine-russia",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:33:10.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home"
-    },
-    {
-      "id": "news-78",
-      "headline": "Is Kim leaning towards Deng Xiaoping-style reforms in North Korea?",
-      "summary": "North Korean leader Kim Jong-un’s recent state visit to China raises a question that has hovered over the Korean peninsula for more than four decades: is North Korea finally prepared to attempt the kind of economic transformation that Deng Xiaoping launched in China in the late 1970s?\nIt was the fir",
-      "urgency": "breaking",
-      "topic": "korea",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:30:07.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/opinion/asia-opinion/article/3377188/kim-leaning-towards-deng-xiaoping-style-reforms-north-korea"
-    },
-    {
-      "id": "news-79",
-      "headline": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
-      "summary": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:29:50.000Z",
-      "widgetType": "news",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html"
-    },
-    {
-      "id": "news-80",
-      "headline": "France’s Marine Le Pen says she will not speak English if she wins presidency",
-      "summary": "Far-right presidential front runner Marine Le Pen said she had abandoned efforts to learn English, insisting that France’s president should champion the French language.\nFrance often views French as a key component of national identity and has long fretted about the erosion of its language under Eng",
-      "urgency": "important",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:24:15.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency"
-    },
-    {
-      "id": "news-81",
-      "headline": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-      "summary": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:23:28.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss"
-    },
-    {
-      "id": "news-82",
-      "headline": "Ukraine National Bank governor resigns, citing strained relationship with Zelensky - The Kyiv Independent",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjNULUh3ZWlONl9OMDlqQ193TDMzczRZU0lFdzdpN0tOOEp5MzZTQ0VZaVhEVVJfNWhIN1BiLXd2SS1vZTJjNDRMb082VWU2emUtcXJPRlQ5YWZVekl0dzFPeTMxMTdlcENKUWV4Z0hLMEhfR3UyMVJBWkRRNGpOTkk4bldFSXJoT2VRNnJNZzNSUFFvdFFJTTM0UWxyZy1FMUhkeV9xUlVWM3YtaFJz?oc=5\" targ",
-      "urgency": "info",
-      "topic": "ukraine-russia",
-      "sources": [
-        {
-          "name": "Kyiv Independent",
-          "logo": "https://www.google.com/s2/favicons?domain=kyivindependent.com&sz=32",
-          "url": "https://kyivindependent.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:23:27.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjNULUh3ZWlONl9OMDlqQ193TDMzczRZU0lFdzdpN0tOOEp5MzZTQ0VZaVhEVVJfNWhIN1BiLXd2SS1vZTJjNDRMb082VWU2emUtcXJPRlQ5YWZVekl0dzFPeTMxMTdlcENKUWV4Z0hLMEhfR3UyMVJBWkRRNGpOTkk4bldFSXJoT2VRNnJNZzNSUFFvdFFJTTM0UWxyZy1FMUhkeV9xUlVWM3YtaFJz?oc=5"
-    },
-    {
-      "id": "news-83",
-      "headline": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-      "summary": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:08:34.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss"
-    },
-    {
-      "id": "news-84",
-      "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "BBC World",
-          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
-          "url": "https://bbc.com/news",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T21:05:53.000Z",
-      "widgetType": "news",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-      "id": "news-85",
-      "headline": "Amid strain with U.S., Canada to launch its own foreign intelligence agency",
-      "summary": "In his new foreign policy, Prime Minister Mark Carney is attempting to reduce Canadian dependence on the United States.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Washington Post",
-          "logo": "https://www.google.com/s2/favicons?domain=washingtonpost.com&sz=32",
-          "url": "https://washingtonpost.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:55:18.000Z",
-      "widgetType": "news",
-      "link": "https://www.washingtonpost.com/world/2026/12/10/amid-strains-with-us-canada-launch-its-own-foreign-intelligence-agency/"
-    },
-    {
-      "id": "news-86",
-      "headline": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-      "summary": "Israeli lawmakers voted on Thursday to approve the government of former general Gadi Eisenkot, making him the country's next prime minister and replacing veteran leader Benjamin Netanyahu. Fifty-eight lawmakers voted in favour and 50 against Eisenkot's government, with 12 lawmakers abstaining or abs",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:54:44.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu"
-    },
-    {
-      "id": "news-87",
-      "headline": "Israel’s Gadi Eisenkot ousts Netanyahu, takes power with fragile new government",
-      "summary": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu ⁠as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader’s grip on power but faces daunting challenges at home and abroad.\nEisenkot, 66, won by a 58-50 vote with 11 ",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:43:49.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/world/middle-east/article/3377653/israels-gadi-eisenkot-ousts-netanyahu-takes-power-fragile-new-government"
-    },
-    {
-      "id": "news-88",
-      "headline": "Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer Eisenkot",
-      "summary": "Benjamin Netanyahu survived for three decades on and off at the top of Israeli politics, making him the country's longest serving prime minister. The eternal political survivor finally lost his bid to continue on Thursday, outmanoeuvred by a newcomer, former head of the IDF Gadi Eisenkot.",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:43:27.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer"
-    },
-    {
-      "id": "news-89",
-      "headline": "Sindarov beats Gukesh to become world chess champion",
-      "summary": "Uzbek grandmaster Javokhir Sindarov has defeated India&#039;s Gukesh Dommaraju to become world chess champion.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:42:20.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss"
-    },
-    {
-      "id": "news-90",
-      "headline": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-      "summary": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
-      "urgency": "breaking",
-      "topic": "ukraine-russia",
-      "sources": [
-        {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:40:48.000Z",
-      "widgetType": "news",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
-    },
-    {
-      "id": "news-91",
-      "headline": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
-      "summary": "Days after Elon Musk’s SpaceX denied reports that Iran had used Starlink to attack US forces, FRANCE 24 uncovered a photograph of the satellite internet equipment within the ranks of Iran’s Revolutionary Guards. The image, published on a Telegram channel close to the Iranian military, was deleted fo",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:40:32.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals"
-    },
-    {
-      "id": "news-92",
-      "headline": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament - PBS",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQOHZwSFNfdmxjZGwyS2VNUG9SSVZMM29Nc294RVpveEVSRmM0Q0xfWFlVX1pCWnlCUHlHQk04cjlubXFNTXpoMkU4bDYyX3U4RXViRmlUelR2WVI3bUNqMS14ZUR5NWRvdGlLNGsyOG91bU5XaWsyUjFwbWlObWlCazFPMUlXTm05X29UakJNQlhuVjJVWFE0YjkxVUo1R3lIS21Sc2tpOHNreHg2b0lwTFk2SEFocmM",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:39:48.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOHZwSFNfdmxjZGwyS2VNUG9SSVZMM29Nc294RVpveEVSRmM0Q0xfWFlVX1pCWnlCUHlHQk04cjlubXFNTXpoMkU4bDYyX3U4RXViRmlUelR2WVI3bUNqMS14ZUR5NWRvdGlLNGsyOG91bU5XaWsyUjFwbWlObWlCazFPMUlXTm05X29UakJNQlhuVjJVWFE0YjkxVUo1R3lIS21Sc2tpOHNreHg2b0lwTFk2SEFocmM?oc=5"
-    },
-    {
-      "id": "news-93",
-      "headline": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-      "summary": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:36:03.000Z",
-      "widgetType": "news",
-      "link": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
-    },
-    {
-      "id": "news-94",
-      "headline": "States Reveal Proposal Details for Next Great American Base",
-      "summary": "Eighteen states submitted self-nominations to host the Next Great American Base in one of 37 locations for up to 25,000 service members, supporting the missions of today with the capacity and flexibility to meet future needs.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "US Pentagon",
-          "logo": "https://www.google.com/s2/favicons?domain=defense.gov&sz=32",
-          "url": "https://defense.gov",
-          "category": "government"
-        }
-      ],
-      "timestamp": "2026-12-10T20:31:00.000Z",
-      "widgetType": "news",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4673299/states-reveal-proposal-details-for-next-great-american-base/"
-    },
-    {
-      "id": "news-95",
-      "headline": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-      "summary": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:22:42.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss"
-    },
-    {
-      "id": "news-96",
-      "headline": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-      "summary": "Israeli Knesset votes 58-50 to install the ex-military chief&#039;s new government, in rebuke of Netanyahu&#039;s tenure.",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:21:38.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss"
-    },
-    {
-      "id": "news-97",
-      "headline": "Gunmen kill teacher and abduct students in Nigeria school raid",
-      "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "BBC World",
-          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
-          "url": "https://bbc.com/news",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:21:05.000Z",
-      "widgetType": "news",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-      "id": "news-98",
-      "headline": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
-      "summary": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:16:13.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government"
-    },
-    {
-      "id": "news-99",
-      "headline": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-      "summary": "&lt;p&gt;‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment&lt;/p&gt;&lt;p&gt;The buyer of the $5.8m (£4.4m) “&lt;a href=\"https://www.theguardian.com/uk-news/2026/dec/09/princess-diana-revenge-dress-auction\"&gt;revenge dress&lt;/a&gt;",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
-          "url": "https://theguardian.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-10T20:13:00.000Z",
-      "widgetType": "news",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed"
     }
   ],
   "financials": {
