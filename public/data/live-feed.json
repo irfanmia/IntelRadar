@@ -1,10 +1,82 @@
 {
-  "lastUpdated": "2026-12-11T20:50:25.926Z",
+  "lastUpdated": "2026-12-11T21:29:10.927Z",
   "news": [
     {
       "id": "news-0",
+      "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "urgency": "breaking",
+      "topic": "ukraine-russia",
+      "sources": [
+        {
+          "name": "BBC World",
+          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
+          "url": "https://bbc.com/news",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T21:09:39.000Z",
+      "widgetType": "news",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+      "id": "news-1",
+      "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+      "urgency": "breaking",
+      "topic": "ukraine-russia",
+      "sources": [
+        {
+          "name": "NY Times",
+          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
+          "url": "https://nytimes.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T21:05:26.000Z",
+      "widgetType": "news",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+    },
+    {
+      "id": "news-2",
+      "headline": "U.K. investigates alleged breach of public figures’ passport data",
+      "summary": "A cybersecurity researcher claimed he accessed passport details of Prince Harry and Meghan, OpenAI chief Sam Altman, Microsoft co-founder Bill Gates and others.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Washington Post",
+          "logo": "https://www.google.com/s2/favicons?domain=washingtonpost.com&sz=32",
+          "url": "https://washingtonpost.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T20:59:56.000Z",
+      "widgetType": "news",
+      "link": "https://www.washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data/"
+    },
+    {
+      "id": "news-3",
+      "headline": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
+      "summary": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "NY Times",
+          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
+          "url": "https://nytimes.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T20:48:57.000Z",
+      "widgetType": "news",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
+    },
+    {
+      "id": "news-4",
       "headline": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
-      "summary": "U.S. president says Russia will halt hostilities from Dec. 31 to Jan. 2, and from Jan. 6 to Jan. 8.",
+      "summary": "Ukrainian President Volodymyr Zelensky confirmed a temporary ceasefire and a prisoner exchange after his own call with President Donald Trump on Friday.",
       "urgency": "breaking",
       "topic": "ukraine-russia",
       "sources": [
@@ -20,7 +92,7 @@
       "link": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/"
     },
     {
-      "id": "news-1",
+      "id": "news-5",
       "headline": "Shooting at Milwaukee Islamic Center appears to have 'multiple victims', says mayor's office",
       "summary": "Police in Milwaukee were responding Friday to a shooting at the Islamic Dawa Center where there were possibly \"multiple victims”, according to the mayor’s office. Police described the scene as active and said more information would be available soon.",
       "urgency": "info",
@@ -38,7 +110,7 @@
       "link": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office"
     },
     {
-      "id": "news-2",
+      "id": "news-6",
       "headline": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
       "summary": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
       "urgency": "info",
@@ -56,8 +128,8 @@
       "link": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"
     },
     {
-      "id": "news-3",
-      "headline": "Police responding to reported shooting at Milwaukee Islamic centre in US",
+      "id": "news-7",
+      "headline": "Police responding to shooting at Milwaukee Islamic centre in US",
       "summary": "This is a breaking news story.",
       "urgency": "breaking",
       "topic": "general",
@@ -74,7 +146,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
     },
     {
-      "id": "news-4",
+      "id": "news-8",
       "headline": "Can Gadi Eisenkot deliver political change in Israel?",
       "summary": "New Israeli prime minister is leading a politically disparate coalition government.",
       "urgency": "info",
@@ -92,7 +164,7 @@
       "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
     },
     {
-      "id": "news-5",
+      "id": "news-9",
       "headline": "Man who won $38 million over alleged abuse at New Hampshire youth centre must fight case again",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136617673.cms\" /&gt;<![CDATA[A New Hampshire man’s $38 million award over alleged abuse at a state-run youth detention centre has been overturned. The state Supreme Cou",
       "urgency": "breaking",
@@ -110,7 +182,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-new-hampshire-man-went-to-court-over-abuse-he-said-he-suffered-in-state-custody-in-the-1990s-and-won-a-38-million-jury-verdict-in-2024-he-must-now-prove-the-states-responsibility-all-over-again/articleshow/136617673.cms"
     },
     {
-      "id": "news-6",
+      "id": "news-10",
       "headline": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
       "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
       "urgency": "breaking",
@@ -128,7 +200,7 @@
       "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
     },
     {
-      "id": "news-7",
+      "id": "news-11",
       "headline": "UK PM Burnham details 54 Man City events after criticism of links to club",
       "summary": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club&#039;s owners.",
       "urgency": "info",
@@ -146,25 +218,7 @@
       "link": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss"
     },
     {
-      "id": "news-8",
-      "headline": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
-      "summary": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T20:19:01.000Z",
-      "widgetType": "news",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
-    },
-    {
-      "id": "news-9",
+      "id": "news-12",
       "headline": "US lashes out at Russia on Sudan, despite apparent alignment on UAE UN bid - Reuters",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXQyazFHbGZ3RXhJbmpvUnBHOXQxQ2pwQThkcmxiaTBFb1NmWEZOQ3MybWZpOHVTUTZnMTlPVGlYZm9PY1lURUlaUi1pdklvS2dhbGlPOGhNQktMRWoyWTJieERKR1FlTWRKOE9wakdYc0ZxOTMtYmdTRTFINU01YVlYamlOaGhhQWk3Rlo3Nndsd1dhRXBUZ0pDYTlYRVQyc0ZrdXdEWFVqb0lvc1VzSkJn?oc=5\" ",
       "urgency": "info",
@@ -182,7 +236,7 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXQyazFHbGZ3RXhJbmpvUnBHOXQxQ2pwQThkcmxiaTBFb1NmWEZOQ3MybWZpOHVTUTZnMTlPVGlYZm9PY1lURUlaUi1pdklvS2dhbGlPOGhNQktMRWoyWTJieERKR1FlTWRKOE9wakdYc0ZxOTMtYmdTRTFINU01YVlYamlOaGhhQWk3Rlo3Nndsd1dhRXBUZ0pDYTlYRVQyc0ZrdXdEWFVqb0lvc1VzSkJn?oc=5"
     },
     {
-      "id": "news-10",
+      "id": "news-13",
       "headline": "Firefighters battle truck blaze amid high winds in Arkansas",
       "summary": "Dramatic body camera footage shows firefighters attempting to extinguish a burning semi-truck in Little Rock, Arkansas.",
       "urgency": "info",
@@ -200,7 +254,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/firefighters-battle-truck-blaze-amid-high-winds-in-arkansas?traffic_source=rss"
     },
     {
-      "id": "news-11",
+      "id": "news-14",
       "headline": "Ex-Morocco coach Regragui in ‘very advanced talks’ with Rennes - Arab News",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkxtTi05T3pLdTFFS3A2M1R1Z1d1b0NqbUp6eVlBUDdQcDN1aUF5SVl3UmNEazlDRllhZHFtU1ZHdHhfd0cyXzhuYnEtSjZReHh2VFhkYy1hZHQ2M0NLWk9pTUpBV3BXcGxDVzNURU9PVlgwLXE3NGZtcEUzYm9UTDJScUk2dkVpbHNjN25ac01ZU3ladVhIT3FfamFUVFRCWk5DRw?oc=5\" target=\"_blank\"&gt",
       "urgency": "info",
@@ -218,7 +272,7 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkxtTi05T3pLdTFFS3A2M1R1Z1d1b0NqbUp6eVlBUDdQcDN1aUF5SVl3UmNEazlDRllhZHFtU1ZHdHhfd0cyXzhuYnEtSjZReHh2VFhkYy1hZHQ2M0NLWk9pTUpBV3BXcGxDVzNURU9PVlgwLXE3NGZtcEUzYm9UTDJScUk2dkVpbHNjN25ac01ZU3ladVhIT3FfamFUVFRCWk5DRw?oc=5"
     },
     {
-      "id": "news-12",
+      "id": "news-15",
       "headline": "Qatar coach Lopetegui falls before Asian Cup with Martinez lined up",
       "summary": "Qatar coach Julen Lopetegui leaves before postponed Asian Cup with Roberto Martinez set to be hired",
       "urgency": "info",
@@ -236,7 +290,7 @@
       "link": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss"
     },
     {
-      "id": "news-13",
+      "id": "news-16",
       "headline": "Elon Musk plans Mississippi noise wall: 64-foot barrier taller than the Great Wall of China to contain noise as residents object",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136666552.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -254,7 +308,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/elon-musk-to-build-a-wall-taller-than-the-great-wall-of-china-around-his-data-center-as-mississippi-residents-sue-musk-for-noise-i-take-two-migraine-pills-a-day-im-taking-nausea-pills-nonstop-because-i-can-constantly-feel-the-vibration/articleshow/136666552.cms"
     },
     {
-      "id": "news-14",
+      "id": "news-17",
       "headline": "The growing might of the radical right, Putin’s “Blinkers” & The Eisenkot Era.",
       "summary": "On the penultimate The World This Week of the Year, we examine:",
       "urgency": "info",
@@ -272,8 +326,8 @@
       "link": "https://www.france24.com/en/tv-shows/the-world-this-week/20261211-the-growing-might-of-the-radical-right-putin-s-blinkers-the-eisenkot-era"
     },
     {
-      "id": "news-15",
-      "headline": "Tyson Fury vs Anthony Joshua LIVE: Heavyweight boxing fight",
+      "id": "news-18",
+      "headline": "Tyson Fury vs Anthony Joshua LIVE: WBA Heavyweight boxing title fight",
       "summary": "Follow updates with live build-up and analysis ahead of our text commentary stream covering the all-British fight.",
       "urgency": "info",
       "topic": "general",
@@ -290,7 +344,7 @@
       "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss"
     },
     {
-      "id": "news-16",
+      "id": "news-19",
       "headline": "Choosing the UN's 'final boss'",
       "summary": "The role of UN Secretary-General is frequently described as the hardest job in the world.\n \n\n \nIt means providing leadership to an organisation of 194 member states, each with their own interests, within a system where five permanent members of the Security Council – the P5 – can, and regularly do, ",
       "urgency": "info",
@@ -308,7 +362,7 @@
       "link": "https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss"
     },
     {
-      "id": "news-17",
+      "id": "news-20",
       "headline": "US Dems make last-minute push to stop Iran war funding in shutdown standoff - Al Jazeera",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXF",
       "urgency": "breaking",
@@ -326,7 +380,7 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5"
     },
     {
-      "id": "news-18",
+      "id": "news-21",
       "headline": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
       "summary": "Manchester City entertain Chelsea in the Premier League on Saturday with both sides hoping to stay in title race.",
       "urgency": "info",
@@ -344,7 +398,7 @@
       "link": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss"
     },
     {
-      "id": "news-19",
+      "id": "news-22",
       "headline": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
       "summary": "Democrats decry &#039;corrupt scheme&#039; as White House maintains use of settlement funds &#039;vetted&#039; and legal.",
       "urgency": "info",
@@ -362,7 +416,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss"
     },
     {
-      "id": "news-20",
+      "id": "news-23",
       "headline": "US voters want engagement with Beijing, not a war over Taiwan, new poll finds",
       "summary": "A new poll suggests American voters favour a less confrontational approach to China, reinforcing signs of a warming in US public attitudes towards Beijing seen in other recent surveys. It also finds that voters remain reluctant to risk war with Beijing over Taiwan.\nThe findings come days before Pres",
       "urgency": "breaking",
@@ -380,7 +434,7 @@
       "link": "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds"
     },
     {
-      "id": "news-21",
+      "id": "news-24",
       "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
       "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
       "urgency": "info",
@@ -398,25 +452,7 @@
       "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
     },
     {
-      "id": "news-22",
-      "headline": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
-      "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.",
-      "urgency": "info",
-      "topic": "ukraine-russia",
-      "sources": [
-        {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T19:37:14.000Z",
-      "widgetType": "news",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
-    },
-    {
-      "id": "news-23",
+      "id": "news-25",
       "headline": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
       "summary": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
       "urgency": "info",
@@ -434,7 +470,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss"
     },
     {
-      "id": "news-24",
+      "id": "news-26",
       "headline": "Punch the monkey dies in Japanese zoo",
       "summary": "Punch, the Japanese macaque who captured hearts worldwide by clinging to a stuffed orangutan toy, has died.",
       "urgency": "info",
@@ -452,7 +488,43 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss"
     },
     {
-      "id": "news-25",
+      "id": "news-27",
+      "headline": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "BBC Africa",
+          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
+          "url": "https://bbc.com/news",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T19:32:10.000Z",
+      "widgetType": "news",
+      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+      "id": "news-28",
+      "headline": "A tanker attacked in Gulf of Aden, Trump invites Eisenkot to the White House, and more Mideast news - Newsday",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVG9OeEk1OE5VbzNfTG51UGJGZUJsSFNNc0xkcXoxMTcwcko3MXIwZElGc0QxT3l1WTVaNGtaQW9NM0hHaGhjSzg2ZjdJeEU0QjRHVmlyTUJubzFBUGQzOTByMFBhVS1sMHA5LVVSZ3F0RU1JR0E?oc=5\" target=\"_blank\"&gt;A tanker attacked in Gulf of Aden, Trump invites Eisenkot to t",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T19:29:56.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVG9OeEk1OE5VbzNfTG51UGJGZUJsSFNNc0xkcXoxMTcwcko3MXIwZElGc0QxT3l1WTVaNGtaQW9NM0hHaGhjSzg2ZjdJeEU0QjRHVmlyTUJubzFBUGQzOTByMFBhVS1sMHA5LVVSZ3F0RU1JR0E?oc=5"
+    },
+    {
+      "id": "news-29",
       "headline": "Tennessee appeals court revives widow's inheritance claims after a divorce deal was filed too late",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136618668.cms\" /&gt;<![CDATA[Debra Read and Kenneth Ray Read had a divorce agreement that remained unfiled at the time of his death. Following Kenneth's passing, Debra ",
       "urgency": "info",
@@ -470,7 +542,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-tennessee-woman-signed-a-divorce-agreement-in-2024-but-her-husband-died-ten-days-before-it-was-filed-in-court-appeals-judges-have-now-overturned-a-ruling-that-denied-her-inheritance-rights-as-his-widow/articleshow/136618668.cms"
     },
     {
-      "id": "news-26",
+      "id": "news-30",
       "headline": "How the UAE Uses Gulf Festival Season to Artwash Its Role in Sudan’s War - OkayAfrica",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN19mb3RKNXZRaGhyeEM5SzdfbWNWR3Z0Y0lWU1l6dHAzUi1jSkRpSTZxZ3VHMTZuZWpsRlFYcmg0Ylc3WXU4dUZ2WWNaQnBNdlE5ZFNsQVNvYWFzbGhQazVyZWhlNkVTQ3F3UkloSGlJWmpFV2VFRmsyaHV2Q0I4YWFiYVo5QmVsQXpXVlEtRDBnMkw5SUNBQTNRQloxUWQ3clRPWmx0bWtXUQ?oc=5\" target=\"_b",
       "urgency": "breaking",
@@ -488,7 +560,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN19mb3RKNXZRaGhyeEM5SzdfbWNWR3Z0Y0lWU1l6dHAzUi1jSkRpSTZxZ3VHMTZuZWpsRlFYcmg0Ylc3WXU4dUZ2WWNaQnBNdlE5ZFNsQVNvYWFzbGhQazVyZWhlNkVTQ3F3UkloSGlJWmpFV2VFRmsyaHV2Q0I4YWFiYVo5QmVsQXpXVlEtRDBnMkw5SUNBQTNRQloxUWQ3clRPWmx0bWtXUQ?oc=5"
     },
     {
-      "id": "news-27",
+      "id": "news-31",
       "headline": "Trump weighs additional strikes as Iran war passes 9-month mark - NewsNation",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNajRhemVXN0UwdnBENG9aWmlXVndDeEIyM01UWjJCSk5lRHgtZTlpWGFCRnhua3dBeEd2THZTWVVLVjNDVm44aTh5Qk5SMll4OHhqWEJaMDFYSzA4bENCcWJ4XzNBV1ltTFNTYnExZFhrdjd6azlPUW5PanBxWE5mRU5HZi3SAYoBQVVfeXFMUEU1VTQwdUVhSlU2emVnQ3ZfYXpoN0pzT1gzU0Y1cDk2Qm5zMWg2YnB",
       "urgency": "breaking",
@@ -506,7 +578,7 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajRhemVXN0UwdnBENG9aWmlXVndDeEIyM01UWjJCSk5lRHgtZTlpWGFCRnhua3dBeEd2THZTWVVLVjNDVm44aTh5Qk5SMll4OHhqWEJaMDFYSzA4bENCcWJ4XzNBV1ltTFNTYnExZFhrdjd6azlPUW5PanBxWE5mRU5HZi3SAYoBQVVfeXFMUEU1VTQwdUVhSlU2emVnQ3ZfYXpoN0pzT1gzU0Y1cDk2Qm5zMWg2YnBjeU55Uk4wNnJjY1BnUUN0R1VsakZBMGZfRGlHdmpjakdTWGd4em9GSEFzeVhxQXRPQWRwX21ackdjMi1yUDZPQ3FyQ2V2Q2JDWTkzQ1EwOE8tYmdiaGJPWGJR?oc=5"
     },
     {
-      "id": "news-28",
+      "id": "news-32",
       "headline": "Kushner says ‘considerable’ work left to end Ukraine war",
       "summary": "The remarks from the US special envoy come as the Trump administration looks to restart peace negotiations.",
       "urgency": "breaking",
@@ -524,7 +596,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss"
     },
     {
-      "id": "news-29",
+      "id": "news-33",
       "headline": "Once nearly 170 kg, Kolkata entrepreneur loses 70 kg and runs his first half marathon in under 3 hours",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136644918.cms\" /&gt;<![CDATA[After years of work-related neglect, Tausif Ali, a determined entrepreneur from Kolkata, drastically changed his lifestyle. He achieved an ",
       "urgency": "info",
@@ -542,7 +614,7 @@
       "link": "https://timesofindia.indiatimes.com/life-style/people/a-kolkata-entrepreneur-once-weighed-nearly-170-kg-and-put-his-health-last-while-running-his-businesses-after-losing-around-70-kg-in-three-years-tausif-ali-completed-his-first-21-1-km-half-marathon-under-3-hours/articleshow/136644918.cms"
     },
     {
-      "id": "news-30",
+      "id": "news-34",
       "headline": "Quote of the day by American psychiatrist Frank Pittman: \"Fathering is not something perfect men do, but something that…\"",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136665995.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -560,7 +632,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-american-psychiatrist-frank-pittman-fathering-is-not-something-perfect-men-do-but-something-that-a-lesson-on-how-fatherhood-builds-patience-responsibility-and-emotional-strength/articleshow/136665995.cms"
     },
     {
-      "id": "news-31",
+      "id": "news-35",
       "headline": "Trump says Putin agrees to holiday ceasefires in Ukraine",
       "summary": "Trump says Putin agreed to Ukraine ceasefire over end-of-year holidays",
       "urgency": "breaking",
@@ -578,7 +650,7 @@
       "link": "https://gulfnews.com/world/americas/trump-says-putin-agrees-to-holiday-ceasefires-in-ukraine-1.500780668"
     },
     {
-      "id": "news-32",
+      "id": "news-36",
       "headline": "10 headlines that defined a stormy four years under Netanyahu",
       "summary": "The departing conservative coalition fundamentally changed Israel and its relationship to the Middle East and the world.",
       "urgency": "info",
@@ -596,7 +668,7 @@
       "link": "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/"
     },
     {
-      "id": "news-33",
+      "id": "news-37",
       "headline": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
       "summary": "USA and Sweden headline the group-stage games, while hosts Brazil open FIFA Women&#039;s World Cup 2027 against New Zealand.",
       "urgency": "info",
@@ -614,61 +686,25 @@
       "link": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss"
     },
     {
-      "id": "news-34",
-      "headline": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
-      "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
+      "id": "news-38",
+      "headline": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence - The New York Times",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQekFDVUtyTF9LaFczQXpSRWN4a2RDNVRxS0JUanFFc2dVN29rOTRNZkFMckozbGt4Zm96RkJfUDJTczh5STlBVjVhdTVNem5ubFRPbm05aERGQU5td1lNWTM2TTVzTEhzdFZYSkpsc0hRTVpCRkZUbEdZcUM5X1M4bGVzeENud2dSekNWajNyeHBZMzV4LThkUWhwZkFtV3c?oc=5\" target=\"_blank\"&gt;Israel",
       "urgency": "info",
       "topic": "middle-east",
       "sources": [
         {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
           "category": "global_media"
         }
       ],
       "timestamp": "2026-12-11T19:06:06.000Z",
       "widgetType": "news",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQekFDVUtyTF9LaFczQXpSRWN4a2RDNVRxS0JUanFFc2dVN29rOTRNZkFMckozbGt4Zm96RkJfUDJTczh5STlBVjVhdTVNem5ubFRPbm05aERGQU5td1lNWTM2TTVzTEhzdFZYSkpsc0hRTVpCRkZUbEdZcUM5X1M4bGVzeENud2dSekNWajNyeHBZMzV4LThkUWhwZkFtV3c?oc=5"
     },
     {
-      "id": "news-35",
-      "headline": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power - Al Jazeera",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAbo",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T19:05:37.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAboBQVVfeXFMTWhkOTRKcl9iWWZxa1FsaWpaa25xejM5MHlFMVpxU2MwUkMtT0dmY3d6MEpzTFZRaFF0Nk9lQmd4bUxNclY4eUF3dEFhRkhjWlRJLXBJWTRYaEg2dUttZVhtNEdQVGJuWUphdDJHV2dsSTllNU5jX045NlVCb2NsaTZUdGVTSEIyLWdRNzFKV3J4NTRWcEpiQnluZTRIS3hQbnNzeEJsbXltVzFiN2JacFZPQjc4UTQ4Q2h3?oc=5"
-    },
-    {
-      "id": "news-36",
-      "headline": "Kyiv car bomb kills general; 25 dead in ‘insane’ bus strikes - Honolulu Star-Advertiser",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmVHVGU4emxFY3FxUXBwVE1HQWZfTFdPNndrWDBHRmpXSF95RGk5T1kzWjBFdHB2cnA2U2tXNmJYU2tCSHJ6RE9oMllXNmUtREJxOTNLcDAyUERJUHh4akFOendHeHhqUFpaWmdmTEhldVJBb2JoeURSOFFjR2NyVUJqa2dLR2plZFRTa3pXLWhlaENPOTBOdHFvTDktcFpLUlFESTFGamVVREZ6dm82RHA0Vkg?oc=",
-      "urgency": "breaking",
-      "topic": "ukraine-russia",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T19:02:44.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmVHVGU4emxFY3FxUXBwVE1HQWZfTFdPNndrWDBHRmpXSF95RGk5T1kzWjBFdHB2cnA2U2tXNmJYU2tCSHJ6RE9oMllXNmUtREJxOTNLcDAyUERJUHh4akFOendHeHhqUFpaWmdmTEhldVJBb2JoeURSOFFjR2NyVUJqa2dLR2plZFRTa3pXLWhlaENPOTBOdHFvTDktcFpLUlFESTFGamVVREZ6dm82RHA0Vkg?oc=5"
-    },
-    {
-      "id": "news-37",
+      "id": "news-39",
       "headline": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
       "summary": "US Trade Representative Jamieson Greer on Thursday accused China and American allies of distorting global trade while defending Washington’s use of tariffs, setting a combative tone as Washington hosts leaders of the Group of 20 (G20) economies, including China, next week in Miami.\n“China, which pur",
       "urgency": "important",
@@ -686,7 +722,7 @@
       "link": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit"
     },
     {
-      "id": "news-38",
+      "id": "news-40",
       "headline": "H-2B visa? No problem: Trump administration expands visa program that allows Trump's resorts to hire foreign workers for housekeeping, restaurants",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136665857.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -704,7 +740,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/h-2b-visa-no-problem-trump-administration-expands-visa-program-that-allows-trumps-resorts-to-hire-foreign-workers-for-housekeeping-restaurants/articleshow/136665857.cms"
     },
     {
-      "id": "news-39",
+      "id": "news-41",
       "headline": "Eritreans flee to the mountains as military call-up intensifies",
       "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
       "urgency": "info",
@@ -722,7 +758,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-40",
+      "id": "news-42",
       "headline": "The New York Times. . Palestinians in Gaza and the Israeli-occupied West Bank said they were hopeful but unsure that Israel’s new prime minister, Gadi Eisenkot, would bring change after he ousted Benjamin Netanyahu’s government on Thursday. https://nytimes.visitlink.me/6GmnhN - Facebook",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmttN2R3UXZ5U1Z6MmttSDZueERiNTZDWnFBT05LVm5CQU5rYWZ6eHZnU0M4eHZNWFo3LTVrUjk1Sl9DNjRsZzVGTmZtc1NtY2tvTjNJZ0hoOUoyS0lEcExsVTJFdlY4N2s4V0FZZS1qWVRSWTAwb290MU1Tb1RWQ1Vvc19mbE15TGpadG1KTVJwX2NUY09VQmhvSUMzWFhaMlR6UDM3eDh0MzljcmdVR1B0ejdFNTl",
       "urgency": "info",
@@ -740,7 +776,7 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmttN2R3UXZ5U1Z6MmttSDZueERiNTZDWnFBT05LVm5CQU5rYWZ6eHZnU0M4eHZNWFo3LTVrUjk1Sl9DNjRsZzVGTmZtc1NtY2tvTjNJZ0hoOUoyS0lEcExsVTJFdlY4N2s4V0FZZS1qWVRSWTAwb290MU1Tb1RWQ1Vvc19mbE15TGpadG1KTVJwX2NUY09VQmhvSUMzWFhaMlR6UDM3eDh0MzljcmdVR1B0ejdFNTlNNzJEWHFCaVVrMVR4UkZ3Rg?oc=5"
     },
     {
-      "id": "news-41",
+      "id": "news-43",
       "headline": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital - The New York Times",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkk4aUo3UEtTbExMN2lxNHd0U1czeHAzcFQwZ2wzR0hkV0RZX1ZFRmQyQ3g4WW0zcGVUUmVQQjVoTnlJUmUwYmVpaXB6VFRkdVlSSEJhaDhQNkstUXZ1RVdOdGE4NnhDQ3ZKYU1KZF9mS0xRRHhETVNOa3NwMlJHcjMwUmQ?oc=5\" target=\"_blank\"&gt;Car Bomb Attack, a First in Kyiv, Unnerves",
       "urgency": "breaking",
@@ -758,7 +794,7 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkk4aUo3UEtTbExMN2lxNHd0U1czeHAzcFQwZ2wzR0hkV0RZX1ZFRmQyQ3g4WW0zcGVUUmVQQjVoTnlJUmUwYmVpaXB6VFRkdVlSSEJhaDhQNkstUXZ1RVdOdGE4NnhDQ3ZKYU1KZF9mS0xRRHhETVNOa3NwMlJHcjMwUmQ?oc=5"
     },
     {
-      "id": "news-42",
+      "id": "news-44",
       "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - CNBC",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5RN1BIOUNLUDBEY3R1bEdmZXhvcFF1YXhFZTFOTVhDbS1zREl0MmZsTkRaWTVmdDYwRG1COU1kTFM1bHNUSFhxeVU4SnFRRzVndnZIallrSl8tUVNCWnFLeDBmaG5Ec3hRQ3g2by1hUDYtVWpna3ZhT05yNVdtczDSAYQBQVVfeXFMT0lHTTVLalJFVlozbGNsd1ZyVndNMl91RmpkMFFGd1cySXRCSlFQZW9URGRjdlN",
       "urgency": "info",
@@ -776,7 +812,7 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RN1BIOUNLUDBEY3R1bEdmZXhvcFF1YXhFZTFOTVhDbS1zREl0MmZsTkRaWTVmdDYwRG1COU1kTFM1bHNUSFhxeVU4SnFRRzVndnZIallrSl8tUVNCWnFLeDBmaG5Ec3hRQ3g2by1hUDYtVWpna3ZhT05yNVdtczDSAYQBQVVfeXFMT0lHTTVLalJFVlozbGNsd1ZyVndNMl91RmpkMFFGd1cySXRCSlFQZW9URGRjdlNDbGVRUTZsUkVTQ1VkZmlzdV9BV0g1T1ZWTFYxd3NJTXB3UUlZcTFaSloyWlVaQ3EzUmdrU3lIS3ZrZ0VQYWpKbEJaX0xWYkhtd1g3NHgx?oc=5"
     },
     {
-      "id": "news-43",
+      "id": "news-45",
       "headline": "What will Eisenkot do? Coalition deals reveal policies on Palestinians, Iran, the draft, and more - The Jerusalem Post",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9OU2NjYlJjUWRacU5EX2V2bEZRdHBTMktVUUNobGJVZkdjSFowZW9WMXhXRXh5X1R5VUxQbTNaM1o2TmZDdnUwTVhMeGNNQW1WY3RGeUttT0J2WmJiazZnYkswWEF2d1JtN19qTE94b0tnV3NfeHdqd2ptZw?oc=5\" target=\"_blank\"&gt;What will Eisenkot do? Coalition deals reveal policies ",
       "urgency": "info",
@@ -794,7 +830,7 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OU2NjYlJjUWRacU5EX2V2bEZRdHBTMktVUUNobGJVZkdjSFowZW9WMXhXRXh5X1R5VUxQbTNaM1o2TmZDdnUwTVhMeGNNQW1WY3RGeUttT0J2WmJiazZnYkswWEF2d1JtN19qTE94b0tnV3NfeHdqd2ptZw?oc=5"
     },
     {
-      "id": "news-44",
+      "id": "news-46",
       "headline": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
       "summary": "UK gov&#039;t investigating claims that flaws in immigration systems in six countries let hacker access passport details.",
       "urgency": "info",
@@ -812,7 +848,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss"
     },
     {
-      "id": "news-45",
+      "id": "news-47",
       "headline": "Eisenkot’s election could shift US-Israel alliance, Iran war - NewsNation",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnNCSTg2VTRuYXdOVDlaLVdWeVNtS1dES1Y0WmtGbmxWWk5NYkdjMG9tWThtdjV1NDBLWEJydmpuWTBmaVBsUUZ4ZDh6Ri01aE5tTU5EZEhPdDlwU3F3OFBIcy1WbHBTc093QlBpS2xFQ2t5cFVIZ21PdHE0VmlZdXQtOUFoUFZsYUtBNTE0VVZCeFBXNXfSAZsBQVVfeXFMTnJkQjFTbHFHWVR6S1I1SFh4bEVLMmZ",
       "urgency": "breaking",
@@ -830,7 +866,7 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnNCSTg2VTRuYXdOVDlaLVdWeVNtS1dES1Y0WmtGbmxWWk5NYkdjMG9tWThtdjV1NDBLWEJydmpuWTBmaVBsUUZ4ZDh6Ri01aE5tTU5EZEhPdDlwU3F3OFBIcy1WbHBTc093QlBpS2xFQ2t5cFVIZ21PdHE0VmlZdXQtOUFoUFZsYUtBNTE0VVZCeFBXNXfSAZsBQVVfeXFMTnJkQjFTbHFHWVR6S1I1SFh4bEVLMmZ0anR4X1MzUFUxdWVVMFVyMlJnWVFGZ3hYblU1YS1nNjZMa1Z6SEJqNGZyOGF4WWFIUXAyZWRmcUVsclVhOTctOGJ4ZS1LR2RDeDljTGN6NnJrR3BLU0RIVnNqQlVsSUJIVWhtSk1nRV9DR2VvWVdPUmhhUHZrWUU5cEpxVGs?oc=5"
     },
     {
-      "id": "news-46",
+      "id": "news-48",
       "headline": "2nd Infantry Division Expands Aerial Reconnaissance With New Drones",
       "summary": "Across the 2nd Infantry Division/Republic of Korea – United States Combined Division, next-generation drones are giving soldiers greater battlefield awareness before they put themselves in harm's way.",
       "urgency": "breaking",
@@ -848,7 +884,7 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4673947/2nd-infantry-division-expands-aerial-reconnaissance-with-new-drones/"
     },
     {
-      "id": "news-47",
+      "id": "news-49",
       "headline": "Manchester City unveils new museum celebrating its rich history",
       "summary": "Manchester City opens interactive museum tracing club’s history across generations",
       "urgency": "info",
@@ -866,7 +902,7 @@
       "link": "https://gulfnews.com/sport/football/manchester-city-unveils-new-museum-celebrating-its-rich-history-1.500780692"
     },
     {
-      "id": "news-48",
+      "id": "news-50",
       "headline": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
       "summary": "France have learned their group-stage opponents for the 2027 FIFA Women’s World Cup in Brazil, following Friday’s draw. Coach Laurent Bonadei’s side will face Iceland, Jamaica and Cameroon in the tournament’s opening round.",
       "urgency": "info",
@@ -884,25 +920,7 @@
       "link": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage"
     },
     {
-      "id": "news-49",
-      "headline": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "urgency": "breaking",
-      "topic": "ukraine-russia",
-      "sources": [
-        {
-          "name": "BBC World",
-          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
-          "url": "https://bbc.com/news",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T18:47:24.000Z",
-      "widgetType": "news",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-      "id": "news-50",
+      "id": "news-51",
       "headline": "UAE reaffirms steadfast support for Palestinian rights, calls for translating international resolutions into action",
       "summary": "UAE reaffirms steadfast support for Palestinian rights, calls for translating international resolutions into action",
       "urgency": "info",
@@ -920,7 +938,7 @@
       "link": "https://gulfnews.com/uae/government/uae-reaffirms-steadfast-support-for-palestinian-rights-calls-for-translating-international-resolutions-into-action-1.500780731"
     },
     {
-      "id": "news-51",
+      "id": "news-52",
       "headline": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
       "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
       "urgency": "info",
@@ -938,7 +956,7 @@
       "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html"
     },
     {
-      "id": "news-52",
+      "id": "news-53",
       "headline": "US House passes a 5-year farm bill with rare buy-in from both parties",
       "summary": "The bill has to be passed in the Senate for it to become law and the Senate adjourns end of next week.",
       "urgency": "info",
@@ -956,7 +974,7 @@
       "link": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss"
     },
     {
-      "id": "news-53",
+      "id": "news-54",
       "headline": "Are the UK’s border policies making small boat crossings deadlier?",
       "summary": "An 11-year-old girl died while attempting to cross the English Channel in a small boat on December 4.",
       "urgency": "breaking",
@@ -974,7 +992,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier?traffic_source=rss"
     },
     {
-      "id": "news-54",
+      "id": "news-55",
       "headline": "UAE leaders congratulate Israel’s new Prime Minister",
       "summary": "UAE President, VPs congratulate Israeli Prime Minister on swearing-in",
       "urgency": "info",
@@ -992,7 +1010,7 @@
       "link": "https://gulfnews.com/uae/government/uae-leaders-congratulate-israels-new-prime-minister-1.500780695"
     },
     {
-      "id": "news-55",
+      "id": "news-56",
       "headline": "Arkansas appeals court reverses ruling over three-acre land dispute, $66,090 in awards",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136615396.cms\" /&gt;<![CDATA[In a significant turn of events, an Arkansas court overturned an earlier decision that awarded title to a contested land strip. The couple ",
       "urgency": "breaking",
@@ -1010,7 +1028,25 @@
       "link": "https://timesofindia.indiatimes.com/world/us/an-arkansas-couple-bought-land-in-2022-and-cleared-a-strip-to-build-a-fence-their-neighbours-claimed-three-acres-and-won-66090-in-damages-and-legal-fees-but-an-appeals-court-has-reversed-both-awards/articleshow/136615396.cms"
     },
     {
-      "id": "news-56",
+      "id": "news-57",
+      "headline": "Trump invites ‘really nice’ new Israel PM to White House as they face tough decisions - The Independent",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS2QyVDNrU2JoX1BidnowWFRYdUh2azB2SUdwVjNycVhPN0hPWnF5UVlWZ3c3clczZFlaLTlWWDR6cFdmLTc0R0pyZFdFdDAwaUthM0RDbFRxNk84cUMydFpvaTdhcS15QzdXTlVPcjhNaEFaRnVHT1JabU81eDc0bnZoUHEtbE9ZbVQwek5XcFZhaW5WZ19jUUY2bzNmcDJjeDBEUTByWDV6Q3Bzanl1WFlrR0FZWnl",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T18:25:00.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS2QyVDNrU2JoX1BidnowWFRYdUh2azB2SUdwVjNycVhPN0hPWnF5UVlWZ3c3clczZFlaLTlWWDR6cFdmLTc0R0pyZFdFdDAwaUthM0RDbFRxNk84cUMydFpvaTdhcS15QzdXTlVPcjhNaEFaRnVHT1JabU81eDc0bnZoUHEtbE9ZbVQwek5XcFZhaW5WZ19jUUY2bzNmcDJjeDBEUTByWDV6Q3Bzanl1WFlrR0FZWnl6ekZCRmlFWjYwUQ?oc=5"
+    },
+    {
+      "id": "news-58",
       "headline": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
       "summary": "Yechiel Leiter, a staunch Netanyahu supporter, reportedly submitted resignation letter to new Prime Minister Eisenkot.",
       "urgency": "info",
@@ -1028,7 +1064,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss"
     },
     {
-      "id": "news-57",
+      "id": "news-59",
       "headline": "2.6 million year old elephant remains in Ethiopia reveal clues to early toolmaking",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136629811.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -1046,7 +1082,7 @@
       "link": "https://timesofindia.indiatimes.com/science/discovery/2-6-million-year-old-elephant-carcass-discovered-in-ethiopia-with-hundreds-of-stone-tools-scientists-uncover-clues-suggesting-early-human-relatives-made-tools-around-the-animal-to-access-its-remains/articleshow/136629811.cms"
     },
     {
-      "id": "news-58",
+      "id": "news-60",
       "headline": "Michael J Fox and Tracy Pollan's marriage through addiction and Parkinson's",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136628237.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -1064,7 +1100,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/you-showed-up-again-how-michael-j-foxs-wife-tracy-pollan-stood-by-him-through-addiction-a-parkinsons-diagnosis-and-decades-of-marriage/articleshow/136628237.cms"
     },
     {
-      "id": "news-59",
+      "id": "news-61",
       "headline": "Trump invites new Israel PM Eisenkot to White House",
       "summary": "US President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to visit the White House for a first meeting, according to a White House official speaking on condition of anonymity on Friday to discuss a conversation between the leaders.\nThe timing of the meeting was not immediately c",
       "urgency": "info",
@@ -1082,7 +1118,7 @@
       "link": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house"
     },
     {
-      "id": "news-60",
+      "id": "news-62",
       "headline": "Strait of Hormuz crisis: US redirects 170 ships as blockade of Iran continues",
       "summary": "Strait of Hormuz crisis: US redirects 170 ships as blockade of Iran continues",
       "urgency": "important",
@@ -1100,7 +1136,7 @@
       "link": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
     },
     {
-      "id": "news-61",
+      "id": "news-63",
       "headline": "Military issues, then abruptly rescinds, wartime order restricting uniform wear",
       "summary": "The unusual directive, coinciding with ongoing hostilities between the U.S. and Iran, applied to troops domestically and was driven by unspecified intelligence. It’s unclear why the military reversed course.",
       "urgency": "breaking",
@@ -1118,7 +1154,7 @@
       "link": "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/"
     },
     {
-      "id": "news-62",
+      "id": "news-64",
       "headline": "Canadian father loses appeal over unpaid trust money after claiming property sale profits settled debt",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136664712.cms\" /&gt;<![CDATA[British Columbia’s Court of Appeal has dismissed Lyle Holman’s challenge, affirming that trust money remained due to Alexander. In 2017, Ly",
       "urgency": "info",
@@ -1136,7 +1172,7 @@
       "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-father-allocated-money-to-his-son-from-a-family-trust-in-2017-but-later-argued-that-profits-from-a-separate-property-sale-had-settled-the-debt-appeals-judges-ruled-the-money-was-still-owed/articleshow/136664712.cms"
     },
     {
-      "id": "news-63",
+      "id": "news-65",
       "headline": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
       "summary": "Israel's new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition.",
       "urgency": "info",
@@ -1154,7 +1190,7 @@
       "link": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
     },
     {
-      "id": "news-64",
+      "id": "news-66",
       "headline": "Pennsylvania couple lose $37,457 siding claim as court upholds insurer’s $6,353 offer",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136664065.cms\" /&gt;<![CDATA[A US appeals court upheld dismissal of a couple’s lawsuit against Allstate over storm-damaged siding. The insurer offered $6,353.48, while ",
       "urgency": "info",
@@ -1172,7 +1208,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-couple-sought-37457-to-replace-all-the-siding-on-their-storm-damaged-home-because-the-original-material-was-no-longer-available-appeals-judges-upheld-their-insurers-6353-offer/articleshow/136664065.cms"
     },
     {
-      "id": "news-65",
+      "id": "news-67",
       "headline": "Dubai investor wins Dh129,510 refund in unlicensed trading case",
       "summary": "Dubai investor wins Dh129,510 refund in unlicensed trading case",
       "urgency": "info",
@@ -1190,7 +1226,7 @@
       "link": "https://gulfnews.com/uae/dubai/dubai-investor-wins-dh129510-refund-in-unlicensed-trading-case-1.500780491"
     },
     {
-      "id": "news-66",
+      "id": "news-68",
       "headline": "Putin appears to forget Russian national anthem on live television",
       "summary": "Russian President Putin froze on live television as he appeared to forget the lyrics of Russia’s national anthem.",
       "urgency": "info",
@@ -1208,7 +1244,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss"
     },
     {
-      "id": "news-67",
+      "id": "news-69",
       "headline": "Ukraine Reclaims Over 45,000 Square Kilometers as Demining \"Pays for Itself,\" Minister Says - UNITED24 Media",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxONjlXcGlXazIwdDRHdzdGT3hGSVpKb19TbW5ITjA4dHNWV3VwdFFZWUp0ZUpxaHdNZ3dFRWNnZzF0Z2FOaWxnY1A4Zy12d3RBTG40V09tMkctdVFGT0RCZHJJZTJDUE9MNVlhenZNVVAzMDhEYngzMHdXMWluR1BiVUpNcVc4Q0FkeVhVai1tSUNKcl9sU2RPbFRaOXFoWEpfeUtDeFM2WTd6U2xWZnFNN0lpbkJXVlN",
       "urgency": "info",
@@ -1226,7 +1262,7 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONjlXcGlXazIwdDRHdzdGT3hGSVpKb19TbW5ITjA4dHNWV3VwdFFZWUp0ZUpxaHdNZ3dFRWNnZzF0Z2FOaWxnY1A4Zy12d3RBTG40V09tMkctdVFGT0RCZHJJZTJDUE9MNVlhenZNVVAzMDhEYngzMHdXMWluR1BiVUpNcVc4Q0FkeVhVai1tSUNKcl9sU2RPbFRaOXFoWEpfeUtDeFM2WTd6U2xWZnFNN0lpbkJXVlNoMWt5UFphS0JQclpkNVdQQm9RT3BHdWM?oc=5"
     },
     {
-      "id": "news-68",
+      "id": "news-70",
       "headline": "Trump, Putin speak: Russia agrees to Ukraine holiday truce; exchange 3,404 prisoners",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136664168.cms\" /&gt;<![CDATA[Trump said Putin agreed to holiday ceasefires in Ukraine and announced a 3,404-person prisoner exchange. Truces were proposed for December ",
       "urgency": "breaking",
@@ -1244,7 +1280,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/trump-putin-speak-russia-agrees-to-ukraine-holiday-truce-3404-prisoners-to-be-exchanged/articleshow/136664168.cms"
     },
     {
-      "id": "news-69",
+      "id": "news-71",
       "headline": "Pope Leo meets stars ahead of Vatican Christmas concert",
       "summary": "Pope Leo XIV met George and Amal Clooney, Susan Sarandon, Herbie Hancock, and other stars ahead of a Vatican concert.",
       "urgency": "info",
@@ -1262,7 +1298,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/pope-leo-meets-stars-ahead-of-vatican-christmas-concert?traffic_source=rss"
     },
     {
-      "id": "news-70",
+      "id": "news-72",
       "headline": "Combat Weather Squadron Airmen Demonstrate Capabilities During Training Center Rotation",
       "summary": "Airmen assigned to the 18th Combat Weather Squadron continued delivering forecasts during simulated network disruptions at Fort Irwin, California, and issued flood warnings that prompted Army units to relocate.",
       "urgency": "breaking",
@@ -1280,7 +1316,7 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4673919/combat-weather-squadron-airmen-demonstrate-capabilities-during-training-center/"
     },
     {
-      "id": "news-71",
+      "id": "news-73",
       "headline": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays - CNN",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5iY1g3RUYxV3hwNVNSalIwdlk3c0FOZjNVYjNHRjM5NVJEclJmU2hweWJ5Yno3WDc5V0FuVnFBakg0YmNDUXplRjNmRU5tRnFfMU9kZ1lIcjJJMEZvTmh2eHJLcl9wTkdlQ0pTbGFOc295STFFeFBYbA?oc=5\" target=\"_blank\"&gt;Trump says Putin has agreed to two temporary ceasefires in ",
       "urgency": "breaking",
@@ -1298,7 +1334,7 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iY1g3RUYxV3hwNVNSalIwdlk3c0FOZjNVYjNHRjM5NVJEclJmU2hweWJ5Yno3WDc5V0FuVnFBakg0YmNDUXplRjNmRU5tRnFfMU9kZ1lIcjJJMEZvTmh2eHJLcl9wTkdlQ0pTbGFOc295STFFeFBYbA?oc=5"
     },
     {
-      "id": "news-72",
+      "id": "news-74",
       "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=",
       "urgency": "breaking",
@@ -1316,7 +1352,7 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
     },
     {
-      "id": "news-73",
+      "id": "news-75",
       "headline": "Her grandson beat Gukesh to win the world chess title, but Sindarov&apos;s grandmother won hearts with a warm hug",
       "summary": "Her grandson beat Gukesh to win the world chess title, but Sindarov&apos;s grandmother won hearts with a warm hug",
       "urgency": "breaking",
@@ -1334,7 +1370,7 @@
       "link": "https://gulfnews.com/sport/her-grandson-beat-gukesh-to-win-the-world-chess-title-but-sindarovs-grandmother-won-hearts-with-a-warm-hug-1.500780674"
     },
     {
-      "id": "news-74",
+      "id": "news-76",
       "headline": "Al-Houthi accuses Saudi Arabia of ‘genocide’ as precise Yemeni strikes hit Riyadh towers - Tehran Times",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUtvMzQybGJfSDl6b1NmWm5NdVhGMkZIWkpLdTNtZ3J5TlBJZC1wSHhKaWxEbjJtalJia1VZeThwLUROdHVmTk1rSWRjSDJreW1DZE4xaXlfRGpDeVBIdW90YVdzOW10V1BqcXRVMy1GelN4NGRiT2pTbXczTFpVVjRjYklTaWROd0tKU0pmTXp2bUY3SDQzcXBHNmhfS0JPb3c?oc=5\" target=\"_blank\"&gt;Al",
       "urgency": "breaking",
@@ -1352,7 +1388,7 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUtvMzQybGJfSDl6b1NmWm5NdVhGMkZIWkpLdTNtZ3J5TlBJZC1wSHhKaWxEbjJtalJia1VZeThwLUROdHVmTk1rSWRjSDJreW1DZE4xaXlfRGpDeVBIdW90YVdzOW10V1BqcXRVMy1GelN4NGRiT2pTbXczTFpVVjRjYklTaWROd0tKU0pmTXp2bUY3SDQzcXBHNmhfS0JPb3c?oc=5"
     },
     {
-      "id": "news-75",
+      "id": "news-77",
       "headline": "Iraq closes Kurdistan border crossings with Iran",
       "summary": "Iraq is shutting down border crossings with Iran and sealing off sections of their shared border. Baghdad says it is tackling illicit cross-border trafficking, but Tehran sees the closures as part of a US-driven effort to further tighten the noose around Iran.",
       "urgency": "info",
@@ -1370,7 +1406,7 @@
       "link": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran"
     },
     {
-      "id": "news-76",
+      "id": "news-78",
       "headline": "New Hampshire woman wins century-old family home and 25 acres after brothers seek sale",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136616779.cms\" /&gt;<![CDATA[In a significant legal development, Sarah Srebro has secured ownership of her family's historic colonial home and its 25 acres, a property ",
       "urgency": "info",
@@ -1388,7 +1424,7 @@
       "link": "https://timesofindia.indiatimes.com/real-estate/news/a-new-hampshire-woman-wanted-to-keep-a-colonial-home-and-25-acres-her-family-had-owned-for-over-a-century-but-her-brothers-wanted-it-sold-the-states-highest-court-upheld-the-decision-to-award-her-the-property/articleshow/136616779.cms"
     },
     {
-      "id": "news-77",
+      "id": "news-79",
       "headline": "Idaho couple paid $305,000 to build a home, then faced $331,034 in repairs as court revives claim",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136663099.cms\" /&gt;<![CDATA[The Idaho Supreme Court has revived the Kumms’ breach-of-contract claim against a builder accused of leaving their home unfinished and defe",
       "urgency": "info",
@@ -1406,7 +1442,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/an-idaho-couple-paid-more-than-305000-towards-building-their-home-but-later-received-a-331034-estimate-to-repair-and-finish-it-the-states-top-court-has-revived-their-claim-against-the-contractor/articleshow/136663099.cms"
     },
     {
-      "id": "news-78",
+      "id": "news-80",
       "headline": "Trump says Putin agreed to 'holiday ceasefire' on Ukraine; 3,404 prisoners to be exchanged - Khaleej Times",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOZUJDTnl1MWpyUUFqRmdhSlBadmZuV1hWSFg4WEZGblVic21SeEVUMWRxY093eXZiMTMtdkxZeldwVW1TTUhmYXZNc3J2SWVwQjJrcmhwWi1QSWtUdl9SMC1nSUZNYzFoZnpic1Y5ODN1Z2lfeWVXT3lrNVBRMTRuRFBBM0hsQ09BcC1SZ2JkYVFGRFJNUXVsb1N1WV9id9IBpgFBVV95cUxNUEZtOWpDLVNzSGdOaVR",
       "urgency": "breaking",
@@ -1424,7 +1460,7 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUJDTnl1MWpyUUFqRmdhSlBadmZuV1hWSFg4WEZGblVic21SeEVUMWRxY093eXZiMTMtdkxZeldwVW1TTUhmYXZNc3J2SWVwQjJrcmhwWi1QSWtUdl9SMC1nSUZNYzFoZnpic1Y5ODN1Z2lfeWVXT3lrNVBRMTRuRFBBM0hsQ09BcC1SZ2JkYVFGRFJNUXVsb1N1WV9id9IBpgFBVV95cUxNUEZtOWpDLVNzSGdOaVRNTDBQTml5ZGVXd2pYSzRWSm1tYWZ6b2NMcW9sWUwweThxRE9fSVBJU3dzakRLZGE5YWtQQ2QtLXVIblp3bXNjVXVTWlN4Q0NuYld2TE5oWk5oVlNMQnRWR2R1UUlTYUg1cURWUGpWQWU5WVBqRWRUUkhDMlllSEs1Y241aUphMlNua1BNdmV4d1dGSkQ1U2Nn?oc=5"
     },
     {
-      "id": "news-79",
+      "id": "news-81",
       "headline": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
       "summary": "Big shifts are happening in Europe. Spain's parliamentary election clearly confirmed a swing to the right and the far right. Meanwhile, the French far right has signalled it wants to create a \"Europe of nations\" with like-minded political forces in Italy and in Spain. Next year, we might be witnessi",
       "urgency": "important",
@@ -1442,7 +1478,7 @@
       "link": "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta"
     },
     {
-      "id": "news-80",
+      "id": "news-82",
       "headline": "100 million year old crocodile relative fossils in Idaho reveal unexpected links",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136655840.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -1460,7 +1496,7 @@
       "link": "https://timesofindia.indiatimes.com/science/wildlife/a-house-cat-sized-crocodile-relative-once-hunted-on-land-in-idaho-100-million-years-ago-rare-fossils-reveal-unexpected-links-between-north-america-asia-and-europe/articleshow/136655840.cms"
     },
     {
-      "id": "news-81",
+      "id": "news-83",
       "headline": "Ukraine reports first successful use of drone swarm technology in combat - The Kyiv Independent",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWVlbFl5TlhjZW40ZXRlOWVtM1UtNW45NzNmNVFUd0hMTTJVZXN6b3ZLOE1iMnhQc0tVSFg3bE4zVU5zMG5Hbk9RaWJfZGFFeTE3SkZNdGgzNmlvSU5mVjRkZGtrMjV6MjhtRkJsV1Q2QVN2WmNwdnhZbDhkakJ0eHZDZmtDVHVYMWJhN3J1MVljOG9iSEV3QlhlV0hHcVVtYVRj?oc=5\" target=\"_blank\"&gt;U",
       "urgency": "breaking",
@@ -1478,7 +1514,7 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWVlbFl5TlhjZW40ZXRlOWVtM1UtNW45NzNmNVFUd0hMTTJVZXN6b3ZLOE1iMnhQc0tVSFg3bE4zVU5zMG5Hbk9RaWJfZGFFeTE3SkZNdGgzNmlvSU5mVjRkZGtrMjV6MjhtRkJsV1Q2QVN2WmNwdnhZbDhkakJ0eHZDZmtDVHVYMWJhN3J1MVljOG9iSEV3QlhlV0hHcVVtYVRj?oc=5"
     },
     {
-      "id": "news-82",
+      "id": "news-84",
       "headline": "80 world leaders endorse Abu Dhabi Declaration on water",
       "summary": "80 world leaders endorse Abu Dhabi Declaration on water",
       "urgency": "info",
@@ -1496,7 +1532,7 @@
       "link": "https://gulfnews.com/uae/government/80-world-leaders-endorse-abu-dhabi-declaration-on-water-1.500780659"
     },
     {
-      "id": "news-83",
+      "id": "news-85",
       "headline": "South Africa: Fate of refugees hangs in balance",
       "summary": "A group of undocumented migrants in South Africa's Lindela Repatriation Centre await a key judgement from the Johannesburg High Court. Their hopes of being liberated from the centre rest on one claim - they are seeking asylum in the country. The case, however, has sparked outrage in anti-immigration",
       "urgency": "important",
@@ -1514,7 +1550,25 @@
       "link": "https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance"
     },
     {
-      "id": "news-84",
+      "id": "news-86",
+      "headline": "Iran orders second nationwide shutdown in a week as Houthis threaten Saudi financial district - CBS News",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUs4VGd6T0RRY3lhWEdObGtjNmpGU2RpNXc3N1lKNE9BM0ctTnlWMWNGbTltcmVZUVZwU3YwOXRQcVpGenpjZnhRekpzMFdxNl9oZjN1TXR3UnVkclBPLUJpWUM2aHl1dkp4N2EtNkFjeUttWE9odjl5b0VOOHZyUXlvdVFWWHprbmc1SXVjbTRkaGN4NE9jVjNMaW1GTnZt?oc=5\" target=\"_blank\"&gt;Iran ",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T17:09:57.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUs4VGd6T0RRY3lhWEdObGtjNmpGU2RpNXc3N1lKNE9BM0ctTnlWMWNGbTltcmVZUVZwU3YwOXRQcVpGenpjZnhRekpzMFdxNl9oZjN1TXR3UnVkclBPLUJpWUM2aHl1dkp4N2EtNkFjeUttWE9odjl5b0VOOHZyUXlvdVFWWHprbmc1SXVjbTRkaGN4NE9jVjNMaW1GTnZt?oc=5"
+    },
+    {
+      "id": "news-87",
       "headline": "Michelle Obama’s 2024 remarks on children robbing homes go viral after killing of Chinese chef Jacky Liang in New York by teens: 'Why wouldn't I break down your house or rob you or try to take your car?'",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136662621.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -1532,7 +1586,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/michelle-obamas-2024-remarks-on-children-robbing-homes-go-viral-after-killing-of-chinese-chef-jacky-liang-in-new-york-by-teens-why-wouldnt-i-break-down-your-house-or-rob-you-or-try-to-take-your-car/articleshow/136662621.cms"
     },
     {
-      "id": "news-85",
+      "id": "news-88",
       "headline": "Temperatures dip to 5.2°C in UAE: What campers should know before heading out",
       "summary": "Temperatures dip to 5.2°C in UAE: What campers should know before heading out",
       "urgency": "info",
@@ -1550,7 +1604,7 @@
       "link": "https://gulfnews.com/uae/weather/temperatures-dip-to-52c-in-uae-what-campers-should-know-before-heading-out-1.500780627"
     },
     {
-      "id": "news-86",
+      "id": "news-89",
       "headline": "US deploys radiation-detecting aircraft to Europe after explosion at Russian nuke site",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136662787.cms\" /&gt;<![CDATA[The United States sent a radiation-detection aircraft to England two days after Sarov's facility explosion. It flew two missions towards No",
       "urgency": "breaking",
@@ -1568,25 +1622,7 @@
       "link": "https://timesofindia.indiatimes.com/world/europe/us-deploys-radiation-detecting-aircraft-to-europe-after-explosion-at-russian-nuclear-site-report/articleshow/136662787.cms"
     },
     {
-      "id": "news-87",
-      "headline": "Gadi Eisenkot brings with him the rarest of Middle East commodities: hope | Jonathan Freedland - The Guardian",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOdUFxZXJ3S0dubmJnbVNIOEtmR0pBVWFNME12RFNMMmU2cnhGNW12elJTTEJrSklDMVdUYm43bmVOclU4SzA4a05DSUhDMDFaR2pJamJRWkR6eUd2M293c085NHhPdWlMLXMwbGxZSjBRa2RZclVRZ3pwSDU1MDU3dlo0blJKN2RnTTFmMmtuclBLQnlTRDVJWk1BdS1lSTRIcnZvOVBTU0pVaW90cDgtMEZqLTlOYUV",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T17:07:00.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdUFxZXJ3S0dubmJnbVNIOEtmR0pBVWFNME12RFNMMmU2cnhGNW12elJTTEJrSklDMVdUYm43bmVOclU4SzA4a05DSUhDMDFaR2pJamJRWkR6eUd2M293c085NHhPdWlMLXMwbGxZSjBRa2RZclVRZ3pwSDU1MDU3dlo0blJKN2RnTTFmMmtuclBLQnlTRDVJWk1BdS1lSTRIcnZvOVBTU0pVaW90cDgtMEZqLTlOYUVDbDQ0UFpBWEpYYnNVWnc?oc=5"
-    },
-    {
-      "id": "news-88",
+      "id": "news-90",
       "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
       "urgency": "info",
@@ -1604,7 +1640,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-89",
+      "id": "news-91",
       "headline": "'Life and death moment': International Criminal Court faces growing threats",
       "summary": "Nobel Peace Prize laureate Navi Pillay has condemned US and Russian actions against the International Criminal Court (ICC), warning of growing threats to its independence. The Trump administration has announced sanctions targeting the court, raising concerns over its ability to operate. As calls gro",
       "urgency": "breaking",
@@ -1622,25 +1658,7 @@
       "link": "https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats"
     },
     {
-      "id": "news-90",
-      "headline": "Can Benjamin Netanyahu make another political comeback in Israel?",
-      "summary": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T16:58:46.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/world/mena/can-benjamin-netanyahu-make-another-political-comeback-in-israel-1.500780131"
-    },
-    {
-      "id": "news-91",
+      "id": "news-92",
       "headline": "Eisenkot's coalition: United against Netanyahu, but divided on what comes next?",
       "summary": "Gadi Eisenkot's rise to power marks the end of Benjamin Netanyahu's long tenure as prime minister and the formation of a new Israeli government. But beyond their shared opposition to Netanyahu, what do the members of Eisenkot's coalition actually have in common? And will that be enough to govern eff",
       "urgency": "info",
@@ -1658,7 +1676,7 @@
       "link": "https://www.france24.com/en/video/20261211-eisenkot-s-coalition-united-against-netanyahu-but-divided-on-what-comes-next"
     },
     {
-      "id": "news-92",
+      "id": "news-93",
       "headline": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
       "summary": "Russia struck two buses in the southern Ukrainian city of Zaporizhzhia on Friday, killing at least 25 people, Ukrainian officials said. The strikes came the same day a suspected Russian car bombing left four people in the Ukrainian capital Kyiv dead, among them senior military officials, according t",
       "urgency": "breaking",
@@ -1676,7 +1694,7 @@
       "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
     },
     {
-      "id": "news-93",
+      "id": "news-94",
       "headline": "Punch the adorable monkey has died",
       "summary": "The little monkey had become a real star after being spotted at Ichikawa Zoo, near Tokyo, clutching a stuffed toy to his chest. His story melted hearts worldwide, after people learned that he was abandoned by his mother and was rejected by other macaques at the zoo.",
       "urgency": "info",
@@ -1694,7 +1712,7 @@
       "link": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died"
     },
     {
-      "id": "news-94",
+      "id": "news-95",
       "headline": "FRANCE 24's 20th anniversary: Reporting from New York City",
       "summary": "On December 6, FRANCE 24 celebrated 20 years of international news coverage, bringing stories from around the world to audiences through a network of 200 correspondents. To mark the anniversary, we asked our journalists which events have left the deepest impression on them over the years. Here is wh",
       "urgency": "info",
@@ -1712,7 +1730,7 @@
       "link": "https://www.france24.com/en/video/20261211-france-24-s-20th-anniversary-reporting-from-new-york-city"
     },
     {
-      "id": "news-95",
+      "id": "news-96",
       "headline": "A moment of truth for the EU budget: Countries scramble to reach a deal",
       "summary": "When it comes to the EU budget, there are two seemingly irreconcilable groups. On the one hand are the seven \"frugals\" – net payers into the EU budget who want to cut its overall size. On the other hand are the 17 \"friends of cohesion\", who say that the budget cuts currently on the table already go ",
       "urgency": "info",
@@ -1730,7 +1748,7 @@
       "link": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal"
     },
     {
-      "id": "news-96",
+      "id": "news-97",
       "headline": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
       "summary": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
       "urgency": "info",
@@ -1748,7 +1766,7 @@
       "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html"
     },
     {
-      "id": "news-97",
+      "id": "news-98",
       "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
       "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
       "urgency": "breaking",
@@ -1766,7 +1784,7 @@
       "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-98",
+      "id": "news-99",
       "headline": "US military kills two in strike on suspected drug-trafficking vessel in eastern Pacific",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136662074.cms\" /&gt;<![CDATA[US forces said they killed two people in an eastern Pacific strike targeting a suspected drug-trafficking vessel Friday. Southcom said inte",
       "urgency": "breaking",
@@ -1782,24 +1800,6 @@
       "timestamp": "2026-12-11T16:39:45.000Z",
       "widgetType": "news",
       "link": "https://timesofindia.indiatimes.com/world/us/us-military-kills-two-in-strike-on-suspected-drug-trafficking-vessel-in-eastern-pacific/articleshow/136662074.cms"
-    },
-    {
-      "id": "news-99",
-      "headline": "In Moldova, unequal access to water is exacerbated by climate change",
-      "summary": "In Moldova, efforts are underway to improve access to safe and running water, particularly in rural areas. In 2024, only 70 percent of households were connected to the public water system. By 2030, the government aims to provide 95 percent of the population with access to safe water. This target is ",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T16:39:34.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change"
     }
   ],
   "financials": {
