@@ -1,10 +1,568 @@
 {
-  "lastUpdated": "2026-12-11T07:01:55.921Z",
+  "lastUpdated": "2026-12-11T08:10:11.744Z",
   "news": [
     {
       "id": "news-0",
+      "headline": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+      "summary": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "NY Times",
+          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
+          "url": "https://nytimes.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T08:06:14.000Z",
+      "widgetType": "news",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html"
+    },
+    {
+      "id": "news-1",
+      "headline": "Indonesia picks Prabowo ally Amran as new VP amid ‘power reconfiguration’",
+      "summary": "Indonesian lawmakers on Friday elected a successor to vice-president Gibran Rakabuming Raka, whose November 12 resignation added to months of political turmoil as President Prabowo Subianto has sought to fend off high-profile challenges to his power.\nParliament chose Agriculture Minister Andi Amran ",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T08:04:55.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3377727/indonesia-picks-prabowo-ally-amran-new-vp-amid-power-reconfiguration"
+    },
+    {
+      "id": "news-2",
+      "headline": "Eritreans flee to the mountains as military call-up intensifies",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "BBC Africa",
+          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
+          "url": "https://bbc.com/news",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T08:02:42.000Z",
+      "widgetType": "news",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+      "id": "news-3",
+      "headline": "Singapore court rejects shirtless jogger case after woman files 35 police reports",
+      "summary": "A Singapore court has admonished a woman for “clearly abusing” the legal process and dismissed her petition seeking action against shirtless men she accused of displaying public nudity.\nAngeline Tan Poh Hong took her case to the magistrate’s court after unsatisfactory responses from the police regar",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T08:01:54.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/week-asia/people/article/3377726/singapore-court-rejects-shirtless-jogger-case-after-woman-files-35-police-reports"
+    },
+    {
+      "id": "news-4",
+      "headline": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in ‘edge’ AI",
+      "summary": "China’s market for RISC-V processors is expected to more than triple by 2031, according to a prominent computer scientist, underscoring the country’s accelerating push into open-source chip architecture amid tightening US export controls.\nThe market was projected to grow to US$86.4 billion in 2031 f",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T08:00:10.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai"
+    },
+    {
+      "id": "news-5",
+      "headline": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+      "summary": "Russia conducted overnight ballistic missile strikes on Dnipro, Kyiv and other Ukrainian regions, including an “extremely loud” attack on a Dnipro street from where FRANCE 24’s Gulliver Cragg reported Friday. Kyiv’s Southern Bridge was damaged and was closed Thursday night, and was reopened for traf",
+      "urgency": "breaking",
+      "topic": "ukraine-russia",
+      "sources": [
+        {
+          "name": "France 24",
+          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
+          "url": "https://france24.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T08:00:03.000Z",
+      "widgetType": "news",
+      "link": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
+    },
+    {
+      "id": "news-6",
+      "headline": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+      "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "NY Times",
+          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
+          "url": "https://nytimes.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:59:31.000Z",
+      "widgetType": "news",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+    },
+    {
+      "id": "news-7",
+      "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:51:26.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+    },
+    {
+      "id": "news-8",
+      "headline": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+      "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "NY Times",
+          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
+          "url": "https://nytimes.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:48:07.000Z",
+      "widgetType": "news",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html"
+    },
+    {
+      "id": "news-9",
+      "headline": "Foreign hackers breach two US Cyber Command networks",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136646052.cms\" /&gt;<![CDATA[A foreign adversary breached two internal networks used by US Cyber Command, though the extent of the intrusion remains unknown. Separately",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:42:00.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-foreign-adversary-hacked-two-internal-networks-used-by-us-cyber-command-nbc-reports-the-extent-of-disruption-remains-unclear-as-the-military-faces-a-growing-wave-of-cyber-threats/articleshow/136646052.cms"
+    },
+    {
+      "id": "news-10",
+      "headline": "UAE honours young environmental innovators at 2026 Child Environment Award",
+      "summary": "UAE honours young environmental innovators at 2026 Child Environment Award",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:41:18.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/uae/environment/uae-honours-young-environmental-innovators-at-2026-child-environment-award-1.500779846"
+    },
+    {
+      "id": "news-11",
+      "headline": "Blackstone billionaire Stephen Schwarzman donates £50 million to Britain's National Theatre in honour of wife",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136645256.cms\" /&gt;<![CDATA[",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:40:00.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/uk/blackstone-billionaire-stephen-schwarzman-has-donated-50-million-to-britains-national-theatre-in-honour-of-his-wife-christine-with-the-institution-aiming-to-double-the-endowment-to-100-million-within-three-years/articleshow/136645256.cms"
+    },
+    {
+      "id": "news-12",
+      "headline": "Judge Legco as a whole, not by lawmakers’ mistakes, Starry Lee says",
+      "summary": "Hong Kong’s legislative chief has urged the public not to focus on individual lawmakers’ mistakes or stand-out moments, and instead judge the Legislative Council by its overall performance.\nCouncil president Starry Lee Wai-king said she appreciated that public expectations of lawmakers were rising a",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:38:41.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/hong-kong/politics/article/3377722/judge-legco-whole-not-lawmakers-mistakes-starry-lee-says"
+    },
+    {
+      "id": "news-13",
+      "headline": "Matt Damon to raise $10 billion to bring safe water to 100 million people",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136611275.cms\" /&gt;<![CDATA[",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:37:42.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/us/matt-damon-to-raise-10-billion-to-bring-safe-water-to-100-million-people-his-charity-is-turning-to-banks-investors-and-philanthropists-to-tackle-a-global-crisis-affecting-more-than-2-billion-people-who-lack-safe-drinking-water/articleshow/136611275.cms"
+    },
+    {
+      "id": "news-14",
+      "headline": "Rare Hong Kong Harbour photos found in UK house clearance fetch record £20,500",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136630625.cms\" /&gt;<![CDATA[",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:37:37.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/uk-house-clearance-uncovers-three-rare-hong-kong-harbour-photographs-from-around-1860-international-bidding-pushes-their-price-to-auction-house-record-20500/articleshow/136630625.cms"
+    },
+    {
+      "id": "news-15",
+      "headline": "Angola's ruling party picks interior minister to succeed Lourenço",
+      "summary": "President João Lourenço's is unable to run for a third term due to a presidential term limit.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "BBC Africa",
+          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
+          "url": "https://bbc.com/news",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:29:54.000Z",
+      "widgetType": "news",
+      "link": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&amp;at_campaign=rss"
+    },
+    {
+      "id": "news-16",
+      "headline": "Meet James Ketchell, the adventurer who conquered the globe by land, air and sea",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136646517.cms\" /&gt;<![CDATA[",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:26:31.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/uk/meet-james-ketchell-british-adventurer-who-cycled-flew-and-sailed-around-the-world-becoming-the-first-person-to-circumnavigate-the-globe-by-land-air-and-sea-after-surviving-a-life-changing-motorcycle-accident/articleshow/136646517.cms"
+    },
+    {
+      "id": "news-17",
+      "headline": "Fury v Joshua, Premier League, UAE cricket: The big Gulf News weekend sports preview",
+      "summary": "Fury v Joshua, Premier League, UAE cricket: The big Gulf News weekend sports preview",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:20:43.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/sport/football/fury-v-joshua-premier-league-uae-cricket-the-big-gulf-news-weekend-sports-preview-1.500779820"
+    },
+    {
+      "id": "news-18",
+      "headline": "PAPITA.co launches rewards programme to make every purchase more valuable",
+      "summary": "PAPITA.co launches rewards programme to make every purchase more valuable",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:19:18.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/business/corporate-news/papitaco-launches-rewards-programme-to-make-every-purchase-more-valuable-1.500779824"
+    },
+    {
+      "id": "news-19",
+      "headline": "Definite launches CMA-regulated CFD trading platform in the UAE",
+      "summary": "Definite launches CMA-regulated CFD trading platform in the UAE",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:15:43.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/business/corporate-news/definite-launches-cma-regulated-cfd-trading-platform-in-the-uae-1.500779816"
+    },
+    {
+      "id": "news-20",
+      "headline": "French PM faces confidence vote amid a bid to ram through 2027 budget",
+      "summary": "French Prime Minister Sébastien Lecornu ⁠faces two no-confidence votes on Friday as he tries to steer his 2027 budget through a deeply divided National Assembly, where next year's presidential election has effectively crushed any spirit of compromise. The high-stakes session comes days after Lecornu",
+      "urgency": "important",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "France 24",
+          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
+          "url": "https://france24.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:15:02.000Z",
+      "widgetType": "news",
+      "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget"
+    },
+    {
+      "id": "news-21",
+      "headline": "Gadi Eisenkot replaces Netanyahu as Israel PM; son was killed in Gaza war",
+      "summary": "Gadi Eisenkot replaces Netanyahu as Israel PM; son was killed in Gaza war",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:09:50.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/world/mena/gadi-eisenkot-replaces-netanyahu-as-israel-pm-son-was-killed-in-gaza-war-1.500779808"
+    },
+    {
+      "id": "news-22",
+      "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:09:31.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5"
+    },
+    {
+      "id": "news-23",
+      "headline": "Chinese leader Xi Jinping to set out stance on economic growth at Miami G20 summit",
+      "summary": "Chinese President Xi Jinping will head to the United States for the G20 summit next week between December 13 and 16, Beijing has announced.\nXi will give a speech setting out China’s position on promoting economic growth and prosperity at the summit, Chinese foreign ministry spokeswoman Mao Ning said",
+      "urgency": "important",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:07:31.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting"
+    },
+    {
+      "id": "news-24",
+      "headline": "Israeli lawmakers oust Benjamin Netanyahu, new government under centrist Gadi Eisenkot sworn in - CBS News",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1J5WW02LXRWVUExUThYODdSbEVHcDhPSnFCamI1bVpCTGxQajVCQkg0TlVUTkhrVVpRbEtLRHpWcVpGWGxWUjdKRGNjSGNjUUdLNTFTTVJ6MDZJSXNSc1pNZUJGci1pYTBqbFZReWYyMDdlS1BwaWpjcHJpczNwMjJzcVJNbjNSaUwyeW9xaHFYNldjRmlCRXFNbXpyUnlrdm9J?oc=5\" target=\"_blank\"&gt;I",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:06:53.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1J5WW02LXRWVUExUThYODdSbEVHcDhPSnFCamI1bVpCTGxQajVCQkg0TlVUTkhrVVpRbEtLRHpWcVpGWGxWUjdKRGNjSGNjUUdLNTFTTVJ6MDZJSXNSc1pNZUJGci1pYTBqbFZReWYyMDdlS1BwaWpjcHJpczNwMjJzcVJNbjNSaUwyeW9xaHFYNldjRmlCRXFNbXpyUnlrdm9J?oc=5"
+    },
+    {
+      "id": "news-25",
+      "headline": "Liwa Festival: Share your photos with Gulf News",
+      "summary": "Liwa Festival: Share your photos with Gulf News",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:06:25.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/uae/liwa-festival-share-your-photos-with-gulf-news-1.500778149"
+    },
+    {
+      "id": "news-26",
+      "headline": "Planet Careers builds on 13 years of international recruitment expertise with strategic GCC expansion",
+      "summary": "Planet Careers builds on 13 years of international recruitment expertise with strategic GCC expansion",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:03:42.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/business/corporate-news/planet-careers-builds-on-13-years-of-international-recruitment-expertise-with-strategic-gcc-expansion-1.500779789"
+    },
+    {
+      "id": "news-27",
+      "headline": "China urges Europe to negotiate over trade as France warns of ‘unsustainable’ deficit",
+      "summary": "China urged Europe to resolve trade disputes through negotiation to keep bilateral ties stable, Foreign Minister Wang Yi told his French counterpart, Jean-Noel Barrot, during their talks in Beijing on Thursday.\nBarrot is among several senior European officials visiting the Chinese capital this week ",
+      "urgency": "breaking",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "SCMP",
+          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
+          "url": "https://scmp.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T07:00:07.000Z",
+      "widgetType": "news",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3377694/china-urges-europe-negotiate-over-trade-france-warns-unsustainable-deficit"
+    },
+    {
+      "id": "news-28",
+      "headline": "Ramayana box office at Rs 19 billion, but Namit Malhotra asks, &apos;What&apos;s the price of the Taj Mahal?&apos;",
+      "summary": "Ramayana box office at Rs 19 billion, but Namit Malhotra asks, &apos;What&apos;s the price of the Taj Mahal?&apos;",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:59:37.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/entertainment/ramayana-box-office-at-rs-19-billion-but-namit-malhotra-asks-whats-the-price-of-the-taj-mahal-1.500779787"
+    },
+    {
+      "id": "news-29",
+      "headline": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjV",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:59:04.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5"
+    },
+    {
+      "id": "news-30",
+      "headline": "Gold extends slide as US inflation fuels rate-hike bets",
+      "summary": "Gold extends slide as US inflation fuels rate-hike bets",
+      "urgency": "important",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:58:51.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/business/gold-extends-slide-as-us-inflation-fuels-rate-hike-bets-1.500779713"
+    },
+    {
+      "id": "news-31",
       "headline": "Suspected gas blast injures couple, forces 50 residents out of Hong Kong flats",
-      "summary": "A suspected liquefied petroleum gas (LPG) leak has triggered an explosion and fire at a Mei Foo flat, shattering glass and window frames, injuring a couple and forcing about 50 residents to evacuate.\nPolice said the blast occurred at about 6am on Friday in a flat on Broadway in Mei Foo Sun Chuen, La",
+      "summary": "A suspected liquefied petroleum gas (LPG) leak has triggered an explosion and fire at a Hong Kong flat, shattering glass and window frames, injuring a couple and forcing about 50 residents to evacuate.\nPolice said the blast occurred at about 6am on Friday in a flat on Broadway in Mei Foo Sun Chuen, ",
       "urgency": "breaking",
       "topic": "general",
       "sources": [
@@ -20,7 +578,43 @@
       "link": "https://www.scmp.com/news/hong-kong/society/article/3377713/suspected-gas-blast-injures-couple-forces-50-residents-out-hong-kong-flats"
     },
     {
-      "id": "news-1",
+      "id": "news-32",
+      "headline": "Thai PM Anutin survives no-confidence vote amid corruption, abuse of power allegations",
+      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136645881.cms\" /&gt;<![CDATA[",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Times of India",
+          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
+          "url": "https://timesofindia.indiatimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:53:41.000Z",
+      "widgetType": "news",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/thai-pm-anutin-survives-no-confidence-vote-amid-corruption-abuse-of-power-allegations/articleshow/136645881.cms"
+    },
+    {
+      "id": "news-33",
+      "headline": "UAE weather update: Cloudy skies, rough seas as temperature drops to 5.2°C in Jebel Jais",
+      "summary": "UAE weather update: Cloudy skies, rough seas as temperature drops to 5.2°C in Jebel Jais",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:52:15.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/uae/weather/uae-weather-update-cloudy-skies-rough-seas-as-temperature-drops-to-52c-in-jebel-jais-1.500779758"
+    },
+    {
+      "id": "news-34",
       "headline": "Sudan: The War That Need Never Have Lasted So Long - CounterPunch.org",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0sxTUpwWFFaaW9aVVpQWDYxdkVDUEFzak1hakxRRElrcFdFYjYzaGd2S0ljZWVuYTR1UUwyLW5NSU1hdFFzRUZLVHVtbzRnZERXaU5ucEh0blVLM1Nsc2lhZlFJSFE3MTJZeDZ4MUNsRTdpNU5tdlVxSUFZekluLUI3Vk9kMmEzMlVmdlFIU0V5dkxS?oc=5\" target=\"_blank\"&gt;Sudan: The War That N",
       "urgency": "breaking",
@@ -38,7 +632,79 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0sxTUpwWFFaaW9aVVpQWDYxdkVDUEFzak1hakxRRElrcFdFYjYzaGd2S0ljZWVuYTR1UUwyLW5NSU1hdFFzRUZLVHVtbzRnZERXaU5ucEh0blVLM1Nsc2lhZlFJSFE3MTJZeDZ4MUNsRTdpNU5tdlVxSUFZekluLUI3Vk9kMmEzMlVmdlFIU0V5dkxS?oc=5"
     },
     {
-      "id": "news-2",
+      "id": "news-35",
+      "headline": "From dancing robots to AI assistants: Humanoids steal the show at GITEX Dubai 2026",
+      "summary": "From dancing robots to AI assistants: Humanoids steal the show at GITEX Dubai 2026",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:48:30.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/business/from-dancing-robots-to-ai-assistants-humanoids-steal-the-show-at-gitex-dubai-2026-1.500779773"
+    },
+    {
+      "id": "news-36",
+      "headline": "World reacts as Gadi Eisenkot replaces Benjamin Netanyahu as Israel&apos;s prime minister",
+      "summary": "World reacts as Gadi Eisenkot replaces Benjamin Netanyahu as Israel&apos;s prime minister",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:47:47.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/world/mena/world-reacts-as-gadi-eisenkot-replaces-benjamin-netanyahu-as-israels-prime-minister-1.500779775"
+    },
+    {
+      "id": "news-37",
+      "headline": "Friday briefing: ​Will Israel’s new coalition deliver real change? - The Guardian",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQZTRydFJLaDVJcm5uMmRjRnJMN0JBNHMzMU81YnRtcV9ONG1yYlNyeUtCV19fWkc3T0tjQUlrdWh5LVRNMENkb1JlZGVHR0pHdVBwb1lWamh6dFJUeTdkOGlnYUhQRjJoTXZRZ1M4Nm1OYmJaSFNnREthYThLY2Jra1lDQnBJQ2pidExPWTA3YXlocTAzNlIyUFJ4QTl6LTBkS2hjVF8zd0pOZkwt?oc=5\" target=\"",
+      "urgency": "info",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:45:34.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZTRydFJLaDVJcm5uMmRjRnJMN0JBNHMzMU81YnRtcV9ONG1yYlNyeUtCV19fWkc3T0tjQUlrdWh5LVRNMENkb1JlZGVHR0pHdVBwb1lWamh6dFJUeTdkOGlnYUhQRjJoTXZRZ1M4Nm1OYmJaSFNnREthYThLY2Jra1lDQnBJQ2pidExPWTA3YXlocTAzNlIyUFJ4QTl6LTBkS2hjVF8zd0pOZkwt?oc=5"
+    },
+    {
+      "id": "news-38",
+      "headline": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+      "summary": "&lt;p&gt;Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;daily political email",
+      "urgency": "important",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
+          "url": "https://theguardian.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:45:24.000Z",
+      "widgetType": "news",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls"
+    },
+    {
+      "id": "news-39",
       "headline": "Australia's top court finds housing authority failed to consult tenants over Melbourne tower demolitions",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136643939.cms\" /&gt;<![CDATA[The High Court of Australia has ruled that Homes Victoria failed to engage with tenants regarding tower demolitions, impacting 484 tenants ",
       "urgency": "info",
@@ -56,7 +722,25 @@
       "link": "https://timesofindia.indiatimes.com/world/australia/residents-challenged-plans-to-demolish-44-public-housing-towers-across-melbourne-australias-highest-court-has-now-found-that-the-housing-authority-breached-its-duty-to-consult-tenants-but-has-not-halted-the-project/articleshow/136643939.cms"
     },
     {
-      "id": "news-3",
+      "id": "news-40",
+      "headline": "UAE healthcare ecosystem could surpass $50 billion by 2029, says new report",
+      "summary": "UAE healthcare ecosystem could surpass $50 billion by 2029, says new report",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:41:28.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/gn-focus/uae-healthcare-ecosystem-could-surpass-50-billion-by-2029-says-new-report-1.500779766"
+    },
+    {
+      "id": "news-41",
       "headline": "Michigan teen missing for 53 years finally identified",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136640772.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -74,7 +758,79 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-michigan-teenager-vanished-53-years-ago-leaving-her-family-without-answers-now-florida-investigators-identify-her-remains-and-return-them-for-burial/articleshow/136640772.cms"
     },
     {
-      "id": "news-4",
+      "id": "news-42",
+      "headline": "Abhishek Bachchan bends the knee for Chennaiyin FC fans, shares heartfelt message",
+      "summary": "Abhishek Bachchan bends the knee for Chennaiyin FC fans, shares heartfelt message",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:38:37.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/sport/football/abhishek-bachchan-bends-the-knee-for-chennaiyin-fc-fans-shares-heartfelt-message-1.500779739"
+    },
+    {
+      "id": "news-43",
+      "headline": "Meet the Emirati sisters taking marine science beyond borders",
+      "summary": "Meet the Emirati sisters taking marine science beyond borders",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:38:20.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/lifestyle/meet-the-emirati-sisters-taking-marine-science-beyond-borders-1.500775140"
+    },
+    {
+      "id": "news-44",
+      "headline": "Thousands of migrant children were detained in Europe, some alone",
+      "summary": "Report says more than 23,000 were held over a five-year period, raising alarm among human rights groups.",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
+          "url": "https://aljazeera.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:33:16.000Z",
+      "widgetType": "news",
+      "link": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss"
+    },
+    {
+      "id": "news-45",
+      "headline": "1 week of hunt for escaped tiger in India: National Security Guard deployed - Khaleej Times",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGItb3JTSjVzZ1d3T0xBbDRWX0QyRmYtSnNzd0RrV2NZODVHOUQzOXdxOE04SW1Td3hOWFlIamV6YmllZklWQlEyRlBpaks5dHFjSnQtdzJBY2Q4UmhzaXgxTlFsTXFiVHJ1MGdxNGQtLXh4STdFcXlFS3Rnd3NxV25PYWs3MmdWVDc0UG00WU41OEozenA4R01HdkcyZ0tkei1YVzJib1NpcHRz0gG0AUFVX3lxTE0",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Khaleej Times",
+          "logo": "https://www.google.com/s2/favicons?domain=khaleejtimes.com&sz=32",
+          "url": "https://khaleejtimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:32:35.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGItb3JTSjVzZ1d3T0xBbDRWX0QyRmYtSnNzd0RrV2NZODVHOUQzOXdxOE04SW1Td3hOWFlIamV6YmllZklWQlEyRlBpaks5dHFjSnQtdzJBY2Q4UmhzaXgxTlFsTXFiVHJ1MGdxNGQtLXh4STdFcXlFS3Rnd3NxV25PYWs3MmdWVDc0UG00WU41OEozenA4R01HdkcyZ0tkei1YVzJib1NpcHRz0gG0AUFVX3lxTE03dFU0UkV1aUhsMXdibGFnLVlvX1Q0bHRZLWVMUDl3TDRtai1KYVlFOFpjU19GM0F4bFpkaUw5aWRWRVdNaGpCR0JoRlZzRWQ2RjA5MmdaYlBFRGk1WlpPTGIwNE9VODVmYWRZQjFUR3hRS1lXcjhGb2hLZ2VZcThkMHQyamM4ZHRFTHk4R2xRN3FMd2pIWi1kamZkVTJEdlRGX0VveG5meHRQQmNjVlpxb0tUTw?oc=5"
+    },
+    {
+      "id": "news-46",
       "headline": "‘Historical necessity’: China joins ranks of WTO countries in 2001 – SCMP archive",
       "summary": "This article was first published on November 11, 2001. China would officially join as a WTO member state on December 11 the same year.\nChina secures WTO membership\nMainland delegation will present special signature by President Jiang to fast-track approval process, say sources\nBy Mark O’Neill and Es",
       "urgency": "info",
@@ -92,7 +848,7 @@
       "link": "https://www.scmp.com/news/china/politics/article/3377533/historical-necessity-china-joins-ranks-wto-countries-2001-scmp-archive"
     },
     {
-      "id": "news-5",
+      "id": "news-47",
       "headline": "Finance House Group CEO joins industry leaders at Abu Dhabi Finance Week 2026",
       "summary": "Finance House Group CEO joins industry leaders at Abu Dhabi Finance Week 2026",
       "urgency": "info",
@@ -110,7 +866,7 @@
       "link": "https://gulfnews.com/gn-focus/company-news/finance-house-group-ceo-joins-industry-leaders-at-abu-dhabi-finance-week-2026-1.500779756"
     },
     {
-      "id": "news-6",
+      "id": "news-48",
       "headline": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
       "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
       "urgency": "breaking",
@@ -128,7 +884,7 @@
       "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
     },
     {
-      "id": "news-7",
+      "id": "news-49",
       "headline": "From a decade-old lunch to viral backlash: Nicky Hilton&apos;s apology for $55 lobster salad story",
       "summary": "From a decade-old lunch to viral backlash: Nicky Hilton&apos;s apology for $55 lobster salad story",
       "urgency": "info",
@@ -146,7 +902,7 @@
       "link": "https://gulfnews.com/lifestyle/from-a-decade-old-lunch-to-viral-backlash-nicky-hiltons-apology-for-55-lobster-salad-story-1.500778065"
     },
     {
-      "id": "news-8",
+      "id": "news-50",
       "headline": "From &apos;Dracula&apos; to &apos;Frankenstein&apos;: Iconic films, books and songs entering the public domain in 2027",
       "summary": "From &apos;Dracula&apos; to &apos;Frankenstein&apos;: Iconic films, books and songs entering the public domain in 2027",
       "urgency": "info",
@@ -164,7 +920,7 @@
       "link": "https://gulfnews.com/entertainment/hollywood/from-dracula-to-frankenstein-iconic-films-books-and-songs-entering-the-public-domain-in-2027-1.500779740"
     },
     {
-      "id": "news-9",
+      "id": "news-51",
       "headline": "Virat Kohli, Gautam Gambhir&apos;s awkward handshake goes viral amid India cricket team tension",
       "summary": "Virat Kohli, Gautam Gambhir&apos;s awkward handshake goes viral amid India cricket team tension",
       "urgency": "breaking",
@@ -182,7 +938,7 @@
       "link": "https://gulfnews.com/sport/cricket/virat-kohli-gautam-gambhirs-awkward-handshake-goes-viral-amid-india-cricket-team-tension-1.500779748"
     },
     {
-      "id": "news-10",
+      "id": "news-52",
       "headline": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
       "summary": "&lt;p&gt;Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter&lt;/p&gt;&lt;p&gt;Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s la",
       "urgency": "breaking",
@@ -200,7 +956,25 @@
       "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
     },
     {
-      "id": "news-11",
+      "id": "news-53",
+      "headline": "India regulator suspends licences of 25 eateries, including one owned by Shah Rukh Khan - Khaleej Times",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnFsWUJuWm9KdFRTQVh3bWFkRFJ0djBDQkJWRkNYem5DWFlpeHA2RnFZdk5Vblg2SUYxUDRxMDNxMTFqVGtDR2RwWFNnVGtzbmZjQ2hUZkJ3RUdyejM3SS1Ra18zc29ORElyOTlITFZQNURjRlI5czFXdjZkRTVRWmJNUUVUV3MzZGRVNDFrTXhjYTFiZFBDODdoOUlwc0V0UVp1YlhoRUxCbVVV0gG0AUFVX3lxTE1",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Khaleej Times",
+          "logo": "https://www.google.com/s2/favicons?domain=khaleejtimes.com&sz=32",
+          "url": "https://khaleejtimes.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-11T06:16:25.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnFsWUJuWm9KdFRTQVh3bWFkRFJ0djBDQkJWRkNYem5DWFlpeHA2RnFZdk5Vblg2SUYxUDRxMDNxMTFqVGtDR2RwWFNnVGtzbmZjQ2hUZkJ3RUdyejM3SS1Ra18zc29ORElyOTlITFZQNURjRlI5czFXdjZkRTVRWmJNUUVUV3MzZGRVNDFrTXhjYTFiZFBDODdoOUlwc0V0UVp1YlhoRUxCbVVV0gG0AUFVX3lxTE1qb2lDZDBONTF1b0VNSGp2d25PNEFwOUw2bHNjVG9hc0plaU5Hd1ZBc3RKQ0l5TzRsOGpqaGNhLVptMXlQaTU0Um12NjVCZFNtaHpOWmoxX1h1U0RVdHkzak9VWGw2aXhUVFVmaW5MNGdhU3h1dk9Pd2xuOWwtRS1FSG8yeW1hRENsMWxoRTJBTG1qcktrbGNkcmZiT0h1OGJaR3MzajR5R3JiV3JqMUdxTm5waw?oc=5"
+    },
+    {
+      "id": "news-54",
       "headline": "Farmer found in contempt over unauthorised barn home, ordered to pay £10,000",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136644965.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -218,7 +992,7 @@
       "link": "https://timesofindia.indiatimes.com/world/uk/a-british-farmer-built-an-unauthorised-home-inside-a-barn-to-watch-her-sheep-during-lambing-season-after-years-of-refusing-to-demolish-it-despite-a-court-order-she-was-found-in-contempt-and-ordered-to-pay-10000-in-costs/articleshow/136644965.cms"
     },
     {
-      "id": "news-12",
+      "id": "news-55",
       "headline": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
       "summary": "&lt;p&gt;This blog is now closed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\"&gt;Exclusive: Woolworths cyber-attack was far greater than reported&lt;/a&gt;&lt;/p&gt;&lt;/li",
       "urgency": "breaking",
@@ -236,7 +1010,7 @@
       "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
     },
     {
-      "id": "news-13",
+      "id": "news-56",
       "headline": "Virat Kohli refrained from speaking publicly about Gautam Gambhir by BCCI, report says",
       "summary": "Virat Kohli refrained from speaking publicly about Gautam Gambhir by BCCI, report says",
       "urgency": "info",
@@ -254,7 +1028,7 @@
       "link": "https://gulfnews.com/sport/cricket/virat-kohli-refrained-from-speaking-publicly-about-gautam-gambhir-by-bcci-report-says-1.500779705"
     },
     {
-      "id": "news-14",
+      "id": "news-57",
       "headline": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
       "summary": "&lt;p&gt;Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Listen to the podcast &lt;a href=\"https://www.theguardian.com/australia-news/series/alan-jones-on-trial\"&gt;Alan Jones on Trial&lt;/a&gt;&lt;/p&gt;&l",
       "urgency": "info",
@@ -272,7 +1046,7 @@
       "link": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb"
     },
     {
-      "id": "news-15",
+      "id": "news-58",
       "headline": "Cubans' mental health at breaking point as US blockade bites",
       "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
       "urgency": "breaking",
@@ -290,25 +1064,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-16",
-      "headline": "Fury snubs Joshua as tensions rise ahead of heavyweight showdown",
-      "summary": "Fury snubs Joshua as tensions rise ahead of heavyweight showdown",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T06:02:19.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/sport/fury-snubs-joshua-as-tensions-rise-ahead-of-heavyweight-showdown-1.500779729"
-    },
-    {
-      "id": "news-17",
+      "id": "news-59",
       "headline": "Chinese EV makers say tighter US export controls have not hit self-driving chip supply",
       "summary": "China’s major intelligent electric vehicle makers – in an effort to soothe consumers’ and investors’ concerns about the supply of advanced self-driving chips – have said that tightened US export controls have had no material impact on their operations so far.\nThe companies were also taking pre-empti",
       "urgency": "info",
@@ -326,9 +1082,9 @@
       "link": "https://www.scmp.com/business/china-evs/article/3377693/chinese-ev-makers-say-tighter-us-export-controls-have-not-hit-self-driving-chip-supply"
     },
     {
-      "id": "news-18",
-      "headline": "Hong Kong plants a ‘seed’ in global chip race with first pilot production lines",
-      "summary": "Hong Kong’s semiconductor research institute has launched its first pilot production lines, with the chief executive pledging to harness the city’s scientific strengths to support national tech ambitions amid the global race for chip supremacy.\nSpeaking at the launch ceremony on Friday, city leader ",
+      "id": "news-60",
+      "headline": "Hong Kong plants a ‘seed’ in the global chip race with first pilot production lines",
+      "summary": "Hong Kong’s semiconductor research institute has launched its first pilot production lines, with the chief executive pledging to harness the city’s scientific strengths to support national tech ambitions amid the global race for chip supremacy.\nAt the launch ceremony on Friday, city leader John Lee ",
       "urgency": "info",
       "topic": "general",
       "sources": [
@@ -344,25 +1100,7 @@
       "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377699/hong-kong-plants-seed-global-chip-race-first-pilot-production-lines"
     },
     {
-      "id": "news-19",
-      "headline": "McLaren turn to 360-degree footage in AED 36.7 million Abu Dhabi GP appeal",
-      "summary": "McLaren turn to 360-degree footage in AED 36.7 million Abu Dhabi GP appeal",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T05:51:37.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/sport/motorsport/mclaren-turn-to-360-degree-footage-in-aed-367-million-abu-dhabi-gp-appeal-1.500779714"
-    },
-    {
-      "id": "news-20",
+      "id": "news-61",
       "headline": "How wind turbines helped save a Kansas family's 7,000-acre ranch",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136644273.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -380,25 +1118,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-kansas-rancher-feared-wind-turbines-would-ruin-his-familys-7000-acre-prairie-50-turbines-now-generate-nearly-half-his-income-power-60000-homes-and-could-help-his-children-and-grandchildren-inherit-the-land/articleshow/136644273.cms"
     },
     {
-      "id": "news-21",
-      "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T05:47:00.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5"
-    },
-    {
-      "id": "news-22",
+      "id": "news-62",
       "headline": "A British family discovered a 2,000-year-old statue head they bought was stolen from Libya; they have now returned it",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136643822.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -416,7 +1136,7 @@
       "link": "https://timesofindia.indiatimes.com/world/uk/a-british-family-bought-an-ancient-marble-statue-head-and-later-discovered-while-trying-to-sell-it-that-it-had-been-stolen-from-a-libyan-museum-in-1990-they-have-now-returned-the-roughly-2000-year-old-artefact/articleshow/136643822.cms"
     },
     {
-      "id": "news-23",
+      "id": "news-63",
       "headline": "Canadian woman's $330 claim over wrong-size jeans rejected by tribunal",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136627266.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -434,7 +1154,7 @@
       "link": "https://timesofindia.indiatimes.com/world/canada/canadian-woman-seeks-330-after-luxury-retailer-sends-her-wrong-size-jeans-tribunal-rejects-her-claim-over-stress-and-return-related-expenses/articleshow/136627266.cms"
     },
     {
-      "id": "news-24",
+      "id": "news-64",
       "headline": "In 2019, an Australian vegetable producer began employing Pacific migrant workers under contracts",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136610698.cms\" /&gt;<![CDATA[Bulmer Farms, located in Victoria, has confessed to underpaying 28 migrant employees over a span of four years. This breach of the Fair Wor",
       "urgency": "breaking",
@@ -452,7 +1172,7 @@
       "link": "https://timesofindia.indiatimes.com/world/australia/in-2019-an-australian-vegetable-producer-began-employing-pacific-migrant-workers-under-contracts-that-miscalculated-their-pay-the-company-has-now-admitted-underpaying-28-workers-by-about-a643000-over-four-years/articleshow/136610698.cms"
     },
     {
-      "id": "news-25",
+      "id": "news-65",
       "headline": "The fall of 'King Bibi': How war, political divisions and October 7 cost Netanyahu power",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136644134.cms\" /&gt;<![CDATA[",
       "urgency": "breaking",
@@ -470,25 +1190,7 @@
       "link": "https://timesofindia.indiatimes.com/world/middle-east/the-fall-of-king-bibi-how-war-political-divisions-and-october-7-cost-netanyahu-power/articleshow/136644134.cms"
     },
     {
-      "id": "news-26",
-      "headline": "Before Dune: Part Three — the complete story so far, from Paul Atreides to Chani.",
-      "summary": "Before Dune: Part Three — the complete story so far, from Paul Atreides to Chani.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T05:39:57.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/entertainment/dune-part-three-the-complete-story-so-far-from-paul-atreides-to-chani-1.500779683"
-    },
-    {
-      "id": "news-27",
+      "id": "news-66",
       "headline": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
       "summary": "&lt;p&gt;The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;daily political email&lt;/a&gt",
       "urgency": "breaking",
@@ -506,25 +1208,25 @@
       "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained"
     },
     {
-      "id": "news-28",
-      "headline": "Gukesh receives message from Magnus Carslen after loss to Sindarov at World Chess Championship",
-      "summary": "Gukesh receives message from Magnus Carslen after loss to Sindarov at World Chess Championship",
+      "id": "news-67",
+      "headline": "Dubai gold prices fall sharply; 24K loses Dh16.75 per gram in 24 hours - Khaleej Times",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHpsT3JEUks1Y0N2bmhZazgwQXVQUGZ3dzJxb0dUVHBWZEphc3ZDVVZUVFA2TGgyaWhPX3dNbFFtbVppNDVUUURYaXBPb256a2p5dzZ2eTF0d3dDWmc2U2NEZXNhR2V3VkhUUWc5Z2Nfd2dhVGJfc3g2bFZvcmx2MkdZNjlIX0lJbi1IbDlmOWcxd1IwbThrY0F0aEhQTzNMN3gyUjNYRlFSQdIBsgFBVV95cUxPTU9",
       "urgency": "info",
       "topic": "general",
       "sources": [
         {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
+          "name": "Khaleej Times",
+          "logo": "https://www.google.com/s2/favicons?domain=khaleejtimes.com&sz=32",
+          "url": "https://khaleejtimes.com",
           "category": "local_media"
         }
       ],
-      "timestamp": "2026-12-11T05:37:44.000Z",
+      "timestamp": "2026-12-11T05:28:02.000Z",
       "widgetType": "news",
-      "link": "https://gulfnews.com/sport/gukesh-receives-message-from-magnus-carslen-after-loss-to-sindarov-at-world-chess-championship-1.500779694"
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHpsT3JEUks1Y0N2bmhZazgwQXVQUGZ3dzJxb0dUVHBWZEphc3ZDVVZUVFA2TGgyaWhPX3dNbFFtbVppNDVUUURYaXBPb256a2p5dzZ2eTF0d3dDWmc2U2NEZXNhR2V3VkhUUWc5Z2Nfd2dhVGJfc3g2bFZvcmx2MkdZNjlIX0lJbi1IbDlmOWcxd1IwbThrY0F0aEhQTzNMN3gyUjNYRlFSQdIBsgFBVV95cUxPTU9ZTDhNRDlrLTUyNVBjZzRZUnRFaXZwVnBuc1hBaFNBVFBYWnFoT3g5RlNqZzNfLU9ORFVhQlVQeWdvM2ZmaWZqNHNDR1RJTFRvTFFaZU1WT2hodWRfQzJqRjIwQXV4NkYzRldraDN2MGNwMmk2WUVNZEdfUTBoRXZKN0pJbWRRRnB2b1U3WUg0S3dsMmtoSGhYNnZpa0Y1YWsyd2F6cUFLNnJ6VFE2bUVR?oc=5"
     },
     {
-      "id": "news-29",
+      "id": "news-68",
       "headline": "Four arrested after drone attack misses Colombian president's helicopter, kills two",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136641856.cms\" /&gt;<![CDATA[",
       "urgency": "breaking",
@@ -542,7 +1244,7 @@
       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/four-arrested-after-drone-attack-misses-colombian-presidents-helicopter-kills-two/articleshow/136641856.cms"
     },
     {
-      "id": "news-30",
+      "id": "news-69",
       "headline": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
       "summary": "India-Canada relations in swift repair as PM Carney prioritises trade over New Delhi&#039;s alleged transnational crimes.",
       "urgency": "info",
@@ -560,9 +1262,9 @@
       "link": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
     },
     {
-      "id": "news-31",
+      "id": "news-70",
       "headline": "South African teen bypasses airport travel checks to board flight to Hong Kong",
-      "summary": "It is not the first time a security lapse has been reported at OR Tambo airport.",
+      "summary": "In 2025, a passenger was found with two hand grenades in Ethiopia having boarded a flight from OR Tambo airport.",
       "urgency": "info",
       "topic": "general",
       "sources": [
@@ -578,7 +1280,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cwm2jrp3383ko?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-32",
+      "id": "news-71",
       "headline": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
       "summary": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
       "urgency": "important",
@@ -596,7 +1298,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
     },
     {
-      "id": "news-33",
+      "id": "news-72",
       "headline": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
       "summary": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks CEO Jensen Huang prepared for a classified congressional hearing in Washington on",
       "urgency": "info",
@@ -614,7 +1316,7 @@
       "link": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china"
     },
     {
-      "id": "news-34",
+      "id": "news-73",
       "headline": "Hong Kong’s ICAC arrests 14 over defective pillars at Tung Chung West MTR station",
       "summary": "Hong Kong’s anti-corruption watchdog has arrested 14 project supervisors and site workers on suspicion of conspiracy to defraud after substandard concrete pillars were found at a railway station under construction.\nThe Independent Commission Against Corruption (ICAC) said on Friday that, over the pa",
       "urgency": "info",
@@ -632,7 +1334,7 @@
       "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377690/hong-kongs-icac-arrests-14-over-defective-pillars-tung-chung-west-mtr-station"
     },
     {
-      "id": "news-35",
+      "id": "news-74",
       "headline": "Giant green dinosaur stolen from a gas station found beside a Washington road",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136642771.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -650,7 +1352,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/someone-stole-a-giant-green-dinosaur-from-a-washington-gas-station-police-spotted-it-abandoned-by-the-roadside-and-called-a-tow-truck-to-bring-it-home/articleshow/136642771.cms"
     },
     {
-      "id": "news-36",
+      "id": "news-75",
       "headline": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
       "summary": "Yemen&#039;s government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
       "urgency": "info",
@@ -668,25 +1370,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
     },
     {
-      "id": "news-37",
-      "headline": "AI could surpass the best human minds by late 2028, Anthropic researchers predict",
-      "summary": "AI could surpass the best human minds by late 2028, Anthropic researchers predict",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T05:04:39.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/technology/ai-could-surpass-the-best-human-minds-by-late-2028-anthropic-researchers-predict-1.500779650"
-    },
-    {
-      "id": "news-38",
+      "id": "news-76",
       "headline": "Jerusalem bakers struggle to keep traditional bread heritage alive",
       "summary": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka&#039;ak al-Quds bakers.",
       "urgency": "info",
@@ -704,7 +1388,25 @@
       "link": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss"
     },
     {
-      "id": "news-39",
+      "id": "news-77",
+      "headline": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen - The Guardian",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNUERFM29FQVUtZjlfMkszRnZ4ZjFEeTItUmVLSV9zd0RVU1l0OHlPaFBacmQyVFpIMDVJa2htVzBybEUtVXhzSzNPZERTYWRCN2NBWW9JYlY4VXBWWEZYV3pUdmctSloyTDJISnR0dVdadi04WXl0WWZlWkJNX2JZLVpubkRFS0VXdUNmQUp3cllUWDhXR3VZamlNaTdDVjJkcG9IVTJzQ0lPT1pzdVJUaFl2SURaUQ?",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T05:03:00.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUERFM29FQVUtZjlfMkszRnZ4ZjFEeTItUmVLSV9zd0RVU1l0OHlPaFBacmQyVFpIMDVJa2htVzBybEUtVXhzSzNPZERTYWRCN2NBWW9JYlY4VXBWWEZYV3pUdmctSloyTDJISnR0dVdadi04WXl0WWZlWkJNX2JZLVpubkRFS0VXdUNmQUp3cllUWDhXR3VZamlNaTdDVjJkcG9IVTJzQ0lPT1pzdVJUaFl2SURaUQ?oc=5"
+    },
+    {
+      "id": "news-78",
       "headline": "Sudanese find refuge in Chad again as war upturns West Darfur",
       "summary": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
       "urgency": "breaking",
@@ -722,9 +1424,9 @@
       "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss"
     },
     {
-      "id": "news-40",
+      "id": "news-79",
       "headline": "Singapore-registered vehicles with unpaid fines to be barred from leaving Malaysia",
-      "summary": "Singapore-registered vehicles with unpaid road transport department summonses will be barred from leaving Malaysia from January next year, according to a senior official.\nAedy Fadly Ramli, the department’s director general, said 14,280 outstanding summonses involving Singapore-registered vehicles we",
+      "summary": "Singapore-registered vehicles with unpaid road transport department (JPJ) summonses will be barred from leaving Malaysia from January next year, according to a senior official.\nAedy Fadly Ramli, the department’s director general, said 14,280 outstanding summonses involving Singapore-registered vehic",
       "urgency": "info",
       "topic": "general",
       "sources": [
@@ -740,7 +1442,7 @@
       "link": "https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia"
     },
     {
-      "id": "news-41",
+      "id": "news-80",
       "headline": "Trump and Democrats put off a reckoning over the Iran war and a government shutdown, but it’s still coming - CNN",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmxNbDZqYVlwa0IyY1BCZVl6ZG5tbTZuWVNWUzNGRjd6T3hoYlZ5LW9OZ0dFaFIxWUVQNkVfMFJac2Rfb2dLYkxvZVRQYkk2UjdRX2d5WkxlbFZkOF9Gd3pJaEwzQmU3VGZMWWF4a2pQN19Ea0ZNeUc5R3g2OGxITkxfUzFXWHo4?oc=5\" target=\"_blank\"&gt;Trump and Democrats put off a reckoni",
       "urgency": "breaking",
@@ -758,7 +1460,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmxNbDZqYVlwa0IyY1BCZVl6ZG5tbTZuWVNWUzNGRjd6T3hoYlZ5LW9OZ0dFaFIxWUVQNkVfMFJac2Rfb2dLYkxvZVRQYkk2UjdRX2d5WkxlbFZkOF9Gd3pJaEwzQmU3VGZMWWF4a2pQN19Ea0ZNeUc5R3g2OGxITkxfUzFXWHo4?oc=5"
     },
     {
-      "id": "news-42",
+      "id": "news-81",
       "headline": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast. - The New York Times",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOZzZWNWJKVWVXMG5ERDRyeDh0bkp2eGJEeUx3LXB4UzFpY3pYamNFZUFOYW9QU3VlVEhjVHItbmg1UFZJbmI1OTc4M3o2UnRrcHh3WnhyeWhRRFdxRFYxczBHWkFtdFRaZmY0UzZhVlF2T1cyRkp4QzBpRTlqa19BWkFrOTdwaG4xdmVFRVNVRzVrVFVPZThBWjh3NVk?oc=5\" target=\"_blank\"&gt;Israel’s E",
       "urgency": "info",
@@ -776,7 +1478,7 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZzZWNWJKVWVXMG5ERDRyeDh0bkp2eGJEeUx3LXB4UzFpY3pYamNFZUFOYW9QU3VlVEhjVHItbmg1UFZJbmI1OTc4M3o2UnRrcHh3WnhyeWhRRFdxRFYxczBHWkFtdFRaZmY0UzZhVlF2T1cyRkp4QzBpRTlqa19BWkFrOTdwaG4xdmVFRVNVRzVrVFVPZThBWjh3NVk?oc=5"
     },
     {
-      "id": "news-43",
+      "id": "news-82",
       "headline": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
       "summary": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
       "urgency": "breaking",
@@ -794,7 +1496,7 @@
       "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html"
     },
     {
-      "id": "news-44",
+      "id": "news-83",
       "headline": "Can sodium-ion batteries recharge CATL? First storage deliveries begin",
       "summary": "Contemporary Amperex Technology Ltd (CATL) has begun delivering sodium-ion battery-based energy storage systems, pressing ahead with a new business line as it faces growing challenges to its dominance in lithium-ion cells.\nCATL had completed the first global shipment of its sodium-ion energy storage",
       "urgency": "info",
@@ -812,7 +1514,7 @@
       "link": "https://www.scmp.com/business/china-evs/article/3377672/can-sodium-ion-batteries-recharge-catl-first-storage-deliveries-begin"
     },
     {
-      "id": "news-45",
+      "id": "news-84",
       "headline": "Can Eisenkot match Netanyahu’s closeness to Trump?",
       "summary": "Al Jazeera’s Alan Fisher explains what Gadi Eisenkot’s leadership could mean for US-Israel ties.",
       "urgency": "info",
@@ -830,7 +1532,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss"
     },
     {
-      "id": "news-46",
+      "id": "news-85",
       "headline": "Africa's $10bn startup boom in question as firms close shop",
       "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
       "urgency": "info",
@@ -848,7 +1550,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-47",
+      "id": "news-86",
       "headline": "US House demands end to Iran war in fresh, symbolic rebuke to Trump - The Times of Israel",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQQ29US3dad2N0R21ENW1KZ2JkWFQyQWx1Z2h6clNLeUp4VzItMFJOOElTZ2dNckZUZXA4czc1LUxEM2hlaUxILTRDc3YzTFpOQXJFRlQtRVlPa3ZiMjBCVURiX28yMmdhblRjYmRNTWh0SDQ4MVBRaS1BMkIwT0dyUWdZSkdtMTh0ZEV0LUphMVRBQmdLaUJXb2tYUHhWQdIBowFBVV95cUxPSWRnT2RfeW5KNTZyQkh",
       "urgency": "breaking",
@@ -866,25 +1568,7 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ29US3dad2N0R21ENW1KZ2JkWFQyQWx1Z2h6clNLeUp4VzItMFJOOElTZ2dNckZUZXA4czc1LUxEM2hlaUxILTRDc3YzTFpOQXJFRlQtRVlPa3ZiMjBCVURiX28yMmdhblRjYmRNTWh0SDQ4MVBRaS1BMkIwT0dyUWdZSkdtMTh0ZEV0LUphMVRBQmdLaUJXb2tYUHhWQdIBowFBVV95cUxPSWRnT2RfeW5KNTZyQkhWaEJZeXdaYWVvTENaRE5MTkVVcVUxSzkxTUdqN0ZGVUptSFM2Qlg2UkF4WkJ1TW92MFJVTElXcUZ1WkFMVEZlak1YcmpQZjE2N05EbFVpOEtweFhPaWg0NDBfandFdzgyS0hNWEpXdGk4NVlyTHZxOHhFc1dfSWZqMm5KMlgxWFFDSVV5SDllVmotWVhF?oc=5"
     },
     {
-      "id": "news-48",
-      "headline": "Houthis threaten retaliation after Saudi strikes on Yemen following Riyadh tower attack",
-      "summary": "Houthis threaten retaliation after Saudi strikes on Yemen following Riyadh tower attack",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:55:52.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/world/mena/houthis-threaten-retaliation-after-saudi-strikes-on-yemen-following-riyadh-tower-attack-1.500779639"
-    },
-    {
-      "id": "news-49",
+      "id": "news-87",
       "headline": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
       "summary": "&lt;p&gt;Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence&lt;/p&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/world/japan\"&gt;Japan&lt;/a&gt; is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as",
       "urgency": "important",
@@ -902,7 +1586,25 @@
       "link": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas"
     },
     {
-      "id": "news-50",
+      "id": "news-88",
+      "headline": "Russian Offensive Campaign Assessment, December 10, 2026 - Institute for the Study of War",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPczA1M1NzNy1ONEMzY3VNMkZjbjk0X3NXVTVGSXFqV29ONEdGT3NBWTFySXBxNXg1SEhONDFpWHplT2NPVl9CbWpWWmplYUsyTzlpeF9PRGF2d1dCX3BPR3dwUVhLNWdBRDlCXzVDaU5uZVFId1N4OTEzWm1GeVBIbWxBd3gyaVFWUGNBWnlFQkxMbVBjYVBYRXdCVEwzdjFLS0pKZkNGSDlvWHVQ?oc=5\" target=\"",
+      "urgency": "breaking",
+      "topic": "ukraine-russia",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:51:12.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPczA1M1NzNy1ONEMzY3VNMkZjbjk0X3NXVTVGSXFqV29ONEdGT3NBWTFySXBxNXg1SEhONDFpWHplT2NPVl9CbWpWWmplYUsyTzlpeF9PRGF2d1dCX3BPR3dwUVhLNWdBRDlCXzVDaU5uZVFId1N4OTEzWm1GeVBIbWxBd3gyaVFWUGNBWnlFQkxMbVBjYVBYRXdCVEwzdjFLS0pKZkNGSDlvWHVQ?oc=5"
+    },
+    {
+      "id": "news-89",
       "headline": "China reveals hardened military jet shelters that can withstand US bunker bombs",
       "summary": "While the crowds flock to the flashy fighter jets, massive missiles and futuristic drone systems at this week’s Zhuhai air show, a smaller, quieter exhibit is telling a lesser-known story – one that lies at the very heart of China’s defence and tech progress.\nThanks to the nation’s manufacturing str",
       "urgency": "breaking",
@@ -920,25 +1622,7 @@
       "link": "https://www.scmp.com/news/china/military/article/3377684/china-reveals-hardened-military-jet-shelters-can-withstand-us-bunker-bombs"
     },
     {
-      "id": "news-51",
-      "headline": "Trump orders tougher US visa screening: What applicants need to know",
-      "summary": "Trump orders tougher US visa screening: What applicants need to know",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:47:53.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/world/americas/trump-orders-tougher-us-visa-screening-what-applicants-need-to-know-1.500779627"
-    },
-    {
-      "id": "news-52",
+      "id": "news-90",
       "headline": "Who is Time Person of The Year Dario Amodei?",
       "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
       "urgency": "info",
@@ -956,25 +1640,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-53",
-      "headline": "Shah Rukh Khan&apos;s wife Gauri Khan&apos;s Mumbai restaurant hit by FDA action",
-      "summary": "Shah Rukh Khan&apos;s wife Gauri Khan&apos;s Mumbai restaurant hit by FDA action",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:39:12.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/entertainment/bollywood/shah-rukh-khans-wife-gauri-khans-mumbai-restaurant-hit-by-fda-action-1.500779621"
-    },
-    {
-      "id": "news-54",
+      "id": "news-91",
       "headline": "Pakistani man's UK stay at risk after drug conviction despite family ties",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136629116.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -992,7 +1658,25 @@
       "link": "https://timesofindia.indiatimes.com/world/uk/a-pakistani-man-moved-to-the-uk-at-19-married-a-british-citizen-and-had-three-british-children-a-drug-conviction-has-put-his-right-to-remain-in-the-country-at-risk/articleshow/136629116.cms"
     },
     {
-      "id": "news-55",
+      "id": "news-92",
+      "headline": "Unearthed medieval church sheds light on Sudan's Christian kingdoms of Nubia",
+      "summary": "Archaeologists in Sudan have resumed work at the site of a huge medieval church buried in the country's northern desert, after a three-year hiatus imposed by war. Their discovery sheds precious light on the Kingdom of Makuria – one of the medieval Christian kingdoms of Nubia – in what is now souther",
+      "urgency": "breaking",
+      "topic": "sudan",
+      "sources": [
+        {
+          "name": "France 24",
+          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
+          "url": "https://france24.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-11T04:27:28.000Z",
+      "widgetType": "news",
+      "link": "https://www.france24.com/en/africa/20261211-unearthed-medieval-church-sheds-light-on-sudan-s-christian-kingdoms-of-nubia"
+    },
+    {
+      "id": "news-93",
       "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF",
       "urgency": "breaking",
@@ -1010,7 +1694,7 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5"
     },
     {
-      "id": "news-56",
+      "id": "news-94",
       "headline": "Will the US government shut down? Here’s what to know",
       "summary": "Congressional leaders hustle to avert a government shutdown before the Friday deadline.",
       "urgency": "breaking",
@@ -1028,7 +1712,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
     },
     {
-      "id": "news-57",
+      "id": "news-95",
       "headline": "Princess Diana’s $7.2 million revenge dress buyer revealed",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136642470.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -1046,9 +1730,9 @@
       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/princess-dianas-7-2-million-revenge-dress-buyer-revealed-chiles-museo-de-la-moda-founded-by-jorge-yarur-acquires-the-iconic-gown-worn-the-night-king-charles-admitted-infidelity-and-plans-to-exhibit-it-in-paris-in-2027/articleshow/136642470.cms"
     },
     {
-      "id": "news-58",
-      "headline": "Eisenkot’s Middle East challenge: resolving open-ended wars and rebuilding regional alliances - Ynetnews",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBQN245RmxEYmdNWUZ4M3pRQmJrTnVWMWp6QmUtcWJKMUc3eGRFTlNCUWlmaUhfRTJhT3lESXpqaUNlaU52cEJCSEl3VFdzNDhhU0l2Ni12OG9pSlI3cEkwTTA1Z3d6U3NhdkxzYUQtNA?oc=5\" target=\"_blank\"&gt;Eisenkot’s Middle East challenge: resolving open-ended wars and rebuild",
+      "id": "news-96",
+      "headline": "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAbo",
       "urgency": "breaking",
       "topic": "middle-east",
       "sources": [
@@ -1059,12 +1743,12 @@
           "category": "global_media"
         }
       ],
-      "timestamp": "2026-12-11T04:23:28.000Z",
+      "timestamp": "2026-12-11T04:24:19.000Z",
       "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQN245RmxEYmdNWUZ4M3pRQmJrTnVWMWp6QmUtcWJKMUc3eGRFTlNCUWlmaUhfRTJhT3lESXpqaUNlaU52cEJCSEl3VFdzNDhhU0l2Ni12OG9pSlI3cEkwTTA1Z3d6U3NhdkxzYUQtNA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAboBQVVfeXFMTUdqSWZWenh0WnAtVktwa3I0RWhWLVJOd3VuOHJpUXlIZDVXdWl1ZThIaVJucE0zdWZwbnZfQUl2OVZhNUNmb1ptUjhEZEdWdDBxa3M5YjFnemp0UEQ4Ni1KN2Q1amRnRXNjaTUybV92Y2VJTHU0cFBmVE9WRDV0SWpUZlZFdEdVQzMtc0U0dzctOGViQjdXSmdMLVVKRlBwQkUzbUZoSXdYUlRlUEZtdXJJUTFOX3l0clhR?oc=5"
     },
     {
-      "id": "news-59",
+      "id": "news-97",
       "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu - BBC",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5\" target=\"_blank\"&gt;Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu&lt;/a&gt;&amp;nbsp;&",
       "urgency": "info",
@@ -1082,25 +1766,25 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5"
     },
     {
-      "id": "news-60",
-      "headline": "US House blocks $1.15 trillion defence bill amid dispute over Trump&apos;s Iran war",
-      "summary": "US House blocks $1.15 trillion defence bill amid dispute over Trump&apos;s Iran war",
+      "id": "news-98",
+      "headline": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkd",
       "urgency": "breaking",
       "topic": "middle-east",
       "sources": [
         {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
         }
       ],
-      "timestamp": "2026-12-11T04:20:52.000Z",
+      "timestamp": "2026-12-11T04:22:00.000Z",
       "widgetType": "news",
-      "link": "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5"
     },
     {
-      "id": "news-61",
+      "id": "news-99",
       "headline": "A New York family accused their neighbours of filming their swimming pool",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136642061.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -1116,690 +1800,6 @@
       "timestamp": "2026-12-11T04:20:37.000Z",
       "widgetType": "news",
       "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-family-accused-their-neighbours-of-filming-their-swimming-pool-and-backyard-with-security-cameras-an-appeals-court-has-now-revived-their-privacy-lawsuit/articleshow/136642061.cms"
-    },
-    {
-      "id": "news-62",
-      "headline": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
-      "summary": "Claude creator says cataclysmic risks from misalignment and automated AI development have risen since August.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:18:58.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss"
-    },
-    {
-      "id": "news-63",
-      "headline": "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAbo",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:18:45.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXRPSV9JcnFBaktuMFl1dWwxTjhQOXpaTEpBYnBCTGlxcUU2cE5fbDI0dEtPWU5JSlNIRk5zelFaMWpOYlhXYjVJbHB6eTFZazJLTXpXVzZqaEt0OWFLYk14TzlxWjl6SmtHTUNTZS0tdGZqd3RKdjRHNlFzdXF6WEthazBWcmJadnVoZE1LMWtpSEo5MjBLVy1ZVmtmRWVQd21keXVUc1NiNnYtTFJGajVLdS3SAboBQVVfeXFMTUdqSWZWenh0WnAtVktwa3I0RWhWLVJOd3VuOHJpUXlIZDVXdWl1ZThIaVJucE0zdWZwbnZfQUl2OVZhNUNmb1ptUjhEZEdWdDBxa3M5YjFnemp0UEQ4Ni1KN2Q1amRnRXNjaTUybV92Y2VJTHU0cFBmVE9WRDV0SWpUZlZFdEdVQzMtc0U0dzctOGViQjdXSmdMLVVKRlBwQkUzbUZoSXdYUlRlUEZtdXJJUTFOX3l0clhR?oc=5"
-    },
-    {
-      "id": "news-64",
-      "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "BBC World",
-          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
-          "url": "https://bbc.com/news",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:17:38.000Z",
-      "widgetType": "news",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-      "id": "news-65",
-      "headline": "Tiny blood spot snared Abby Choi killers, Comac wins large orders: SCMP’s 7 highlights",
-      "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing.\n1. China’s Comac wins orders for 210 ",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:15:06.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/world/article/3377673/tiny-blood-spot-snared-abby-choi-killers-comac-wins-large-orders-scmps-7-highlights"
-    },
-    {
-      "id": "news-66",
-      "headline": "First cyclone in nearly 150 years hits Maldives, national state of disaster declared",
-      "summary": "Maldives hit by cyclone for first time in 150 years",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:14:27.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/world/asia/first-cyclone-in-nearly-150-years-hits-maldives-national-state-of-disaster-declared-1.500779576"
-    },
-    {
-      "id": "news-67",
-      "headline": "Hong Kong urged to speed up quantum-safe encryption after string of cyberattacks",
-      "summary": "Hong Kong businesses and organisations should speed up the upgrade of their data encryption and transfer systems to post-quantum cryptography (PQC), a scholar has said, after a string of major cyberattacks across the city.\nHui Kai-lung, associate provost and Elman Family Professor of Business at the",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:10:39.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3377679/hong-kong-urged-speed-quantum-safe-encryption-after-string-cyberattacks"
-    },
-    {
-      "id": "news-68",
-      "headline": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
-      "summary": "Thai ⁠Prime Minister Anutin Charnvirakul won a no-confidence vote in parliament on Friday, securing 346 votes ‌in the 499-member lower house in a show of his ruling coalition’s strong majority, brushing off a range of charges levelled ⁠by the opposition.\nNo-confidence votes for 17 ‌other ministers i",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:09:27.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption"
-    },
-    {
-      "id": "news-69",
-      "headline": "Rani Mukerji moves Bombay High Court to protect personality rights, seeks removal of objectionable content",
-      "summary": "Rani Mukerji moves Bombay High Court to protect personality rights, seeks removal of objectionable content",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:09:03.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/entertainment/rani-mukerji-moves-bombay-high-court-to-protect-personality-rights-seeks-removal-of-objectionable-content-1.500779593"
-    },
-    {
-      "id": "news-70",
-      "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:07:15.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
-    },
-    {
-      "id": "news-71",
-      "headline": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjV",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:05:12.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5"
-    },
-    {
-      "id": "news-72",
-      "headline": "Southeast Asia wants nuclear power for AI data centres – but who will run the reactors?",
-      "summary": "When fisherman Zanizam Ismail read that Malaysia’s Selangor state was considering building a coastal nuclear power plant, surprise quickly gave way to concern.\nZanizam, who chairs the Kuala Langat fishermen’s association and sits on the board of the state fishermen’s umbrella body, said he knew noth",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:00:13.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/week-asia/explained/article/3377670/southeast-asia-wants-nuclear-power-ai-data-centres-who-will-run-reactors"
-    },
-    {
-      "id": "news-73",
-      "headline": "Over 100,000 in northern China left in the cold by hasty energy switch",
-      "summary": "As a cold snap swept across much of northern China from early December, more than 100,000 residents in Shandong province were left without heating because of a breakdown in planning during an energy infrastructure transition.\nOn Tuesday, state broadcaster CCTV said central heating in Shandong’s Yang",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T04:00:10.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/china/politics/article/3377628/over-100000-northern-china-left-cold-hasty-energy-switch"
-    },
-    {
-      "id": "news-74",
-      "headline": "Live: French FM calls on China to help avoid Ukraine war escalation",
-      "summary": "French Foreign Minister Jean-Noël Barrot called on China on Friday in Beijing to help avoid an \"escalation\" of the Ukraine war. Russia hit Kyiv and Dnipro with 16 ballistic missiles on Thursday, said Ukrainian President Volodymyr Zelensky after a phone call with President Emmanuel Macron that result",
-      "urgency": "breaking",
-      "topic": "ukraine-russia",
-      "sources": [
-        {
-          "name": "France 24",
-          "logo": "https://www.google.com/s2/favicons?domain=france24.com&sz=32",
-          "url": "https://france24.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:57:03.000Z",
-      "widgetType": "news",
-      "link": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
-    },
-    {
-      "id": "news-75",
-      "headline": "Tamil Nadu CM Vijay attends Nobel Peace Prize 2026 ceremony in Oslo to support Navi Pillay",
-      "summary": "Tamil Nadu CM Vijay attends Nobel Peace Prize 2026 ceremony in Oslo to support Navi Pillay",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:54:11.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/entertainment/tamil-nadu-cm-vijay-attends-nobel-peace-prize-2026-ceremony-in-oslo-to-support-navi-pillay-1.500779582"
-    },
-    {
-      "id": "news-76",
-      "headline": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
-      "summary": "&lt;p&gt;Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;daily political email&lt;/a&gt;, &lt;a href=\"h",
-      "urgency": "important",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
-          "url": "https://theguardian.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:52:14.000Z",
-      "widgetType": "news",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia"
-    },
-    {
-      "id": "news-77",
-      "headline": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
-      "summary": "&lt;p&gt;Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-l",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "logo": "https://www.google.com/s2/favicons?domain=theguardian.com&sz=32",
-          "url": "https://theguardian.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:40:49.000Z",
-      "widgetType": "news",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
-    },
-    {
-      "id": "news-78",
-      "headline": "Middle East conflict: Saudi air defences down Houthi drones targeting Riyadh, Rubio pledges &apos;unwavering&apos; US support as Eisenkot&apos;s new Israeli government takes shape",
-      "summary": "Middle East conflict: Saudi air defences down Houthi drones targeting Riyadh, Rubio pledges &apos;unwavering&apos; US support as Eisenkot&apos;s new Israeli government takes shape",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:39:08.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
-    },
-    {
-      "id": "news-79",
-      "headline": "Co Down builder Séamus Mooney, 75, started a hilltop bungalow before getting full planning permission and was served a notice seeking its demolition; he faced a fine of up to £100,000 but was fined £500",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136617962.cms\" /&gt;<![CDATA[Building a dream home can take years of planning, patience and paperwork. But for one 75-year-old builder from County Down, Northern Irelan",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:31:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/real-estate/news/co-down-builder-samus-mooney-75-started-a-hilltop-bungalow-before-getting-full-planning-permission-and-was-served-a-notice-seeking-its-demolition-he-faced-a-fine-of-up-to-100000-but-was-fined-500/articleshow/136617962.cms"
-    },
-    {
-      "id": "news-80",
-      "headline": "Judge Restores Earlier Will: Judge disqualifies two siblings; appeal could affect estate distribution",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136610813.cms\" /&gt;<![CDATA[In a significant legal decision, a court has ruled against Lanzce and Stacey Douglass for exploiting their late father, Harlan Douglass. Th",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:31:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/in-2019-an-82-year-old-spokane-real-estate-tycoon-with-dementia-rewrote-his-will-to-leave-his-eldest-son-just-1000-now-a-judge-has-thrown-it-out-and-that-son-could-inherit-most-of-a-600-million-estate/articleshow/136610813.cms"
-    },
-    {
-      "id": "news-81",
-      "headline": "Thai PM Anutin Charnvirakul survives no-confidence vote",
-      "summary": "Prime minister survives parliamentary no-confidence vote with the backing of 346 lawmakers.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:25:55.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss"
-    },
-    {
-      "id": "news-82",
-      "headline": "Benjamin Netanyahu: Israel&apos;s longest-serving prime minister loses power after decades of political survival",
-      "summary": "Netanyahu, Israel&apos;s polarising political survivor, checkmated by newcomer",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Gulf News",
-          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
-          "url": "https://gulfnews.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:18:53.000Z",
-      "widgetType": "news",
-      "link": "https://gulfnews.com/world/mena/benjamin-netanyahu-israels-longest-serving-prime-minister-loses-power-after-decades-of-political-survival-1.500778801"
-    },
-    {
-      "id": "news-83",
-      "headline": "Tung Chee-hwa elected Hong Kong’s first chief executive in 1996 – SCMP archive",
-      "summary": "This article was first published on December 12, 1996.\nTung leads the way\nBy Chris Yeung and Linda Choy\nTung Chee-hwa marked his historic selection as chief executive by calling on Hong Kong people to unite and work for a better tomorrow.\nShortly after crushing his rivals in yesterday’s momentous Se",
-      "urgency": "important",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:15:06.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/hong-kong/politics/article/3377531/tung-chee-hwa-elected-hong-kongs-first-chief-executive-1996-scmp-archive"
-    },
-    {
-      "id": "news-84",
-      "headline": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "BBC World",
-          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
-          "url": "https://bbc.com/news",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:11:04.000Z",
-      "widgetType": "news",
-      "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-      "id": "news-85",
-      "headline": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-      "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T03:09:44.000Z",
-      "widgetType": "news",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
-    },
-    {
-      "id": "news-86",
-      "headline": "US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami",
-      "summary": "The US and China need greater stability on the eve of next week’s meeting between President Donald Trump and his Chinese counterpart Xi Jinping, but shifting political dynamics in both countries threaten to undermine more than a year of relative calm, a long-time American diplomat said.\nThe two gian",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:56:00.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami"
-    },
-    {
-      "id": "news-87",
-      "headline": "Netanyahu is out. So what’s next for Palestinians?",
-      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:45:56.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss"
-    },
-    {
-      "id": "news-88",
-      "headline": "Chinese man offers US$1,500 reward after losing pricey ring, later doubts finder’s motives",
-      "summary": "A recent dispute over an 8,000-yuan (US$1,200) reward for returning a lost item in Shanghai has sparked heated online debate about integrity.\nA man surnamed Li posted that he had lost a Bulgari ring worth 140,000 yuan (US$21,000) at Shanghai Disneyland on November 2. He offered 10,000 yuan to anyone",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:45:37.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/people-culture/trending-china/article/3377668/chinese-man-offers-us1500-reward-after-losing-pricey-ring-later-doubts-finders-motives"
-    },
-    {
-      "id": "news-89",
-      "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "BBC World",
-          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
-          "url": "https://bbc.com/news",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:42:20.000Z",
-      "widgetType": "news",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-      "id": "news-90",
-      "headline": "Eisenkot promises new chapter for Israel after ousting Netanyahu as PM - Khaleej Times",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJtSS11QWYzaENkVndkazVsZ29zWnN6NkMycWZua1pVVmQ2V1ZGSVRhM1FvQmFqcTlKT2F1amJWaXdfZ2xtb0lNRmhJQ2o4eVZ1Tmt4V1duaTBiRkxGc3JFM2QtWWZVUG1WVE9jb2NLQnJlWFlxdDBDVU1yb0JIcEtyQXJtRmJVTl9wMmZ30gGWAUFVX3lxTE1SVk1kZm5vcDJqSEluMVp3TTNfY21ReGYydmF1OTY",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Khaleej Times",
-          "logo": "https://www.google.com/s2/favicons?domain=khaleejtimes.com&sz=32",
-          "url": "https://khaleejtimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:40:03.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJtSS11QWYzaENkVndkazVsZ29zWnN6NkMycWZua1pVVmQ2V1ZGSVRhM1FvQmFqcTlKT2F1amJWaXdfZ2xtb0lNRmhJQ2o4eVZ1Tmt4V1duaTBiRkxGc3JFM2QtWWZVUG1WVE9jb2NLQnJlWFlxdDBDVU1yb0JIcEtyQXJtRmJVTl9wMmZ30gGWAUFVX3lxTE1SVk1kZm5vcDJqSEluMVp3TTNfY21ReGYydmF1OTY1Zm84LWZ5UkFqSkY4U0txTmpzZEFoTVliSVV4T0QzWVpfVHYyMUVKTmxjQ2h4aE5tQ0EzNnVSWl9TZER5cDEzWDAzRjJ3S1BYaXVodWUwWHlQX0g5amF6emVrTUJ0UnFBVnhrR1lwSllobnN3X1p1dw?oc=5"
-    },
-    {
-      "id": "news-91",
-      "headline": "An 11-year-old California girl was walking to school thinking about Pokémon cards",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136586323.cms\" /&gt;<![CDATA[Eden, a vibrant 11-year-old from California, found herself enthralled by a Pokémon card on her way to school, unaware of the lurking mounta",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:31:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-11-year-old-california-girl-was-walking-to-school-thinking-about-pokmon-cards-when-a-mountain-lion-passed-just-feet-away-she-never-noticed-the-animal-but-a-camera-captured-the-encounter-and-the-footage-went-viral/articleshow/136586323.cms"
-    },
-    {
-      "id": "news-92",
-      "headline": "California woman wins right to use new road route after floods destroy original access",
-      "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136618325.cms\" /&gt;<![CDATA[A California appeals court upheld a woman's right to shift a private access road across her neighbours' property after repeated flooding da",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Times of India",
-          "logo": "https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32",
-          "url": "https://timesofindia.indiatimes.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:31:00.000Z",
-      "widgetType": "news",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-california-landowner-sought-to-remove-a-private-road-that-it-said-had-shifted-onto-its-property-because-of-a-landslide-federal-appeals-judges-have-ruled-that-the-neighbours-access-rights-moved-with-the-road/articleshow/136618325.cms"
-    },
-    {
-      "id": "news-93",
-      "headline": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister - The Guardian",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0ZIRG5jVFhqUjlaSWF0YmhZMWFyTWxybDRBVGZuMUJRY1d1YjlhRnQwZXhuNGRucGlFVG5ucVRrd2lKQkk5ODd1Vk5xTVVvdktNNHgxSVZBeS0tSlk1aHduRkRyc014a2VGNXZOT3NtWGwtTHhKS3NSN1UweWVmbDhmcXlNX3JSWWpNQ2R2Z25wd2lMWHdvNWRrdTctSkVxcW10SG5R?oc=5\" target=\"_blank\"&",
-      "urgency": "breaking",
-      "topic": "sudan",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:30:00.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0ZIRG5jVFhqUjlaSWF0YmhZMWFyTWxybDRBVGZuMUJRY1d1YjlhRnQwZXhuNGRucGlFVG5ucVRrd2lKQkk5ODd1Vk5xTVVvdktNNHgxSVZBeS0tSlk1aHduRkRyc014a2VGNXZOT3NtWGwtTHhKS3NSN1UweWVmbDhmcXlNX3JSWWpNQ2R2Z25wd2lMWHdvNWRrdTctSkVxcW10SG5R?oc=5"
-    },
-    {
-      "id": "news-94",
-      "headline": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
-      "summary": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:23:25.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
-    },
-    {
-      "id": "news-95",
-      "headline": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
-      "summary": "Hong Kong stocks fell to a two-week low on Friday, taking cues from a sell-off in the US market, as doubts over the sustainability of AI infrastructure buildouts intensified and expectations grew that the US Federal Reserve would continue raising interest rates to curb inflation.\nThe Hang Seng Index",
-      "urgency": "important",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:09:09.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters"
-    },
-    {
-      "id": "news-96",
-      "headline": "Iran Update, December 10, 2026 - Institute for the Study of War",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOZEh4RmpWOXVGRF90RktOck9kUTJtSUFpdnZONXBTQVJXc2wtNU5raC14MmJTc3dCMjBkeEJiS1MzREhHeXhWRGxNYmt5TmZ1OElvYk5ueGctc1pGSGdwWm83aExXZDdmUDJSUlczSkpOVDR5ZmFOTGdXYmthS3JTc29PWGdYdw?oc=5\" target=\"_blank\"&gt;Iran Update, December 10, 2026&lt;/a&gt",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:06:12.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZEh4RmpWOXVGRF90RktOck9kUTJtSUFpdnZONXBTQVJXc2wtNU5raC14MmJTc3dCMjBkeEJiS1MzREhHeXhWRGxNYmt5TmZ1OElvYk5ueGctc1pGSGdwWm83aExXZDdmUDJSUlczSkpOVDR5ZmFOTGdXYmthS3JTc29PWGdYdw?oc=5"
-    },
-    {
-      "id": "news-97",
-      "headline": "Trump calls Xi, fast-tracks visas for family of slain Chinese chef Jacky Liang",
-      "summary": "US President Donald Trump said on Thursday that he had spoken by phone with his Chinese counterpart Xi Jinping about the death of chef Jacky Liang Jiecai in New York.\nThe White House leader also said that he had helped more than a dozen of Liang’s relatives obtain “fast approval” to travel to the Un",
-      "urgency": "breaking",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "SCMP",
-          "logo": "https://www.google.com/s2/favicons?domain=scmp.com&sz=32",
-          "url": "https://scmp.com",
-          "category": "local_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:05:03.000Z",
-      "widgetType": "news",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3377665/trump-calls-xi-fast-tracks-visas-family-slain-chinese-chef-jacky-liang"
-    },
-    {
-      "id": "news-98",
-      "headline": "US, South Korea agree to resume nuclear submarine and fuel talks",
-      "summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
-          "url": "https://aljazeera.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:04:58.000Z",
-      "widgetType": "news",
-      "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss"
-    },
-    {
-      "id": "news-99",
-      "headline": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
-      "summary": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
-      "urgency": "info",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "NY Times",
-          "logo": "https://www.google.com/s2/favicons?domain=nytimes.com&sz=32",
-          "url": "https://nytimes.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-11T02:04:09.000Z",
-      "widgetType": "news",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence"
     }
   ],
   "financials": {
