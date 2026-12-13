@@ -1,9 +1,27 @@
 {
-  "lastUpdated": "2026-12-13T03:10:12.658Z",
+  "lastUpdated": "2026-12-13T03:30:12.440Z",
   "news": [
     {
       "id": "news-0",
-      "headline": "Rescue under way for two Hong Kong construction workers after 5-metre fall",
+      "headline": "UAE weather: Temperatures to drop to 7°C, fog expected over the coming days",
+      "summary": "UAE weather: Temperatures to drop to 7°C, fog expected over the coming days",
+      "urgency": "info",
+      "topic": "general",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "logo": "https://www.google.com/s2/favicons?domain=gulfnews.com&sz=32",
+          "url": "https://gulfnews.com",
+          "category": "local_media"
+        }
+      ],
+      "timestamp": "2026-12-13T03:07:09.000Z",
+      "widgetType": "news",
+      "link": "https://gulfnews.com/uae/weather/uae-weather-temperatures-to-drop-to-7c-fog-expected-over-the-coming-days-1.500781831"
+    },
+    {
+      "id": "news-1",
+      "headline": "Rescue under way for 2 Hong Kong construction workers after 5-metre fall",
       "summary": "A rescue operation is under way for two construction workers left unconscious after falling into a pit at a construction site in Hong Kong on Sunday morning.\nInitial reports indicated that “unidentified gas” was detected at the site.\nThe incident took place at about 8.40am at the site at No 280 Cheu",
       "urgency": "info",
       "topic": "general",
@@ -18,24 +36,6 @@
       "timestamp": "2026-12-13T03:05:04.000Z",
       "widgetType": "news",
       "link": "https://www.scmp.com/news/hong-kong/society/article/3377862/rescue-under-way-two-hong-kong-construction-workers-after-5-metre-fall"
-    },
-    {
-      "id": "news-1",
-      "headline": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza - Al Jazeera",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGlfdDBVZndlLVFaSHNnZnpUSWFOQVZCMFdtV0lERXZVUnVCaDgyLUZHWEVyMGh4c1RGN1R0UmtZN3dMWHp4WmlWcXZzcmVEOUk1eVlKY1pCODBQa3dpTVBpS1R6MmlhTXlPQzQyczE0NVFLNDZ3UjQxWlNyZTBES1R3cXBJa2JiQzVtRjZybDVVcURWVExiYnBJNXM5MXlQeXNtNXhxaUFuNHh3eUI3Z2lsVTFNMkQ",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-13T03:00:00.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGlfdDBVZndlLVFaSHNnZnpUSWFOQVZCMFdtV0lERXZVUnVCaDgyLUZHWEVyMGh4c1RGN1R0UmtZN3dMWHp4WmlWcXZzcmVEOUk1eVlKY1pCODBQa3dpTVBpS1R6MmlhTXlPQzQyczE0NVFLNDZ3UjQxWlNyZTBES1R3cXBJa2JiQzVtRjZybDVVcURWVExiYnBJNXM5MXlQeXNtNXhxaUFuNHh3eUI3Z2lsVTFNMkQ2ZVQ3cNIBwgFBVV95cUxPU1h3N1FHRFE0ajNFT25ubEh5QWZDTDQxU3JUNkdDNzhjYWZ5MzA5ekJaaEx3Y3ZVcXJiVDFzVGNmSWhOWnBYYUlLLWtsbEtvS1RMa1hxZVo5Wm44N2pzMWNyTVhVZkxZSFJvUWI0a1g2dGdDeXVvbzZYSGIwS2c0NGthTktOa2wxXzktRFd0Q3p0MHBCRnVpMlAtRUlZRWltLTdMZnJDUkg3R01YVGpSbEZOdm1aM3puN2kxSDdRV09OZw?oc=5"
     },
     {
       "id": "news-2",
@@ -255,8 +255,8 @@
     },
     {
       "id": "news-14",
-      "headline": "Hong Kong raises second rainstorm signal in 5 days as wet December continues",
-      "summary": "The Hong Kong Observatory issued an amber rainstorm signal on Sunday morning, its second in five days, warning of flooding in some low-lying and poorly drained areas.\nThe signal, which was issued at 9.50am, meant that heavy rain exceeding 30 mm in an hour had fallen or was expected to fall over Hong",
+      "headline": "Thunderstorms still to come after Hong Kong cancels second amber signal in five days",
+      "summary": "The Hong Kong Observatory issued an amber rainstorm signal for about an hour on Sunday morning, its second in five days, warning there will be squally thunderstorms during the rest of the day.\nThe signal, which was issued at 9.50am, meant that heavy rain exceeding 30 mm in an hour had fallen or was ",
       "urgency": "breaking",
       "topic": "general",
       "sources": [
@@ -741,6 +741,24 @@
     },
     {
       "id": "news-41",
+      "headline": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "summary": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "logo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=32",
+          "url": "https://aljazeera.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-13T00:00:00.000Z",
+      "widgetType": "news",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+    },
+    {
+      "id": "news-42",
       "headline": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
       "summary": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
       "urgency": "important",
@@ -758,7 +776,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss"
     },
     {
-      "id": "news-42",
+      "id": "news-43",
       "headline": "Trump condemns Milwaukee mosque shooting",
       "summary": "US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a &quot;terrible thing&quot;.",
       "urgency": "breaking",
@@ -776,7 +794,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss"
     },
     {
-      "id": "news-43",
+      "id": "news-44",
       "headline": "Colorado neighbours share fence costs, then face court battle over its replacement",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136649251.cms\" /&gt;<![CDATA[A Colorado man won a dispute against his neighbours after a replacement fence extended three inches onto his property. The neighbours had j",
       "urgency": "info",
@@ -794,7 +812,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-colorado-man-and-his-neighbours-split-the-cost-of-a-fence-in-2001-but-its-replacement-20-years-later-extended-an-extra-three-inches-onto-his-land-appeals-judges-upheld-an-order-to-move-parts-of-the-fence/articleshow/136649251.cms"
     },
     {
-      "id": "news-44",
+      "id": "news-45",
       "headline": "Canada and India Reach Sweeping Trade Deal",
       "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
       "urgency": "info",
@@ -812,7 +830,7 @@
       "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
     },
     {
-      "id": "news-45",
+      "id": "news-46",
       "headline": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
       "summary": "Ukraine's president disputed a claim that he was “ungrateful” for U.S. aid in the war and urged President Donald Trump to visit his country.",
       "urgency": "breaking",
@@ -830,7 +848,7 @@
       "link": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/"
     },
     {
-      "id": "news-46",
+      "id": "news-47",
       "headline": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
       "summary": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
       "urgency": "important",
@@ -848,7 +866,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss"
     },
     {
-      "id": "news-47",
+      "id": "news-48",
       "headline": "500 applications and no luck: A top student's battle to find a job in China",
       "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
       "urgency": "important",
@@ -866,7 +884,7 @@
       "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-48",
+      "id": "news-49",
       "headline": "Tens of thousands rally against far-right AfD across Germany",
       "summary": "Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.",
       "urgency": "important",
@@ -884,7 +902,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
     },
     {
-      "id": "news-49",
+      "id": "news-50",
       "headline": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says - The Kyiv Independent",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOQk8wUzRGMm5rYkJrcWp0QnN4YWg3SEo4Y2ZLaFNQSUMwejZBb0xSTkstblB0SEMzMXVyblN5ZGJfTW9DSl93RG13V1pCYWx5amtucDU3QzR4UE4wVEk0UmdxclJtd1JuM2J2RXYyV2xmeGxNdjRZa0Y5ZmdqQzVwMklLRXdwZ1ZhengyMmJRVUE3SmNuM0wzNWtweHNOSzhzQk1DanpfNVhOUDFRS20waGtNOG9UeDF",
       "urgency": "breaking",
@@ -902,7 +920,7 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQk8wUzRGMm5rYkJrcWp0QnN4YWg3SEo4Y2ZLaFNQSUMwejZBb0xSTkstblB0SEMzMXVyblN5ZGJfTW9DSl93RG13V1pCYWx5amtucDU3QzR4UE4wVEk0UmdxclJtd1JuM2J2RXYyV2xmeGxNdjRZa0Y5ZmdqQzVwMklLRXdwZ1ZhengyMmJRVUE3SmNuM0wzNWtweHNOSzhzQk1DanpfNVhOUDFRS20waGtNOG9UeDF4VW1KWFJUT01mZFE3X09oQmp5Tlg?oc=5"
     },
     {
-      "id": "news-50",
+      "id": "news-51",
       "headline": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
       "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
       "urgency": "breaking",
@@ -920,7 +938,7 @@
       "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html"
     },
     {
-      "id": "news-51",
+      "id": "news-52",
       "headline": "Chicago approves $10 million settlement for man wrongfully convicted as a teenager",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136648136.cms\" /&gt;<![CDATA[Jeremy Jackson, wrongfully imprisoned for almost two decades for a murder he didn't commit in 2000, is set to receive $10 million. Meanwhil",
       "urgency": "breaking",
@@ -938,7 +956,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-chicago-man-was-16-when-he-was-sentenced-to-50-years-in-prison-for-murder-despite-no-physical-evidence-linking-him-to-the-crime-his-conviction-was-overturned-in-2022-and-the-city-has-now-approved-a-10-million-settlement/articleshow/136648136.cms"
     },
     {
-      "id": "news-52",
+      "id": "news-53",
       "headline": "Susanin Drone System: Russia fits drones with image recognition; analysts warn civilians face greater risk",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136674332.cms\" /&gt;<![CDATA[Russia is fitting drones with Susanin image-recognition systems, raising concerns about identifying targets over Ukrainian cities. The syst",
       "urgency": "breaking",
@@ -956,7 +974,7 @@
       "link": "https://timesofindia.indiatimes.com/world/rest-of-world/russia-is-scaling-up-drones-using-ai-to-identify-targets-in-ukraine-but-experts-warn-the-system-can-mistake-landmarks-and-put-civilians-at-greater-risk-in-densely-populated-urban-areas/articleshow/136674332.cms"
     },
     {
-      "id": "news-53",
+      "id": "news-54",
       "headline": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison - The Times of Israel",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnFqMEJOY0tpeXNYTmdFalJXdWJUcG0xWXNqNHZMd2hRUWI2Ri0wUmNoTnJqaGtFa1RpOFV2X0o5VWNhUVdTcUhGVkJMcm1lYWJJZi1uWFB0X19yMV9JNy1lQWF3ZDFqVnhjZlV6QTV5eC1yRWRyWHBESFh0dU53MUxnNEhoWmhSWlNteVhRSGdpWVJsWFhnMXRWNTlfQ29jVmxTaC1JT0FoUzg5RHo5MW5n0gG3AUF",
       "urgency": "breaking",
@@ -974,7 +992,7 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnFqMEJOY0tpeXNYTmdFalJXdWJUcG0xWXNqNHZMd2hRUWI2Ri0wUmNoTnJqaGtFa1RpOFV2X0o5VWNhUVdTcUhGVkJMcm1lYWJJZi1uWFB0X19yMV9JNy1lQWF3ZDFqVnhjZlV6QTV5eC1yRWRyWHBESFh0dU53MUxnNEhoWmhSWlNteVhRSGdpWVJsWFhnMXRWNTlfQ29jVmxTaC1JT0FoUzg5RHo5MW5n0gG3AUFVX3lxTFBKeThkdHBuV3BFaGZsY1RZOFdXTWk5ZzNoMEZjSXJsSnFacWg2TEtXUHFKYUFPVzByNVNMWndvenlFaGlkc09Zb19GcFpydUtYWUhqdWRFVHhyUWw1NWNiUF9VNHV6cmxFeGhndUNVQUE1VEVPdHltbnEwOWx0LXFTemRyeFMwRk5ST0tfWmtNaXZTd0dxRTFpeXNTVVhmZndoYmxQYzNBZFlLSi14aHc1WldOeXJVQQ?oc=5"
     },
     {
-      "id": "news-54",
+      "id": "news-55",
       "headline": "Gaza baby saved from womb of mother killed in Israeli strike",
       "summary": "Doctors in Gaza said they had managed to rescue a baby from the womb of his deceased mother on Saturday, shortly after she and her husband were killed in an Israeli strike.\nThe husband and wife were among seven people killed by Israeli fire on Saturday, according to Gaza’s civil defence agency.\nThe ",
       "urgency": "breaking",
@@ -992,7 +1010,7 @@
       "link": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike"
     },
     {
-      "id": "news-55",
+      "id": "news-56",
       "headline": "Blast at explosives factory in Serbia kills at least 11, injures more than 1,700",
       "summary": "The cause of the blast is under investigation, but authorities said nothing was being ruled out, including sabotage.",
       "urgency": "info",
@@ -1010,7 +1028,7 @@
       "link": "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/"
     },
     {
-      "id": "news-56",
+      "id": "news-57",
       "headline": "Why G20 meeting with Xi could give weakened Trump a chance to cement his China legacy",
       "summary": "Framed by palm trees, ocean views and manicured fairways, Miami is preparing to host a gathering of the world’s most powerful economies at a golf resort bearing US President Donald Trump’s name in a state he now calls home.\nBut beyond the Florida sunshine and the spectacle of the setting, one relati",
       "urgency": "important",
@@ -1028,7 +1046,7 @@
       "link": "https://www.scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy"
     },
     {
-      "id": "news-57",
+      "id": "news-58",
       "headline": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen - France 24",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5\" targe",
       "urgency": "breaking",
@@ -1046,7 +1064,7 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5"
     },
     {
-      "id": "news-58",
+      "id": "news-59",
       "headline": "Rallies worldwide honor Jacky Liang, Chinese chef who was killed on N.Y. subway",
       "summary": "The protests and marches on what has been declared “National Jacky Liang Day” spanned from coast to coast, as well as in Europe and Asia.",
       "urgency": "breaking",
@@ -1064,7 +1082,7 @@
       "link": "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/"
     },
     {
-      "id": "news-59",
+      "id": "news-60",
       "headline": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
       "summary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
       "urgency": "breaking",
@@ -1082,7 +1100,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss"
     },
     {
-      "id": "news-60",
+      "id": "news-61",
       "headline": "The New York Times. . Since Benjamin Netanyahu started his first term as Israel’s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful. Our chief Washington correspondent Peter Baker explains how Netanyahu’s push for war with Iran has shaped Israel’s relationship with the U.S. - Facebook",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTV5RmktdG9MWU5FaXoxdUo5QzdoZW9OX3RYTl9BU3pURHBTTVlSY09iejFwcVpSU3d3aDdMaUM4bThtUUUtTDZzTDVXQjY2OFYyM0RQeFR0MF9VZ1hCM01tVmdxUXU5azIyREd4VHhHZ2ZBaWwyM0RfaHBXSXd6Wm43Y01yNE5FazN5cDhtTXgzajd0UG5mMC1STUN5MXlONlFzV0hFa0F2WGxEakNWMTZ3dHV6ZVB",
       "urgency": "breaking",
@@ -1100,7 +1118,7 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTV5RmktdG9MWU5FaXoxdUo5QzdoZW9OX3RYTl9BU3pURHBTTVlSY09iejFwcVpSU3d3aDdMaUM4bThtUUUtTDZzTDVXQjY2OFYyM0RQeFR0MF9VZ1hCM01tVmdxUXU5azIyREd4VHhHZ2ZBaWwyM0RfaHBXSXd6Wm43Y01yNE5FazN5cDhtTXgzajd0UG5mMC1STUN5MXlONlFzV0hFa0F2WGxEakNWMTZ3dHV6ZVB5MHlpT1hRUWxBdXNu?oc=5"
     },
     {
-      "id": "news-61",
+      "id": "news-62",
       "headline": "Belgrade rallies to help victims of deadly factory explosions",
       "summary": "Residents across Belgrade are donating blood and organising emergency supplies after a series of explosions.",
       "urgency": "breaking",
@@ -1118,7 +1136,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss"
     },
     {
-      "id": "news-62",
+      "id": "news-63",
       "headline": "Trump urges Zelenskyy to make deal to end Ukraine war",
       "summary": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.",
       "urgency": "breaking",
@@ -1136,7 +1154,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
     },
     {
-      "id": "news-63",
+      "id": "news-64",
       "headline": "North Korea warns Japan's missile deployments will become targets for its strategic weapons - Reuters",
       "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHF",
       "urgency": "breaking",
@@ -1154,7 +1172,7 @@
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5"
     },
     {
-      "id": "news-64",
+      "id": "news-65",
       "headline": "What Xi should take to Miami to boost US-China ties: a visa waiver",
       "summary": "Chinese President Xi Jinping is expected in Miami soon for the G20 summit and his fourth meeting with US President Donald Trump this year. Much has been said on the new framework of “a constructive relationship of strategic stability”. To me, so far, it is an achievement of architecture rather than ",
       "urgency": "important",
@@ -1172,7 +1190,7 @@
       "link": "https://www.scmp.com/opinion/china-opinion/article/3377331/what-xi-should-take-miami-boost-us-china-ties-visa-waiver"
     },
     {
-      "id": "news-65",
+      "id": "news-66",
       "headline": "Australian court rejects neighbours' A$10,000 tree damage claim over garage demolition",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136648022.cms\" /&gt;<![CDATA[A dispute arose between two neighbors regarding a camphor laurel tree and its supposed effect on a structurally deficient garage. After yea",
       "urgency": "info",
@@ -1190,7 +1208,7 @@
       "link": "https://timesofindia.indiatimes.com/world/australia/two-australian-neighbours-agreed-to-remove-a-tree-that-had-damaged-a-garage-and-proposed-a10000-in-compensation-a-court-has-now-rejected-both-requests-finding-the-garage-needed-demolition-regardless-of-the-tree/articleshow/136648022.cms"
     },
     {
-      "id": "news-66",
+      "id": "news-67",
       "headline": "Michigan Brothers, 10 and 13, turn $20,000 combine into $48,000 tractor business",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136672899.cms\" /&gt;<![CDATA[Hans and Hudson Fenner fund farm equipment with income from farm work, puppy sales and social media. They bought a used combine for about $",
       "urgency": "info",
@@ -1208,7 +1226,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/two-michigan-brothers-aged-10-and-13-bought-a-used-combine-harvester-for-20000-in-2025-and-rented-it-to-their-father-and-grandfather-in-2026-they-used-their-earnings-to-purchase-a-48000-tractor/articleshow/136672899.cms"
     },
     {
-      "id": "news-67",
+      "id": "news-68",
       "headline": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
       "summary": "Hundreds of people welcomed former Catalan President Carles Puigdemont following his return to Spain.",
       "urgency": "info",
@@ -1226,7 +1244,7 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
     },
     {
-      "id": "news-68",
+      "id": "news-69",
       "headline": "Iran's Mojtaba Khamenei declines title of top religious authority",
       "summary": "Iran's supreme leader Ayatollah Mojtaba Khamenei rejected calls by ​some ‌clerics ⁠and supporters to act as ‌a Marja, a top authority in Shia Islam, Iran's state media reported on Saturday. Khamenei has not appeared in public since his appointment as supreme leader and communicates only through writ",
       "urgency": "info",
@@ -1244,7 +1262,7 @@
       "link": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority"
     },
     {
-      "id": "news-69",
+      "id": "news-70",
       "headline": "Israelis take to streets after election of Eisenkot in support and protest",
       "summary": "In Tel Aviv, a rally organized by families of victims of the Oct. 7 attack supported the new prime minister while a smaller crowd nearby protested him.",
       "urgency": "breaking",
@@ -1262,7 +1280,7 @@
       "link": "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/"
     },
     {
-      "id": "news-70",
+      "id": "news-71",
       "headline": "Italian police fire water cannon as clashes erupt at Rome protest",
       "summary": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
       "urgency": "important",
@@ -1280,7 +1298,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss"
     },
     {
-      "id": "news-71",
+      "id": "news-72",
       "headline": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
       "summary": "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
       "urgency": "important",
@@ -1298,7 +1316,7 @@
       "link": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss"
     },
     {
-      "id": "news-72",
+      "id": "news-73",
       "headline": "Nicaragua President Ortega in hospital, amid reports of health crisis",
       "summary": "Nicaragua’s President Daniel Ortega was in hospital in a serious health condition on Friday, according to reports from two independent Nicaraguan media outlets operating in exile.\nThe Nicaraguan government has not commented on the 81-year-old’s health and did not respond to a request for comment.\nSi",
       "urgency": "breaking",
@@ -1316,7 +1334,7 @@
       "link": "https://www.scmp.com/news/world/americas/article/3377854/nicaragua-president-ortega-hospital-amid-reports-health-crisis"
     },
     {
-      "id": "news-73",
+      "id": "news-74",
       "headline": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
       "summary": "US President Donald Trump insisted on Saturday that his Russian counterpart Vladimir Putin would “stop” the escalation of the Ukraine war, a day after Russian strikes on civilian buses killed 25 people. Trump said he urged Ukrainian President Volodymyr Zelensky to travel to Moscow for peace negociat",
       "urgency": "breaking",
@@ -1334,7 +1352,7 @@
       "link": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
     },
     {
-      "id": "news-74",
+      "id": "news-75",
       "headline": "Texas couple loses $7,996 garage dispute as builder's debt stands, but legal fees are reconsidered",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136647981.cms\" /&gt;<![CDATA[In a recent ruling by an appeals court in Houston, a contractor's claim for payment was upheld amidst a construction dispute. Although home",
       "urgency": "breaking",
@@ -1352,7 +1370,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-texas-couple-withheld-a-7996-48-payment-on-a-garage-and-apartment-project-and-sued-their-builder-who-was-awarded-92921-34-in-legal-fees-appeals-judges-have-upheld-the-debt-but-ordered-the-fees-recalculated/articleshow/136647981.cms"
     },
     {
-      "id": "news-75",
+      "id": "news-76",
       "headline": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
       "summary": "Community leaders warn that Liang Jie Cai&#039;s death should not be used to fuel anti-Black sentiment.",
       "urgency": "breaking",
@@ -1370,7 +1388,7 @@
       "link": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss"
     },
     {
-      "id": "news-76",
+      "id": "news-77",
       "headline": "Two runners abandon race goals to carry collapsed rival across marathon finish line",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136650536.cms\" /&gt;<![CDATA[San Francisco runner Connor Mackey collapsed about 20 metres before the finish of the California International Marathon in Sacramento. Fell",
       "urgency": "important",
@@ -1388,7 +1406,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/a-san-francisco-runner-collapsed-just-metres-from-the-finish-of-a-marathon-when-two-competitors-stopped-to-carry-him-across-the-line-all-three-still-finished-in-times-fast-enough-to-qualify-for-boston/articleshow/136650536.cms"
     },
     {
-      "id": "news-77",
+      "id": "news-78",
       "headline": "Manchester City and Chelsea share 6-goals as Haaland misses late sitter",
       "summary": "City defy Chelsea fightback as Emilio Martinez clanger allows leveller in Premier League but fail to close on Arsenal.",
       "urgency": "info",
@@ -1404,24 +1422,6 @@
       "timestamp": "2026-12-12T20:23:25.000Z",
       "widgetType": "news",
       "link": "https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss"
-    },
-    {
-      "id": "news-78",
-      "headline": "Trump says war in Ukraine needs to end, confident Putin will stop escalations - CBS News",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5\" target=\"_blank\"&gt;Trump says war in Ukraine needs to end, confident Puti",
-      "urgency": "breaking",
-      "topic": "ukraine-russia",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-12T20:18:37.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16cDhDQmFSVDdwOXZ5ZUd6OTFVOGVwRmp1STFrT29ZM2ExcEdWZGpPcXJUUkVIc3JaT2xhSDZYU3k2aTlCZnBxTHRHNVc0Sjdlcml0OFZ1eHQwZEQwS2daQjlSZWtyR3lScTlTWXNQalBQeGFsMVZnRUtYUUM?oc=5"
     },
     {
       "id": "news-79",
@@ -1605,6 +1605,24 @@
     },
     {
       "id": "news-89",
+      "headline": "Pregnant woman and husband among nine killed in Israeli attacks on Gaza - Al Jazeera",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNZm1SVUZvSk1mc2pEeEl6enhXOGMweUhReXhzU3QzZWFFdGJUNTNTb0k5VW55OElpYmZ5RHB0Z2ZpLWtJbi1WbVVFUnlENnVXMExTYkZDQkVEZkpmX3BNajlldnl6Ym1uandFb3RoVjdpZmZEeWh6TzhZYVpjR0pHcGRWb24xRnhMYUlWUXlTR3dWR1NwZVpkOEdLX1lGeG9hU0FEYjV4OVhucTA3eXFPVlk3NNIBuAF",
+      "urgency": "breaking",
+      "topic": "middle-east",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-12T19:33:18.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZm1SVUZvSk1mc2pEeEl6enhXOGMweUhReXhzU3QzZWFFdGJUNTNTb0k5VW55OElpYmZ5RHB0Z2ZpLWtJbi1WbVVFUnlENnVXMExTYkZDQkVEZkpmX3BNajlldnl6Ym1uandFb3RoVjdpZmZEeWh6TzhZYVpjR0pHcGRWb24xRnhMYUlWUXlTR3dWR1NwZVpkOEdLX1lGeG9hU0FEYjV4OVhucTA3eXFPVlk3NNIBuAFBVV95cUxQblJ0VEozc0hQRS10NGtoMjRvem5ieU8xSHhPMWl5YmgyN3JWX2wxQ1lWcEN3SmFNaUN3MGZ0RGM2ZHdDUlBZcXliYWNJalVJRGhlSThrWnhqaWk1UlJzaE1od2lPZ0VYZDNyZUU5ZkhTQU5YbU42SFZ5RTAtMzdNbFNOa1VfQmZXNEdwaFF1OUFUaDFVdm5qN2FOa2JHOUw0VFdwQnB6UnpXT3JKOVI2SWcyVkN3REph?oc=5"
+    },
+    {
+      "id": "news-90",
       "headline": "Suffolk County to pay up to $45 million in red-light camera ticket fee settlement",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136647246.cms\" /&gt;<![CDATA[Motorists in Suffolk County can claim refunds for previously paid unlawful administrative fees related to red-light camera tickets. The set",
       "urgency": "info",
@@ -1622,7 +1640,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/new-yorks-suffolk-county-charged-motorists-an-additional-30-on-red-light-camera-tickets-a-fee-ruled-unlawful-in-2023-a-judge-has-now-approved-a-settlement-worth-up-to-45-million-for-eligible-claimants/articleshow/136647246.cms"
     },
     {
-      "id": "news-90",
+      "id": "news-91",
       "headline": "285 Buyers Face Settlement Delays: Solicitor admits misappropriating A$19m; court probes missing funds",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136642928.cms\" /&gt;<![CDATA[In Sydney, the misappropriation of A$19 million by solicitor Ken Neville has thrown hundreds of homebuyers into disarray. With property set",
       "urgency": "info",
@@ -1640,7 +1658,7 @@
       "link": "https://timesofindia.indiatimes.com/world/australia/hundreds-of-australian-buyers-paid-deposits-for-apartments-in-two-sydney-developments-a-former-solicitor-has-now-admitted-taking-the-money-with-around-a19-million-missing-and-285-buyers-affected/articleshow/136642928.cms"
     },
     {
-      "id": "news-91",
+      "id": "news-92",
       "headline": "Accident or Sabotage? Serbia’s factory disaster",
       "summary": "There are significant rescue operations still ongoing as we go to air in the Serbian town of Barič, about 30 kilometres south-west of Belgrade.",
       "urgency": "info",
@@ -1658,7 +1676,7 @@
       "link": "https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster"
     },
     {
-      "id": "news-92",
+      "id": "news-93",
       "headline": "The Return of the Catalan Separatist",
       "summary": "Gavin Lee speaks to Carles Puigdemont’s former spokesman Joan Maria Piqué about the return from exile of the Separatist former president of Catalonia, and as he arrives back in Spain asks “what now” for the Catalan independence movement?",
       "urgency": "info",
@@ -1676,7 +1694,25 @@
       "link": "https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist"
     },
     {
-      "id": "news-93",
+      "id": "news-94",
+      "headline": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5\" target=\"_blank\"&gt;Europe Is On the Brink of War. Nobody Wants To Adm",
+      "urgency": "breaking",
+      "topic": "ukraine-russia",
+      "sources": [
+        {
+          "name": "Google News",
+          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
+          "url": "https://news.google.com",
+          "category": "global_media"
+        }
+      ],
+      "timestamp": "2026-12-12T19:19:03.000Z",
+      "widgetType": "news",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5"
+    },
+    {
+      "id": "news-95",
       "headline": "Belgium's prime minister resigns after failed budget negotiations",
       "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
       "urgency": "info",
@@ -1694,7 +1730,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&amp;at_campaign=rss"
     },
     {
-      "id": "news-94",
+      "id": "news-96",
       "headline": "Paychex founder gives $150 million to four hospitals, taking child healthcare gifts past $1 billion",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136688212.cms\" /&gt;<![CDATA[Tom Golisano pledged $150 million to four children’s hospitals, expanding his alliance, launched in 2025, to 25 members and pushing lifetim",
       "urgency": "info",
@@ -1712,7 +1748,7 @@
       "link": "https://timesofindia.indiatimes.com/world/us/the-founder-of-american-payroll-company-paychex-has-given-another-150-million-to-four-childrens-hospitals-expanding-his-healthcare-network-to-25-institutions-and-taking-his-lifetime-pediatric-giving-past-1-billion/articleshow/136688212.cms"
     },
     {
-      "id": "news-95",
+      "id": "news-97",
       "headline": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
       "summary": "&lt;p&gt;Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"&gt;breaking news email&lt;/a&gt;, &lt;a href=\"https:/",
       "urgency": "breaking",
@@ -1730,7 +1766,7 @@
       "link": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb"
     },
     {
-      "id": "news-96",
+      "id": "news-98",
       "headline": "Who is Hannah Eisenkot? US-born wife of Israel's new Prime Minister Gadi Eisenkot, who stood by him through military career and family tragedy",
       "summary": "&lt;img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136688457.cms\" /&gt;<![CDATA[",
       "urgency": "info",
@@ -1748,7 +1784,7 @@
       "link": "https://timesofindia.indiatimes.com/world/middle-east/who-is-hannah-eisenkot-us-born-wife-of-israels-new-prime-minister-gadi-eisenkot-who-stood-by-him-through-military-career-and-family-tragedy/articleshow/136688457.cms"
     },
     {
-      "id": "news-97",
+      "id": "news-99",
       "headline": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
       "summary": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
       "urgency": "info",
@@ -1764,42 +1800,6 @@
       "timestamp": "2026-12-12T18:38:47.000Z",
       "widgetType": "news",
       "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html"
-    },
-    {
-      "id": "news-98",
-      "headline": "Senate passes funding bill to avert US government shutdown",
-      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-      "urgency": "info",
-      "topic": "general",
-      "sources": [
-        {
-          "name": "BBC World",
-          "logo": "https://www.google.com/s2/favicons?domain=bbc.com&sz=32",
-          "url": "https://bbc.com/news",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-12T18:35:31.000Z",
-      "widgetType": "news",
-      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&amp;at_campaign=rss"
-    },
-    {
-      "id": "news-99",
-      "headline": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5\" ",
-      "urgency": "breaking",
-      "topic": "middle-east",
-      "sources": [
-        {
-          "name": "Google News",
-          "logo": "https://www.google.com/s2/favicons?domain=news.google.com&sz=32",
-          "url": "https://news.google.com",
-          "category": "global_media"
-        }
-      ],
-      "timestamp": "2026-12-12T18:34:20.000Z",
-      "widgetType": "news",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5"
     }
   ],
   "financials": {
