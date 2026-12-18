@@ -1,33 +1,26 @@
 {
-  "lastUpdated": "2026-12-18T11:50:12.350Z",
+  "lastUpdated": "2026-12-18T11:50:16.322Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 588,
-      "count": 364,
-      "breaking": 98,
+      "score": 573,
+      "count": 351,
+      "breaking": 97,
       "latest": "2026-12-18T11:19:03.000Z"
     },
     {
       "id": "middle-east",
-      "score": 341,
-      "count": 169,
-      "breaking": 82,
+      "score": 332,
+      "count": 164,
+      "breaking": 80,
       "latest": "2026-12-18T11:30:00.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 157,
-      "count": 70,
+      "score": 155,
+      "count": 68,
       "breaking": 43,
       "latest": "2026-12-18T10:55:10.000Z"
-    },
-    {
-      "id": "taliban-pakistan",
-      "score": 58,
-      "count": 22,
-      "breaking": 18,
-      "latest": "2026-12-16T11:25:42.000Z"
     },
     {
       "id": "korea",
@@ -63,6 +56,13 @@
       "count": 20,
       "breaking": 4,
       "latest": "2026-12-17T22:15:00.000Z"
+    },
+    {
+      "id": "taliban-pakistan",
+      "score": 2,
+      "count": 2,
+      "breaking": 0,
+      "latest": "2026-10-29T12:00:00.000Z"
     }
   ],
   "countryEvents": {
@@ -151,15 +151,15 @@
       "general"
     ],
     "pakistan": [
-      "middle-east",
       "taliban-pakistan",
+      "middle-east",
       "china-taiwan",
       "general",
       "ukraine-russia"
     ],
     "india": [
-      "middle-east",
       "taliban-pakistan",
+      "middle-east",
       "china-taiwan",
       "general",
       "ukraine-russia"
@@ -286,8 +286,8 @@
       "ukraine-russia"
     ],
     "afghanistan": [
-      "middle-east",
       "taliban-pakistan",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
@@ -328,8 +328,8 @@
       "ukraine-russia"
     ],
     "bangladesh": [
-      "middle-east",
       "taliban-pakistan",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
