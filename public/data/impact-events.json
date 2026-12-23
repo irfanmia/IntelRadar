@@ -1,54 +1,33 @@
 {
-  "lastUpdated": "2026-12-23T01:53:41.501Z",
+  "lastUpdated": "2026-12-23T04:54:46.059Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 642,
-      "count": 373,
-      "breaking": 123,
-      "latest": "2026-12-23T01:31:00.000Z"
-    },
-    {
-      "id": "middle-east",
-      "score": 347,
-      "count": 168,
-      "breaking": 85,
-      "latest": "2026-12-23T01:23:00.000Z"
-    },
-    {
-      "id": "ukraine-russia",
-      "score": 166,
-      "count": 68,
-      "breaking": 49,
-      "latest": "2026-12-23T00:18:25.000Z"
+      "score": 158,
+      "count": 82,
+      "breaking": 34,
+      "latest": "2026-12-23T04:38:18.000Z"
     },
     {
       "id": "taliban-pakistan",
-      "score": 57,
+      "score": 55,
       "count": 21,
-      "breaking": 18,
-      "latest": "2026-12-16T11:25:42.000Z"
+      "breaking": 17,
+      "latest": "2026-12-11T08:00:00.000Z"
     },
     {
-      "id": "sudan",
-      "score": 56,
-      "count": 25,
-      "breaking": 15,
-      "latest": "2026-12-22T17:06:39.000Z"
+      "id": "middle-east",
+      "score": 50,
+      "count": 23,
+      "breaking": 13,
+      "latest": "2026-12-23T01:49:45.000Z"
     },
     {
-      "id": "korea",
-      "score": 51,
-      "count": 19,
+      "id": "ukraine-russia",
+      "score": 49,
+      "count": 17,
       "breaking": 16,
-      "latest": "2026-12-23T00:40:50.000Z"
-    },
-    {
-      "id": "venezuela",
-      "score": 28,
-      "count": 21,
-      "breaking": 3,
-      "latest": "2026-12-21T22:23:35.000Z"
+      "latest": "2026-12-23T00:18:25.000Z"
     },
     {
       "id": "china-taiwan",
@@ -63,376 +42,388 @@
       "count": 19,
       "breaking": 3,
       "latest": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "id": "sudan",
+      "score": 14,
+      "count": 6,
+      "breaking": 4,
+      "latest": "2026-12-21T12:00:00.000Z"
     }
   ],
   "countryEvents": {
     "iran": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "israel": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "palestine": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "lebanon": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "syria": [
       "middle-east",
       "ukraine-russia",
-      "general"
+      "general",
+      "taliban-pakistan"
     ],
     "iraq": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "yemen": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "united-arab-emirates": [
       "middle-east",
       "sudan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "saudi-arabia": [
       "middle-east",
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "qatar": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "kuwait": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "bahrain": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "oman": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "jordan": [
       "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "egypt": [
       "middle-east",
       "sudan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "turkey": [
       "middle-east",
       "ukraine-russia",
-      "general"
+      "general",
+      "taliban-pakistan"
     ],
     "pakistan": [
-      "middle-east",
       "taliban-pakistan",
-      "china-taiwan",
-      "general",
-      "ukraine-russia"
-    ],
-    "india": [
       "middle-east",
-      "taliban-pakistan",
-      "china-taiwan",
-      "general",
-      "ukraine-russia"
-    ],
-    "united-states": [
-      "middle-east",
-      "ukraine-russia",
-      "korea",
-      "venezuela",
       "china-taiwan",
       "general"
+    ],
+    "india": [
+      "taliban-pakistan",
+      "middle-east",
+      "china-taiwan",
+      "general"
+    ],
+    "united-states": [
+      "korea",
+      "venezuela",
+      "middle-east",
+      "ukraine-russia",
+      "china-taiwan",
+      "general",
+      "taliban-pakistan"
     ],
     "united-kingdom": [
       "middle-east",
       "ukraine-russia",
-      "general"
+      "general",
+      "taliban-pakistan"
     ],
     "germany": [
       "middle-east",
       "ukraine-russia",
-      "general"
+      "general",
+      "taliban-pakistan"
     ],
     "france": [
       "middle-east",
       "ukraine-russia",
       "sahel",
-      "general"
+      "general",
+      "taliban-pakistan"
     ],
     "ukraine": [
       "ukraine-russia",
       "general",
+      "taliban-pakistan",
       "middle-east"
     ],
     "russia": [
       "middle-east",
       "ukraine-russia",
-      "general"
+      "general",
+      "taliban-pakistan"
     ],
     "taiwan": [
       "korea",
       "china-taiwan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "china": [
-      "middle-east",
       "korea",
+      "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "south-korea": [
       "korea",
       "china-taiwan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "north-korea": [
       "korea",
       "china-taiwan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "venezuela": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "sudan": [
       "middle-east",
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "nigeria": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "kenya": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "south-africa": [
       "middle-east",
       "sudan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "brazil": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "canada": [
       "middle-east",
       "ukraine-russia",
       "china-taiwan",
-      "general"
+      "general",
+      "taliban-pakistan"
     ],
     "australia": [
-      "middle-east",
       "korea",
+      "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "japan": [
-      "middle-east",
       "korea",
+      "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "afghanistan": [
-      "middle-east",
       "taliban-pakistan",
-      "general",
-      "ukraine-russia"
+      "middle-east",
+      "general"
     ],
     "colombia": [
       "venezuela",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "algeria": [
       "middle-east",
       "sahel",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "libya": [
       "middle-east",
       "sahel",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "morocco": [
       "middle-east",
       "sahel",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "ethiopia": [
       "sudan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "somalia": [
       "middle-east",
       "sudan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "bangladesh": [
-      "middle-east",
       "taliban-pakistan",
-      "general",
-      "ukraine-russia"
+      "middle-east",
+      "general"
     ],
     "indonesia": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "malaysia": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "philippines": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "singapore": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "thailand": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "vietnam": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "sri-lanka": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "nepal": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "myanmar": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "new-zealand": [
       "middle-east",
       "china-taiwan",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "mexico": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
-      "ukraine-russia"
+      "taliban-pakistan"
     ],
     "south-sudan": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "mali": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "niger": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "burkina-faso": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ],
     "democratic-republic-of-congo": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
-      "middle-east",
-      "ukraine-russia"
+      "taliban-pakistan",
+      "middle-east"
     ]
   }
 }
