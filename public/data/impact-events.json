@@ -1,38 +1,31 @@
 {
-  "lastUpdated": "2026-12-24T07:10:12.643Z",
+  "lastUpdated": "2026-12-24T07:10:16.335Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 605,
-      "count": 366,
-      "breaking": 108,
+      "score": 565,
+      "count": 338,
+      "breaking": 102,
       "latest": "2026-12-24T07:03:22.000Z"
     },
     {
       "id": "middle-east",
-      "score": 294,
-      "count": 139,
-      "breaking": 73,
-      "latest": "2026-12-24T06:29:52.000Z"
+      "score": 283,
+      "count": 128,
+      "breaking": 74,
+      "latest": "2026-12-24T06:52:50.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 169,
-      "count": 70,
-      "breaking": 49,
+      "score": 166,
+      "count": 69,
+      "breaking": 48,
       "latest": "2026-12-24T07:09:37.000Z"
     },
     {
-      "id": "taliban-pakistan",
-      "score": 62,
-      "count": 22,
-      "breaking": 20,
-      "latest": "2026-12-24T06:15:01.000Z"
-    },
-    {
       "id": "sudan",
-      "score": 53,
-      "count": 26,
+      "score": 52,
+      "count": 25,
       "breaking": 13,
       "latest": "2026-12-24T05:00:35.000Z"
     },
@@ -56,6 +49,13 @@
       "count": 20,
       "breaking": 3,
       "latest": "2026-12-21T10:33:49.000Z"
+    },
+    {
+      "id": "taliban-pakistan",
+      "score": 4,
+      "count": 2,
+      "breaking": 1,
+      "latest": "2026-12-23T16:35:57.000Z"
     },
     {
       "id": "sahel",
@@ -152,15 +152,15 @@
     ],
     "pakistan": [
       "middle-east",
-      "taliban-pakistan",
       "china-taiwan",
+      "taliban-pakistan",
       "general",
       "ukraine-russia"
     ],
     "india": [
       "middle-east",
-      "taliban-pakistan",
       "china-taiwan",
+      "taliban-pakistan",
       "general",
       "ukraine-russia"
     ],
