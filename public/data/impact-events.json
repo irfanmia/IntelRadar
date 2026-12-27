@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-27T05:17:18.560Z",
+  "lastUpdated": "2026-12-27T05:57:32.409Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 598,
-      "count": 328,
-      "breaking": 124,
-      "latest": "2026-12-27T05:01:22.000Z"
+      "score": 611,
+      "count": 343,
+      "breaking": 123,
+      "latest": "2026-12-27T05:30:50.000Z"
     },
     {
       "id": "middle-east",
-      "score": 375,
-      "count": 169,
-      "breaking": 98,
-      "latest": "2026-12-27T05:00:11.000Z"
+      "score": 371,
+      "count": 167,
+      "breaking": 97,
+      "latest": "2026-12-27T05:17:18.000Z"
     },
     {
       "id": "ukraine-russia",
@@ -37,6 +37,13 @@
       "latest": "2026-12-27T02:41:25.000Z"
     },
     {
+      "id": "korea",
+      "score": 45,
+      "count": 19,
+      "breaking": 13,
+      "latest": "2026-12-26T07:50:00.000Z"
+    },
+    {
       "id": "china-taiwan",
       "score": 29,
       "count": 21,
@@ -56,13 +63,6 @@
       "count": 19,
       "breaking": 2,
       "latest": "2026-12-09T08:00:00.000Z"
-    },
-    {
-      "id": "korea",
-      "score": 1,
-      "count": 1,
-      "breaking": 0,
-      "latest": "2026-12-26T07:50:00.000Z"
     }
   ],
   "countryEvents": {
@@ -165,9 +165,9 @@
       "ukraine-russia"
     ],
     "united-states": [
-      "korea",
       "middle-east",
       "ukraine-russia",
+      "korea",
       "china-taiwan",
       "venezuela",
       "general"
@@ -206,8 +206,8 @@
       "ukraine-russia"
     ],
     "china": [
-      "korea",
       "middle-east",
+      "korea",
       "china-taiwan",
       "general",
       "ukraine-russia"
@@ -272,15 +272,15 @@
       "general"
     ],
     "australia": [
-      "korea",
       "middle-east",
+      "korea",
       "china-taiwan",
       "general",
       "ukraine-russia"
     ],
     "japan": [
-      "korea",
       "middle-east",
+      "korea",
       "china-taiwan",
       "general",
       "ukraine-russia"
