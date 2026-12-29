@@ -1,40 +1,47 @@
 {
-  "lastUpdated": "2026-12-29T18:30:15.707Z",
+  "lastUpdated": "2026-12-29T18:50:11.868Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 618,
-      "count": 337,
+      "score": 638,
+      "count": 357,
       "breaking": 132,
-      "latest": "2026-12-29T18:25:25.000Z"
+      "latest": "2026-12-29T18:36:36.000Z"
     },
     {
       "id": "middle-east",
-      "score": 284,
-      "count": 141,
-      "breaking": 68,
+      "score": 334,
+      "count": 160,
+      "breaking": 83,
       "latest": "2026-12-29T18:22:37.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 135,
-      "count": 52,
-      "breaking": 41,
+      "score": 177,
+      "count": 70,
+      "breaking": 53,
       "latest": "2026-12-29T18:00:00.000Z"
     },
     {
       "id": "sudan",
-      "score": 85,
-      "count": 37,
-      "breaking": 24,
-      "latest": "2026-12-29T15:22:29.000Z"
+      "score": 78,
+      "count": 36,
+      "breaking": 21,
+      "latest": "2026-12-29T18:45:00.000Z"
     },
     {
       "id": "taliban-pakistan",
-      "score": 53,
+      "score": 55,
       "count": 21,
-      "breaking": 16,
-      "latest": "2026-12-27T05:53:36.000Z"
+      "breaking": 17,
+      "latest": "2026-12-27T12:39:22.000Z"
+    },
+    {
+      "id": "korea",
+      "score": 45,
+      "count": 19,
+      "breaking": 13,
+      "latest": "2026-12-26T07:50:00.000Z"
     },
     {
       "id": "china-taiwan",
@@ -56,13 +63,6 @@
       "count": 19,
       "breaking": 1,
       "latest": "2026-12-09T08:00:00.000Z"
-    },
-    {
-      "id": "korea",
-      "score": 1,
-      "count": 1,
-      "breaking": 0,
-      "latest": "2026-12-26T07:50:00.000Z"
     }
   ],
   "countryEvents": {
@@ -165,9 +165,9 @@
       "ukraine-russia"
     ],
     "united-states": [
-      "korea",
       "middle-east",
       "ukraine-russia",
+      "korea",
       "china-taiwan",
       "venezuela",
       "general"
@@ -206,8 +206,8 @@
       "ukraine-russia"
     ],
     "china": [
-      "korea",
       "middle-east",
+      "korea",
       "china-taiwan",
       "general",
       "ukraine-russia"
@@ -272,15 +272,15 @@
       "general"
     ],
     "australia": [
-      "korea",
       "middle-east",
+      "korea",
       "china-taiwan",
       "general",
       "ukraine-russia"
     ],
     "japan": [
-      "korea",
       "middle-east",
+      "korea",
       "china-taiwan",
       "general",
       "ukraine-russia"
