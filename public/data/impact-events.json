@@ -1,26 +1,33 @@
 {
-  "lastUpdated": "2026-12-29T20:10:16.400Z",
+  "lastUpdated": "2026-12-29T20:30:11.643Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 637,
-      "count": 357,
-      "breaking": 131,
-      "latest": "2026-12-29T20:08:19.000Z"
+      "score": 632,
+      "count": 356,
+      "breaking": 129,
+      "latest": "2026-12-29T20:28:21.000Z"
     },
     {
       "id": "middle-east",
-      "score": 292,
-      "count": 143,
-      "breaking": 72,
-      "latest": "2026-12-29T19:56:00.000Z"
+      "score": 340,
+      "count": 163,
+      "breaking": 86,
+      "latest": "2026-12-29T20:20:15.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 178,
+      "score": 176,
       "count": 69,
-      "breaking": 54,
+      "breaking": 53,
       "latest": "2026-12-29T19:39:46.000Z"
+    },
+    {
+      "id": "sudan",
+      "score": 88,
+      "count": 38,
+      "breaking": 25,
+      "latest": "2026-12-29T20:01:23.000Z"
     },
     {
       "id": "taliban-pakistan",
@@ -37,20 +44,6 @@
       "latest": "2026-12-26T07:50:00.000Z"
     },
     {
-      "id": "sudan",
-      "score": 42,
-      "count": 18,
-      "breaking": 12,
-      "latest": "2026-12-29T18:43:30.000Z"
-    },
-    {
-      "id": "china-taiwan",
-      "score": 39,
-      "count": 22,
-      "breaking": 8,
-      "latest": "2026-12-29T16:47:55.000Z"
-    },
-    {
       "id": "venezuela",
       "score": 29,
       "count": 20,
@@ -63,6 +56,13 @@
       "count": 19,
       "breaking": 1,
       "latest": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "id": "china-taiwan",
+      "score": 6,
+      "count": 2,
+      "breaking": 2,
+      "latest": "2026-12-29T16:47:55.000Z"
     }
   ],
   "countryEvents": {
@@ -168,8 +168,8 @@
       "middle-east",
       "ukraine-russia",
       "korea",
-      "china-taiwan",
       "venezuela",
+      "china-taiwan",
       "general"
     ],
     "united-kingdom": [
