@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-30T23:30:12.473Z",
+  "lastUpdated": "2026-12-30T23:30:15.545Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 611,
-      "count": 341,
+      "score": 610,
+      "count": 340,
       "breaking": 128,
       "latest": "2026-12-30T23:24:58.000Z"
     },
     {
       "id": "middle-east",
-      "score": 269,
-      "count": 143,
-      "breaking": 59,
+      "score": 322,
+      "count": 162,
+      "breaking": 76,
       "latest": "2026-12-30T23:11:33.000Z"
     },
     {
@@ -44,13 +44,6 @@
       "latest": "2026-12-27T05:53:36.000Z"
     },
     {
-      "id": "venezuela",
-      "score": 37,
-      "count": 24,
-      "breaking": 6,
-      "latest": "2026-12-30T18:56:01.000Z"
-    },
-    {
       "id": "china-taiwan",
       "score": 35,
       "count": 21,
@@ -63,6 +56,13 @@
       "count": 19,
       "breaking": 3,
       "latest": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "id": "venezuela",
+      "score": 11,
+      "count": 5,
+      "breaking": 3,
+      "latest": "2026-12-30T18:56:01.000Z"
     }
   ],
   "countryEvents": {
@@ -168,8 +168,8 @@
       "middle-east",
       "ukraine-russia",
       "korea",
-      "venezuela",
       "china-taiwan",
+      "venezuela",
       "general"
     ],
     "united-kingdom": [
