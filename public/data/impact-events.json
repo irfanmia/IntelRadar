@@ -1,33 +1,40 @@
 {
-  "lastUpdated": "2026-12-30T01:10:15.670Z",
+  "lastUpdated": "2026-12-30T01:30:12.018Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 602,
-      "count": 346,
-      "breaking": 120,
-      "latest": "2026-12-30T01:05:03.000Z"
+      "score": 610,
+      "count": 352,
+      "breaking": 121,
+      "latest": "2026-12-30T01:24:38.000Z"
     },
     {
       "id": "middle-east",
-      "score": 182,
-      "count": 85,
-      "breaking": 46,
-      "latest": "2026-12-30T00:45:45.000Z"
+      "score": 338,
+      "count": 159,
+      "breaking": 86,
+      "latest": "2026-12-30T00:00:00.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 137,
-      "count": 49,
-      "breaking": 44,
-      "latest": "2026-12-30T00:59:52.000Z"
+      "score": 181,
+      "count": 70,
+      "breaking": 55,
+      "latest": "2026-12-30T01:16:00.000Z"
     },
     {
       "id": "sudan",
-      "score": 85,
-      "count": 37,
-      "breaking": 24,
+      "score": 91,
+      "count": 39,
+      "breaking": 26,
       "latest": "2026-12-29T20:01:23.000Z"
+    },
+    {
+      "id": "taliban-pakistan",
+      "score": 53,
+      "count": 21,
+      "breaking": 16,
+      "latest": "2026-12-27T05:53:36.000Z"
     },
     {
       "id": "korea",
@@ -49,20 +56,6 @@
       "count": 21,
       "breaking": 4,
       "latest": "2026-12-29T23:49:42.000Z"
-    },
-    {
-      "id": "sahel",
-      "score": 22,
-      "count": 19,
-      "breaking": 1,
-      "latest": "2026-12-09T08:00:00.000Z"
-    },
-    {
-      "id": "taliban-pakistan",
-      "score": 1,
-      "count": 1,
-      "breaking": 0,
-      "latest": "2026-10-29T12:00:00.000Z"
     }
   ],
   "countryEvents": {
@@ -108,9 +101,9 @@
       "ukraine-russia"
     ],
     "saudi-arabia": [
+      "sahel",
       "middle-east",
       "sudan",
-      "sahel",
       "general",
       "ukraine-russia"
     ],
@@ -151,15 +144,15 @@
       "general"
     ],
     "pakistan": [
-      "taliban-pakistan",
       "middle-east",
+      "taliban-pakistan",
       "china-taiwan",
       "general",
       "ukraine-russia"
     ],
     "india": [
-      "taliban-pakistan",
       "middle-east",
+      "taliban-pakistan",
       "china-taiwan",
       "general",
       "ukraine-russia"
@@ -183,9 +176,9 @@
       "general"
     ],
     "france": [
+      "sahel",
       "middle-east",
       "ukraine-russia",
-      "sahel",
       "general"
     ],
     "ukraine": [
@@ -233,22 +226,22 @@
       "ukraine-russia"
     ],
     "sudan": [
+      "sahel",
       "middle-east",
       "sudan",
-      "sahel",
       "general",
       "ukraine-russia"
     ],
     "nigeria": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
       "middle-east",
       "ukraine-russia"
     ],
     "kenya": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
       "middle-east",
       "ukraine-russia"
@@ -286,8 +279,8 @@
       "ukraine-russia"
     ],
     "afghanistan": [
-      "taliban-pakistan",
       "middle-east",
+      "taliban-pakistan",
       "general",
       "ukraine-russia"
     ],
@@ -298,20 +291,20 @@
       "ukraine-russia"
     ],
     "algeria": [
-      "middle-east",
       "sahel",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
     "libya": [
-      "middle-east",
       "sahel",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
     "morocco": [
-      "middle-east",
       "sahel",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
@@ -328,8 +321,8 @@
       "ukraine-russia"
     ],
     "bangladesh": [
-      "taliban-pakistan",
       "middle-east",
+      "taliban-pakistan",
       "general",
       "ukraine-russia"
     ],
@@ -400,36 +393,36 @@
       "ukraine-russia"
     ],
     "south-sudan": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
       "middle-east",
       "ukraine-russia"
     ],
     "mali": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
       "middle-east",
       "ukraine-russia"
     ],
     "niger": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
       "middle-east",
       "ukraine-russia"
     ],
     "burkina-faso": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
       "middle-east",
       "ukraine-russia"
     ],
     "democratic-republic-of-congo": [
-      "sudan",
       "sahel",
+      "sudan",
       "general",
       "middle-east",
       "ukraine-russia"
