@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-30T09:30:11.936Z",
+  "lastUpdated": "2026-12-30T09:30:13.393Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 624,
-      "count": 361,
-      "breaking": 123,
+      "score": 610,
+      "count": 351,
+      "breaking": 121,
       "latest": "2026-12-30T09:14:48.000Z"
     },
     {
       "id": "middle-east",
-      "score": 330,
-      "count": 160,
-      "breaking": 82,
+      "score": 269,
+      "count": 135,
+      "breaking": 65,
       "latest": "2026-12-30T09:25:30.000Z"
     },
     {
@@ -24,24 +24,17 @@
     },
     {
       "id": "sudan",
-      "score": 85,
-      "count": 37,
-      "breaking": 24,
+      "score": 81,
+      "count": 35,
+      "breaking": 23,
       "latest": "2026-12-30T05:48:36.000Z"
     },
     {
       "id": "korea",
-      "score": 54,
-      "count": 22,
-      "breaking": 16,
-      "latest": "2026-12-30T06:22:37.000Z"
-    },
-    {
-      "id": "taliban-pakistan",
-      "score": 53,
+      "score": 51,
       "count": 21,
-      "breaking": 16,
-      "latest": "2026-12-27T05:53:36.000Z"
+      "breaking": 15,
+      "latest": "2026-12-30T06:22:37.000Z"
     },
     {
       "id": "venezuela",
@@ -56,6 +49,13 @@
       "count": 22,
       "breaking": 7,
       "latest": "2026-12-30T06:03:00.000Z"
+    },
+    {
+      "id": "taliban-pakistan",
+      "score": 1,
+      "count": 1,
+      "breaking": 0,
+      "latest": "2026-10-29T12:00:00.000Z"
     }
   ],
   "countryEvents": {
@@ -144,15 +144,15 @@
       "general"
     ],
     "pakistan": [
-      "middle-east",
       "taliban-pakistan",
+      "middle-east",
       "china-taiwan",
       "general",
       "ukraine-russia"
     ],
     "india": [
-      "middle-east",
       "taliban-pakistan",
+      "middle-east",
       "china-taiwan",
       "general",
       "ukraine-russia"
@@ -279,8 +279,8 @@
       "ukraine-russia"
     ],
     "afghanistan": [
-      "middle-east",
       "taliban-pakistan",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
@@ -321,8 +321,8 @@
       "ukraine-russia"
     ],
     "bangladesh": [
-      "middle-east",
       "taliban-pakistan",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
