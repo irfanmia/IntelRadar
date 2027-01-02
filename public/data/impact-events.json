@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2027-01-02T02:50:15.243Z",
+  "lastUpdated": "2027-01-02T03:10:11.917Z",
   "globalRanking": [
     {
       "id": "general",
       "score": 556,
       "count": 321,
       "breaking": 111,
-      "latest": "2027-01-02T02:33:52.000Z"
+      "latest": "2027-01-02T03:06:05.000Z"
     },
     {
       "id": "middle-east",
-      "score": 401,
+      "score": 405,
       "count": 181,
-      "breaking": 107,
-      "latest": "2027-01-02T02:44:39.000Z"
+      "breaking": 109,
+      "latest": "2027-01-02T03:00:00.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 149,
+      "score": 145,
       "count": 62,
-      "breaking": 43,
+      "breaking": 41,
       "latest": "2027-01-02T01:53:31.000Z"
     },
     {
@@ -44,13 +44,6 @@
       "latest": "2026-12-29T23:50:08.000Z"
     },
     {
-      "id": "venezuela",
-      "score": 30,
-      "count": 21,
-      "breaking": 4,
-      "latest": "2027-01-01T21:56:37.000Z"
-    },
-    {
       "id": "china-taiwan",
       "score": 26,
       "count": 20,
@@ -63,6 +56,13 @@
       "count": 19,
       "breaking": 1,
       "latest": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "id": "venezuela",
+      "score": 2,
+      "count": 2,
+      "breaking": 0,
+      "latest": "2026-12-31T23:20:32.000Z"
     }
   ],
   "countryEvents": {
@@ -165,10 +165,10 @@
       "ukraine-russia"
     ],
     "united-states": [
+      "venezuela",
       "middle-east",
       "ukraine-russia",
       "korea",
-      "venezuela",
       "china-taiwan",
       "general"
     ],
@@ -227,8 +227,8 @@
       "ukraine-russia"
     ],
     "venezuela": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
@@ -260,8 +260,8 @@
       "ukraine-russia"
     ],
     "brazil": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
@@ -394,8 +394,8 @@
       "ukraine-russia"
     ],
     "mexico": [
-      "middle-east",
       "venezuela",
+      "middle-east",
       "general",
       "ukraine-russia"
     ],
