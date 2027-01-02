@@ -1,26 +1,33 @@
 {
-  "lastUpdated": "2027-01-02T05:10:11.969Z",
+  "lastUpdated": "2027-01-02T05:10:15.072Z",
   "globalRanking": [
     {
       "id": "general",
-      "score": 544,
-      "count": 314,
-      "breaking": 109,
+      "score": 558,
+      "count": 322,
+      "breaking": 112,
       "latest": "2027-01-02T05:00:12.000Z"
     },
     {
       "id": "middle-east",
-      "score": 410,
-      "count": 176,
-      "breaking": 114,
+      "score": 425,
+      "count": 186,
+      "breaking": 116,
       "latest": "2027-01-02T04:54:00.000Z"
     },
     {
       "id": "ukraine-russia",
-      "score": 146,
-      "count": 60,
-      "breaking": 42,
+      "score": 150,
+      "count": 62,
+      "breaking": 43,
       "latest": "2027-01-02T03:57:44.000Z"
+    },
+    {
+      "id": "sudan",
+      "score": 78,
+      "count": 34,
+      "breaking": 22,
+      "latest": "2027-01-01T20:03:04.000Z"
     },
     {
       "id": "taliban-pakistan",
@@ -28,20 +35,6 @@
       "count": 20,
       "breaking": 16,
       "latest": "2026-12-27T05:53:36.000Z"
-    },
-    {
-      "id": "korea",
-      "score": 40,
-      "count": 18,
-      "breaking": 11,
-      "latest": "2026-12-29T23:50:08.000Z"
-    },
-    {
-      "id": "sudan",
-      "score": 33,
-      "count": 15,
-      "breaking": 9,
-      "latest": "2026-12-31T12:00:00.000Z"
     },
     {
       "id": "venezuela",
@@ -165,9 +158,9 @@
       "ukraine-russia"
     ],
     "united-states": [
+      "korea",
       "middle-east",
       "ukraine-russia",
-      "korea",
       "venezuela",
       "china-taiwan",
       "general"
@@ -206,8 +199,8 @@
       "ukraine-russia"
     ],
     "china": [
-      "middle-east",
       "korea",
+      "middle-east",
       "china-taiwan",
       "general",
       "ukraine-russia"
@@ -272,15 +265,15 @@
       "general"
     ],
     "australia": [
-      "middle-east",
       "korea",
+      "middle-east",
       "china-taiwan",
       "general",
       "ukraine-russia"
     ],
     "japan": [
-      "middle-east",
       "korea",
+      "middle-east",
       "china-taiwan",
       "general",
       "ukraine-russia"
